@@ -13,7 +13,7 @@ export const facts = {
   nameZh: '高雄85大樓',
   nameEn: '85 Sky Tower',
   nameJa: '85 大樓（85スカイタワー）',
-  alternateNames: ['85 Sky Tower', 'Tuntex Sky Tower', '東帝士85國際廣場', '高雄85大樓', 'Kaohsiung 85 Sky Tower'],
+  alternateNames: ['85 Sky Tower', 'Tuntex Sky Tower', '八五大樓', '東帝士85國際廣場', '高雄85大樓', 'Kaohsiung 85 Sky Tower'],
 
   // 建築地標座標採交通部觀光署資料；不是已核實的特定入口。
   geo: { lat: 22.611047, lng: 120.30037 },

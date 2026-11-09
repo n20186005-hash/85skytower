@@ -2,6 +2,8 @@
 import { home } from '../data/content';
 import { facts } from '../data/site';
 import { t, type Locale } from '../i18n';
+import { STATUS_NOTICE } from '../data/topics';
+import TopicLinks from './TopicLinks.astro';
 
 export interface Props {
   locale: Locale;
@@ -57,6 +59,10 @@ const viewAllText = t(locale, 'hero.viewAll');
 </section>
 
 <section id="status" class="section-rule mx-auto max-w-7xl px-5 py-20 lg:px-8">
+  <div class="mb-10 rounded-2xl border border-[#e4b572]/55 bg-[#e4b572]/10 px-5 py-4">
+    <p class="text-xs font-black tracking-[.16em] text-[#e4b572]">參觀現況 · 2026 年 10 月 30 日核對</p>
+    <p class="mt-2 text-sm leading-7 text-white/90 sm:text-base">{STATUS_NOTICE[locale]}</p>
+  </div>
   <div class="grid gap-10 lg:grid-cols-[.72fr_1.28fr]">
     <div>
       <p class="kicker">{c.status.kicker}</p>
@@ -196,6 +202,8 @@ const viewAllText = t(locale, 'hero.viewAll');
     </div>
   </div>
 </section>
+
+<TopicLinks />
 
 <section id="reviews" class="section-rule mx-auto max-w-7xl px-5 py-20 lg:px-8">
   <div class="grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">

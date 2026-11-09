@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import {
+  GROUP_LABELS,
+  GUIDE_ANCHOR,
+  STATUS_NOTE,
+  TOPIC_UI,
+  VERIFIED_NOTE,
+  resolveRelated,
+  shortTitle,
+  topicPath,
+  type Topic,
+} from '../data/topics';
+import { topicJsonLd } from '../lib/schema';
+
+export interface Props {
+  topic: Topic;
+}
+
+const { topic } = Astro.props;
+const locale = 'zh' as const;
+const path = topicPath(topic);
+const site = Astro.site?.toString() ?? SITE_URL;
+const canonical = new URL(path, site).toString();
+const groupLabel = GROUP_LABELS[topic.group];
+
+const breadcrumb = [
+  { name: TOPIC_UI.homeLabel, url: new URL('/', site).toString() },
+  { name: groupLabel, url: new URL(GUIDE_ANCHOR, site).toString() },
+  { name: shortTitle(topic), url: canonical },
+];
+
+const jsonLd = topicJsonLd(topic, canonical, breadcrumb);
+const hreflangLinks = [
+  { hreflang: 'zh-Hant', href: canonical },
+  { hreflang: 'x-default', href: canonical },
+];
+// 主題頁僅有繁體中文版；其他語系切換回到各自的語言首頁。
+const langLinksOverride = [
+  { locale: 'zh' as const, href: path, label: '繁體中文' },
+  { locale: 'en' as const, href: '/en/', label: 'English' },
+  { locale: 'ja' as const, href: '/ja/', label: '日本語' },
+];
+
+const relatedLinks = topic.related
+  .map((ref) => resolveRelated(ref))
+  .filter((item): item is { href: string; label: string } => item !== null);
+
+const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
+---
+
+<BaseLayout
+  locale={locale}
+  title={topic.title}
+  description={topic.description}
+  jsonLd={jsonLd}
+  path={path}
+  hreflangLinks={hreflangLinks}
+  langLinksOverride={langLinksOverride}
+  showSiteSources={false}
+>
+  <section class="section-rule mx-auto max-w-5xl px-5 pb-10 pt-12 lg:px-8">
+    <nav aria-label="麵包屑導覽" class="text-xs text-white/80">
+      <a href="/" class="hover:text-white">{TOPIC_UI.homeLabel}</a>
+      <span class="px-2">/</span>
+      <a href={GUIDE_ANCHOR} class="hover:text-white">{groupLabel}</a>
+      <span class="px-2">/</span>
+      <span class="text-white/70">{shortTitle(topic)}</span>
+    </nav>
+    <p class="kicker mt-8">{groupLabel} · {topic.keyword}</p>
+    <h1 class="mt-4 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{topic.h1}</h1>
+    <p class="mt-6 max-w-3xl text-lg leading-8 text-white/80">{topic.lead}</p>
+
+    <div class="mt-8 rounded-2xl border border-[#e4b572]/50 bg-[#e4b572]/10 p-5">
+      <p class="text-xs font-black tracking-[.16em] text-[#e4b572]">{TOPIC_UI.statusTitle}</p>
+      <p class="mt-2 text-sm leading-7 text-white/90">{STATUS_NOTE}</p>
+    </div>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-3">
+      {topic.quickFacts.map((fact) => (
+        <div class="card rounded-2xl p-5">
+          <p class="text-xs font-black tracking-[.12em] text-[#9fe1d9]">{fact.label}</p>
+          <p class="mt-2 text-sm leading-6 text-white/85">{fact.value}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href={mapUrl} target="_blank" rel="noreferrer" class="rounded-full bg-[#e4b572] px-6 py-3 font-bold text-[#07171c] transition hover:-translate-y-0.5">{TOPIC_UI.mapCta}</a>
+      <a href="/" class="rounded-full border border-white/18 px-6 py-3 font-bold transition hover:bg-white/7">{TOPIC_UI.backHome}</a>
+    </div>
+  </section>
+
+  <section class="section-rule mx-auto max-w-5xl px-5 py-12 lg:px-8">
+    <div class="space-y-12">
+      {topic.sections.map((section) => (
+        <article>
+          <h2 class="text-2xl font-black sm:text-3xl">{section.heading}</h2>
+          {section.paragraphs?.map((paragraph) => (
+            <p class="mt-5 max-w-3xl leading-8 text-white/80">{paragraph}</p>
+          ))}
+          {section.bullets && (
+            <ul class="mt-6 space-y-3">
+              {section.bullets.map((bullet) => (
+                <li class="flex gap-3 text-sm leading-7 text-white/80">
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#63c6bc]"></span>
+                  <span>{bullet}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {section.note && (
+            <p class="mt-6 rounded-2xl border border-white/12 bg-white/5 p-4 text-xs leading-6 text-white/70">{section.note}</p>
+          )}
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="faq" class="section-rule mx-auto max-w-5xl px-5 py-14 lg:px-8">
+    <h2 class="text-3xl font-black sm:text-4xl">{TOPIC_UI.faqTitle}</h2>
+    <div class="mt-8 divide-y divide-white/10 border-y border-white/10">
+      {topic.faq.map((item, i) => (
+        <details class="group py-5" open={i === 0}>
+          <summary class="flex items-center justify-between gap-6 font-bold"><span>{item.q}</span><span class="text-[#63c6bc] transition group-open:rotate-45">＋</span></summary>
+          <p class="mt-4 max-w-3xl leading-7 text-white/80">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="section-rule mx-auto max-w-5xl px-5 py-12 lg:px-8">
+    <h2 class="text-3xl font-black">{TOPIC_UI.relatedTitle}</h2>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+      {relatedLinks.map((link) => (
+        <a href={link.href} class="card rounded-2xl p-5 transition hover:bg-white/7">
+          <p class="text-xs font-black tracking-[.12em] text-[#9fe1d9]">相關閱讀</p>
+          <h3 class="mt-2 text-lg font-black">{link.label}</h3>
+        </a>
+      ))}
+      <a href={GUIDE_ANCHOR} class="card rounded-2xl p-5 transition hover:bg-white/7">
+        <p class="text-xs font-black tracking-[.12em] text-[#e4b572]">全部主題</p>
+        <h3 class="mt-2 text-lg font-black">{TOPIC_UI.guideHub}</h3>
+      </a>
+    </div>
+  </section>
+
+  <section id="sources" class="section-rule mx-auto max-w-5xl px-5 py-12 lg:px-8">
+    <h2 class="text-2xl font-black">{TOPIC_UI.sourcesTitle}</h2>
+    <ul class="mt-5 space-y-2 text-sm leading-7 text-white/80">
+      {topic.sources.map((source) => (
+        <li><a href={source.url} target="_blank" rel="noreferrer" class="underline decoration-white/30 underline-offset-2 hover:text-white">{source.name} ↗</a></li>
+      ))}
+    </ul>
+    <p class="mt-5 text-xs leading-6 text-white/70">{VERIFIED_NOTE}</p>
+    <p class="mt-2 text-xs leading-6 text-white/70">{STATUS_NOTE}</p>
+    <p class="mt-6"><a href="/" class="text-sm font-bold text-[#9fe1d9]">← {TOPIC_UI.backHome}</a></p>
+  </section>
+</BaseLayout>

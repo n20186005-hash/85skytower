@@ -1,0 +1,32 @@
+---
+import {
+  GROUP_LABELS,
+  GROUP_ORDER,
+  TOPIC_UI,
+  shortTitle,
+  topicPath,
+  topicsByGroup,
+} from '../data/topics';
+---
+
+<section id="guides" class="section-rule mx-auto max-w-7xl px-5 py-20 lg:px-8">
+  <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+    <div>
+      <p class="kicker">Topic guides</p>
+      <h2 class="mt-4 text-4xl font-black sm:text-5xl">{TOPIC_UI.guideHub}</h2>
+    </div>
+    <p class="max-w-lg text-sm leading-6 text-white/80">依搜尋需求整理的繁體中文主題頁：從參觀現況、樓層、交通，到港灣景點、餐飲、行程與住宿查證。每頁都標示資料來源與核對日期。</p>
+  </div>
+  <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    {GROUP_ORDER.map((group) => (
+      <div class="card rounded-3xl p-6">
+        <h3 class="text-lg font-black text-[#9fe1d9]">{GROUP_LABELS[group]}</h3>
+        <ul class="mt-4 space-y-2 text-sm leading-6 text-white/80">
+          {topicsByGroup(group).map((topic) => (
+            <li><a href={topicPath(topic)} class="hover:text-white">{shortTitle(topic)}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

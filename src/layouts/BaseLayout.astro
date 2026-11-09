@@ -8,20 +8,27 @@ export interface Props {
   locale: Locale;
   title: string;
   description: string;
-  page: PageKey;
   jsonLd: object[];
+  // 既有三語頁面用 page；繁中單語主題頁改用 path / hreflangLinks / langLinksOverride。
+  page?: PageKey;
+  path?: string;
+  hreflangLinks?: { hreflang: string; href: string }[];
+  langLinksOverride?: { locale: Locale; href: string; label: string }[];
+  showSiteSources?: boolean;
 }
 
-const { locale, title, description, page, jsonLd } = Astro.props;
+const { locale, title, description, page, path, jsonLd, hreflangLinks, langLinksOverride, showSiteSources = true } = Astro.props;
 
-const canonical = Astro.site ? new URL(pagePaths[page][locale], Astro.site).toString() : undefined;
+const pageKey: PageKey = page ?? 'home';
+const canonicalPath = path ?? pagePaths[pageKey][locale];
+const canonical = Astro.site ? new URL(canonicalPath, Astro.site).toString() : undefined;
 const ogImage = Astro.site ? new URL('/images/og-cover.png', Astro.site).toString() : undefined;
 const meta = localeMeta[locale];
-const hreflangs = alternates(page, SITE_URL);
+const hreflangs = hreflangLinks ?? (page ? alternates(page, SITE_URL) : []);
 const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
 
 // 語言切換器：同一邏輯頁面在各語的路徑，標籤使用各語言的母語名稱（endonym）。
-const langLinks = locales.map((l) => ({ locale: l, href: pagePaths[page][l], label: localeMeta[l].label }));
+const langLinks = langLinksOverride ?? locales.map((l) => ({ locale: l, href: pagePaths[pageKey][l], label: localeMeta[l].label }));
 
 // 導覽：首頁用頁內錨點；子頁則指回首頁對應錨點，避免連到不存在的 id。
 const homeBase = pagePaths.home[locale];
@@ -134,7 +141,7 @@ const navItems =
           <details id="terms" class="card rounded-2xl p-4"><summary class="font-bold">{t(locale, 'legal.terms')} ＋</summary><p class="mt-3 text-sm leading-7 text-white/80">{t(locale, 'legal.termsBody')}</p></details>
           <details id="cookies" class="card rounded-2xl p-4"><summary class="font-bold">{t(locale, 'legal.cookies')} ＋</summary><p class="mt-3 text-sm leading-7 text-white/80">{t(locale, 'legal.cookiesBody')}</p></details>
         </div>
-        <GuideSources locale={locale} />
+        {showSiteSources && <GuideSources locale={locale} />}
         <div class="mt-8 flex flex-col justify-between gap-3 border-t border-white/8 pt-5 text-xs text-white/80 sm:flex-row">
           <a href="#image-credits">{t(locale, 'footer.photo')}</a>
           <a href="https://policies.google.com/privacy">Google privacy</a>

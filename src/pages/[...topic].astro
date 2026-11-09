@@ -1,0 +1,17 @@
+---
+import TopicPage from '../components/TopicPage.astro';
+import { TOPICS, type Topic } from '../data/topics';
+
+// 靜態產出 36 篇繁中主題頁；slug 可含斜線（如 nearby/singuang-pier）。
+// 既有 /floors/、/transport/ 與 /en/、/ja/ 下的靜態路由優先，不會被這裡覆蓋。
+export function getStaticPaths() {
+  return TOPICS.map((topic) => ({
+    params: { topic: topic.slug },
+    props: { topic },
+  }));
+}
+
+const { topic } = Astro.props as { topic: Topic };
+---
+
+<TopicPage topic={topic} />

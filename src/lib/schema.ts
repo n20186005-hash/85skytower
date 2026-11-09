@@ -5,6 +5,7 @@
 import { facts, namesByLocale } from '../data/site';
 import type { Locale } from '../i18n';
 import type { HomeContent, SubContent } from '../data/content';
+import type { Topic } from '../data/topics';
 
 // 同一座建築在不同語言頁面用同一個 @id（指向網站根 #attraction），讓搜尋引擎視為同一實體。
 export function attractionJsonLd(canonical: string, locale: Locale) {
@@ -91,4 +92,29 @@ export function subpageJsonLd(
   const attr = attractionJsonLd(canonical, locale);
   attr.description = content.description;
   return [attr, faqJsonLd(content.faq, canonical), breadcrumbJsonLd(breadcrumb)];
+}
+
+// 繁中主題頁：以 WebPage 指向首頁的同一個 TouristAttraction 實體，
+// 刻意不輸出 aggregateRating、openingHoursSpecification 或門票 Offer。
+export function topicJsonLd(
+  topic: Topic,
+  canonical: string,
+  breadcrumb: { name: string; url: string }[],
+) {
+  const attractionId = new URL('/#attraction', canonical).toString();
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: topic.title,
+      description: topic.description,
+      inLanguage: 'zh-Hant',
+      about: { '@type': ['TouristAttraction', 'Place'], '@id': attractionId },
+      breadcrumb: { '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb` },
+    },
+    { ...breadcrumbJsonLd(breadcrumb), '@id': `${canonical}#breadcrumb` },
+    faqJsonLd(topic.faq, canonical),
+  ];
 }
