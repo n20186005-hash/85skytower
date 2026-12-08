@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import { locales, localeMeta, type Locale } from '../i18n';
+import { harbor, harborPath, harborAlternate, stops, type HarborStop } from '../data/harbor';
+import { mapSearch } from '../data/attractions';
+import { topicPhotos } from '../data/topic-visit';
+
+const { locale, stop } = Astro.props as { locale: Locale; stop?: HarborStop };
+const copy = harbor[locale];
+const index = stop ? stops.findIndex((entry) => entry.slug === stop.slug) : 0;
+const title = stop ? copy.names[index] : copy.title;
+const description = stop ? copy.details[index] : copy.intro;
+const path = harborPath(locale, stop);
+const site = Astro.site?.href ?? SITE_URL;
+const slug = stop?.slug ?? 'singuang-pier';
+const image = '/images/attractions/' + slug + '.webp';
+const photo = topicPhotos[slug];
+const mapLink = mapSearch(harbor.zh.names[index] + ' 高雄市');
+const hreflangLinks = harborAlternate(site, stop);
+const langLinksOverride = locales.map((code) => ({ locale: code, href: harborPath(code, stop), label: localeMeta[code].label }));
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': stop ? 'TouristAttraction' : 'TouristTrip',
+  name: title, description, url: new URL(path, site).href, image: new URL(image, site).href,
+  ...(stop ? { hasMap: mapLink } : { itinerary: { '@type': 'ItemList', itemListElement: stops.map((entry, i) => ({
+    '@type': 'ListItem', position: i + 1,
+    item: { '@type': 'Place', name: copy.names[i], url: new URL(harborPath(locale, entry), site).href },
+  })) } }),
+}];
+---
+<BaseLayout {locale} {title} {description} {path} {jsonLd} {hreflangLinks} {langLinksOverride} {mapLink} socialImage={image} showSiteSources={false}>
+  <article class="mx-auto max-w-5xl space-y-9 px-5 py-12 lg:px-8">
+    <header>
+      <h1 class="text-4xl font-black leading-tight tracking-tight sm:text-5xl">{title}</h1>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{description}</p>
+    </header>
+    {stop ? <section class="card rounded-2xl p-5">
+      <p class="font-bold">{stop.time} {copy.unit} · {stop.station}</p>
+      <div class="mt-4 flex flex-wrap gap-5 text-[#9fe1d9]">
+        <a href={mapLink}>Google Maps ↗</a>
+        <a href={harborPath(locale)}>{copy.back} →</a>
+      </div>
+    </section> : <>
+      <section>
+        <h2 class="text-2xl font-black">{copy.sections[0]}</h2>
+        <ol class="mt-4 grid gap-4 sm:grid-cols-2">
+          {stops.map((entry, i) => <li class="card rounded-2xl p-5">
+            <h3 class="font-bold"><a class="text-[#9fe1d9]" href={harborPath(locale, entry)}>{copy.names[i]}</a></h3>
+            <p class="mt-2 font-bold">{entry.time} {copy.unit} · {entry.station}</p>
+            <p class="mt-2 leading-7 text-white/80">{copy.details[i]}</p>
+          </li>)}
+        </ol>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{copy.sections[1]}</h2>
+        <ul class="mt-4 list-disc space-y-3 pl-6 leading-7 text-white/80">{copy.legs.map((leg) => <li>{leg}</li>)}</ul>
+        <p class="mt-4 text-sm text-white/75">{copy.note}</p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{copy.sections[2]}</h2>
+        <p class="mt-4 leading-7 text-white/80">{copy.short}</p>
+      </section>
+    </>}
+    <figure>
+      <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={image} alt={copy.names[index]} width={photo.width} height={photo.height} loading="lazy" />
+      <figcaption class="mt-2 text-sm text-white/75"><a href={photo.source}>{copy.sources[2]} ↗</a></figcaption>
+    </figure>
+    <ul class="space-y-2 text-[#9fe1d9]">
+      <li><a href="https://www.krtc.com.tw/KLRT/station_guide">{copy.sources[0]} ↗</a></li>
+      {(!stop || stop.slug === 'pier-2-art-center') && <li><a href="https://pier2.khcc.gov.tw/">{copy.sources[1]} ↗</a></li>}
+    </ul>
+  </article>
+</BaseLayout>

@@ -1,4 +1,5 @@
 ---
+import { harbor, harborAlternate, stops, harborPath } from '../data/harbor';
 import AttractionReviews from './AttractionReviews.astro';
 import { attractionPath } from '../data/attractions';
 import { topicMap, topicPhotos, topicVisits } from '../data/topic-visit';
@@ -35,15 +36,16 @@ const breadcrumb = [
 ];
 
 const jsonLd = topicJsonLd(topic, canonical, breadcrumb);
-const hreflangLinks = [
+const harborStop = stops.find((stop) => stop.legacy && harborPath('zh', stop) === path);
+const hreflangLinks = harborStop ? harborAlternate(site, harborStop) : [
   { hreflang: 'zh-Hant', href: canonical },
   { hreflang: 'x-default', href: canonical },
 ];
 // 主題頁僅有繁體中文版；其他語系切換回到各自的語言首頁。
 const langLinksOverride = [
   { locale: 'zh' as const, href: path, label: '繁體中文' },
-  { locale: 'en' as const, href: '/en/', label: 'English' },
-  { locale: 'ja' as const, href: '/ja/', label: '日本語' },
+  { locale: 'en' as const, href: harborStop ? harborPath('en', harborStop) : '/en/', label: 'English' },
+  { locale: 'ja' as const, href: harborStop ? harborPath('ja', harborStop) : '/ja/', label: '日本語' },
 ];
 
 const relatedLinks = topic.related
@@ -166,6 +168,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
         <p class="text-xs font-black tracking-[.12em] text-[#e4b572]">全部主題</p>
         <h3 class="mt-2 text-lg font-black">{TOPIC_UI.guideHub}</h3>
       </a>
+      {(harborStop || topic.slug === 'itineraries/half-day') && <a href={harborPath(locale)} class="card rounded-2xl p-5 font-bold hover:bg-white/7">{harbor[locale].back} →</a>}
       {topic.group === 'nearby' && <a href={attractionPath(locale)} class="card rounded-2xl p-5 transition hover:bg-white/7">
         <h3 class="text-lg font-black">查看全部周邊景點</h3>
       </a>}

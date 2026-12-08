@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { harborAlternate, harborPath, stops } from './src/data/harbor';
+import { locales } from './src/i18n';
 import { attractionAlternates } from './src/data/attractions';
 import { TOPIC_PATHS } from './src/data/topics';
 
@@ -29,6 +31,10 @@ export default defineConfig({
           },
           serialize: (item) => {
             const path = new URL(item.url).pathname;
+            const harborStop = stops.find((stop) => stop.legacy && locales.some((locale) => harborPath(locale, stop) === path));
+            if (harborStop || locales.some((locale) => harborPath(locale) === path)) {
+              return { ...item, links: harborAlternate(SITE_URL, harborStop).map(({ hreflang, href }) => ({ lang: hreflang, url: href })) };
+            }
             const attraction = path.match(/^\/(?:(?:en|ja)\/)?attractions\/(?:(?<slug>[^/]+)\/)?$/);
             if (attraction) {
               return {

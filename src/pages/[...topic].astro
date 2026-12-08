@@ -1,11 +1,13 @@
 ---
+import HarborPage from '../components/HarborPage.astro';
+import { harborPath, stops, type HarborStop } from '../data/harbor';
 import TopicPage from '../components/TopicPage.astro';
 import AttractionPage from '../components/AttractionPage.astro';
 import { TOPICS, type Topic } from '../data/topics';
 import { attractions, type Attraction } from '../data/attractions';
 import { locales, type Locale } from '../i18n';
 
-type PageProps = { topic: Topic } | { locale: Locale; place: Attraction | null };
+type PageProps = { topic: Topic } | { locale: Locale; place: Attraction | null } | { route: true; locale: Locale; stop?: HarborStop };
 
 export function getStaticPaths() {
   const topicPages = TOPICS.map((topic) => ({
@@ -22,9 +24,16 @@ export function getStaticPaths() {
       })),
     ];
   });
-  return [...topicPages, ...attractionPages];
+  const harborPages = locales.flatMap((locale) => [
+    { params: { topic: harborPath(locale).slice(1, -1) }, props: { route: true, locale } },
+    ...stops.filter((stop) => stop.legacy && locale !== 'zh').map((stop) => ({
+      params: { topic: harborPath(locale, stop).slice(1, -1) },
+      props: { route: true, locale, stop },
+    })),
+  ]);
+  return [...topicPages, ...attractionPages, ...harborPages];
 }
 
 const page = Astro.props as PageProps;
 ---
-{'topic' in page ? <TopicPage topic={page.topic} /> : <AttractionPage locale={page.locale} place={page.place} />}
+{'route' in page ? <HarborPage locale={page.locale} stop={page.stop} /> : 'topic' in page ? <TopicPage topic={page.topic} /> : <AttractionPage locale={page.locale} place={page.place} />}
