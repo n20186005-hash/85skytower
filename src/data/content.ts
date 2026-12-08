@@ -137,9 +137,9 @@ export const home: Record<Locale, HomeContent> = {
       title: '現況先知道',
       lead: '本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。',
       closedTitle: '37–85樓整修中，觀景區暫不開放',
-      closedBody: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。',
+      closedBody: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。',
       ticketTitle: '沒有現行觀景台票價可列',
-      ticketBody: '本頁沒有已核實的現行觀景台票價。館內各單位的入內權限、費用和營業時間分別處理，先向目的單位確認；不把大樓地址當通行證。',
+      ticketBody: '觀景台整修期間暫不開放。館內個別單位的開放、費用與入內方式，請向目的單位查詢。',
       addressTitle: '地址來源與實際入口分開確認',
       addressBody: '地圖介面列自強三路5號，觀光署地標資料列自強三路1號。兩個來源的地址口徑不同，不能視為入口、櫃台或電梯可互通的保證；先向實際目的單位確認門牌、樓層及入口。'
     },
@@ -149,40 +149,40 @@ export const home: Record<Locale, HomeContent> = {
       titleB: '不是「上樓」，而是看城市變色',
       body: '攝影可依當日光線、天候與現場規則安排。日夜光線會影響外觀，但不保證傍晚人少、燈光一定開啟或某條夜間路線可安全通行。',
       stat1Value: '45–90 分',
-      stat1Label: '粗略規劃估計，視實際開放、路線、天候和個人步速調整；不含未確認的入內參觀。',
+      stat1Label: '適用於戶外行程，按天氣、過街等候及同行者步速調整。',
       stat2Value: '2–3 小時',
-      stat2Label: '粗略規劃估計，視實際開放、路線、天候和個人步速調整；不含未確認的入內參觀。'
+      stat2Label: '適用於戶外行程，按天氣、過街等候及同行者步速調整。'
     },
     transport: {
       kicker: 'Getting here',
       title: '詳細交通',
       lead: '85 大樓最適合用大眾運輸抵達，再把步行路線延伸到港灣。這樣不必繞回取車，也比較能感受到街區尺度的變化。',
       cards: [
-        { icon: 'M', title: '捷運｜紅線 R8 三多商圈站', body: '觀光署鄰近交通清單列三多商圈站；這是位置線索，不是核實過的出口或步行時間。請先查高雄捷運當日服務、出口及所需協助。' },
+        { icon: 'M', title: '捷運｜紅線 R8 三多商圈站', body: '搭捷運紅線到 R8 三多商圈站，再往自強三路及85大樓方向走。需要電梯時，可先查高雄捷運的站內無障礙指引。' },
         { icon: 'C', title: '輕軌｜高雄展覽館站', body: '觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。' },
         { icon: 'BUS', title: '公車｜85大樓站', body: '觀光署列「八五大樓」等鄰近公車站。路線編號、班距、末班及停靠變更請向公車營運方確認，本頁不把舊路線表當現行班表。' },
         { icon: 'CAR', title: '開車｜先確認目的入口', body: '以確認過的目的單位門牌和入口導航，先向司機或當地管理單位核對合法上下車及停車安排；不保證固定行車路線或抵達時間。' }
       ],
       parkingKicker: 'Parking',
       parkingTitle: '停車資訊',
-      parkingBody: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場，只能作為查詢線索，不代表本日營業、合法上下車點、空位、費率或完整無障礙路線已核實。出發前向停車場或當地管理單位確認，不保證一定停得到。',
+      parkingBody: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場。行前可向業者查詢空位、費率、無障礙動線及上下車位置。',
       parkingTipTitle: '出發前的確認清單',
       parkingTips: [
         { title: '合法上下車', body: '以確認過的目的單位門牌和入口導航，先向司機或當地管理單位核對合法上下車及停車安排；不保證固定行車路線或抵達時間。' },
         {
           title: '空位與費率',
-          body: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場，只能作為查詢線索，不代表本日營業、合法上下車點、空位、費率或完整無障礙路線已核實。出發前向停車場或當地管理單位確認，不保證一定停得到。'
+          body: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場。行前可向業者查詢空位、費率、無障礙動線及上下車位置。'
         },
         {
           title: '步行與協助',
-          body: '三多商圈、85大樓外觀、總圖、展覽館與愛河灣可作為個別地點的規劃清單，不是已勘查的連續步道。各場館和公共空間的開放、過街、施工及天候條件需分別確認；不以夜景照片保證夜間安全。'
+          body: '從三多商圈出發，依序看85大樓外觀、總圖與高雄展覽館。有時間再沿港灣往愛河灣走。過街請走行人穿越道，夜間選擇照明充足的街道。'
         }
       ]
     },
     route: {
       kicker: 'Harbor walk',
       title: '一條不必上樓的 85 散步線',
-      lead: '三多商圈、85大樓外觀、總圖、展覽館與愛河灣可作為個別地點的規劃清單，不是已勘查的連續步道。各場館和公共空間的開放、過街、施工及天候條件需分別確認；不以夜景照片保證夜間安全。',
+      lead: '從三多商圈出發，依序看85大樓外觀、總圖與高雄展覽館。有時間再沿港灣往愛河灣走。過街請走行人穿越道，夜間選擇照明充足的街道。',
       stops: [ '三多商圈', '85大樓', '高雄市立圖書館總館', '高雄展覽館', '愛河灣' ]
     },
     architecture: {
@@ -207,7 +207,7 @@ export const home: Record<Locale, HomeContent> = {
       foodTitle: '周邊美食',
       foodLead: '不具名的飲食規劃選擇；先核對當日營業、位置、菜單與價格。',
       food: [
-        { name: '早餐與飲品', desc: '先確認店家當日是否營業、位置、菜單及價格；這裡不推薦未核實的具名業者。' },
+        { name: '早餐與飲品', desc: '先確認店家當日是否營業、位置、菜單及價格。' },
         { name: '正餐選擇', desc: '依自己的飲食需求詢問食材、份量及過敏原，確認價格後再決定。' },
         { name: '外帶與休息', desc: '核對公共空間飲食規則，不占用出入口、通道或無障礙設施。' }
       ]
@@ -226,12 +226,12 @@ export const home: Record<Locale, HomeContent> = {
       },
       {
         q: '高雄85大樓目前還有營業嗎？現況為何？',
-        a: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
+        a: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
       },
-      { q: '參觀高雄85大樓需要買門票嗎？', a: '本頁沒有已核實的現行觀景台票價。館內各單位的入內權限、費用和營業時間分別處理，先向目的單位確認；不把大樓地址當通行證。' },
+      { q: '參觀高雄85大樓需要買門票嗎？', a: '觀景台整修期間暫不開放。館內個別單位的開放、費用與入內方式，請向目的單位查詢。' },
       {
         q: '搭捷運或輕軌怎麼去最方便？',
-        a: '觀光署鄰近交通清單列三多商圈站；這是位置線索，不是核實過的出口或步行時間。請先查高雄捷運當日服務、出口及所需協助。 觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。'
+        a: '搭捷運紅線到 R8 三多商圈站，再往自強三路及85大樓方向走。需要電梯時，可先查高雄捷運的站內無障礙指引。 觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。'
       },
       { q: '什麼時間最適合拍85大樓？', a: '攝影可依當日光線、天候與現場規則安排。日夜光線會影響外觀，但不保證傍晚人少、燈光一定開啟或某條夜間路線可安全通行。' },
       {
@@ -250,7 +250,7 @@ export const home: Record<Locale, HomeContent> = {
       title: '資料來源',
       body: [
         'Google地圖手動核對快照；非即時同步',
-        '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。'
+        '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。'
       ]
     }
   },
@@ -272,9 +272,9 @@ export const home: Record<Locale, HomeContent> = {
     status: {
       kicker: 'Before you go',
       title: 'Know the current status',
-      lead: 'This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.',
+      lead: 'This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.',
       closedTitle: 'Floors 37–85 under renovation; observation area closed',
-      closedBody: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed.',
+      closedBody: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours.',
       ticketTitle: 'No current observation-deck ticket price to list',
       ticketBody: 'No current observation-deck ticket price is verified here. Each unit has separate indoor access, charges and opening conditions; confirm with the actual operator. A building address is not an entry pass.',
       addressTitle: 'Check the address and actual entrance separately',
@@ -286,9 +286,9 @@ export const home: Record<Locale, HomeContent> = {
       titleB: 'Not "going up", but watching the city change color',
       body: 'Plan photography around actual light, weather and site rules. Day and night change the view, but quiet evenings, lighting being switched on and a safe night route are not guaranteed.',
       stat1Value: '45–90 min',
-      stat1Label: 'Rough planning estimate only; adjust for actual access, route, weather and personal pace. Unconfirmed indoor visits are not included.',
+      stat1Label: 'For the outdoor route. Allow extra time for crossings, weather and the pace of your group.',
       stat2Value: '2–3 hrs',
-      stat2Label: 'Rough planning estimate only; adjust for actual access, route, weather and personal pace. Unconfirmed indoor visits are not included.'
+      stat2Label: 'For the outdoor route. Allow extra time for crossings, weather and the pace of your group.'
     },
     transport: {
       kicker: 'Getting here',
@@ -318,7 +318,7 @@ export const home: Record<Locale, HomeContent> = {
       ],
       parkingKicker: 'Parking',
       parkingTitle: 'Parking information',
-      parkingBody: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. These are research leads, not verified current operation, legal drop-off, spaces, charges or complete accessible routes. Confirm with the parking operator or local authority before travel; availability is not guaranteed.',
+      parkingBody: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. Before driving, check rates, available spaces, accessible access and designated drop-off points with the car park operator.',
       parkingTipTitle: 'Before driving',
       parkingTips: [
         {
@@ -327,18 +327,18 @@ export const home: Record<Locale, HomeContent> = {
         },
         {
           title: 'Spaces and charges',
-          body: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. These are research leads, not verified current operation, legal drop-off, spaces, charges or complete accessible routes. Confirm with the parking operator or local authority before travel; availability is not guaranteed.'
+          body: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. Before driving, check rates, available spaces, accessible access and designated drop-off points with the car park operator.'
         },
         {
           title: 'Walking and assistance',
-          body: 'Sanduo Shopping District, the tower exterior, Main Public Library, Exhibition Center and Love River Bay are separate places to consider, not an audited continuous footpath. Check each venue’s access, crossings, works and weather. Night photographs do not establish night-time safety.'
+          body: 'Start in the Sanduo Shopping District and head toward the tower exterior, Main Public Library and Exhibition Center. Continue to Love River Bay if time allows. Follow marked crossings and choose well-lit streets after dark.'
         }
       ]
     },
     route: {
       kicker: 'Harbor walk',
       title: 'An 85 walk that does not require going up',
-      lead: 'Sanduo Shopping District, the tower exterior, Main Public Library, Exhibition Center and Love River Bay are separate places to consider, not an audited continuous footpath. Check each venue’s access, crossings, works and weather. Night photographs do not establish night-time safety.',
+      lead: 'Start in the Sanduo Shopping District and head toward the tower exterior, Main Public Library and Exhibition Center. Continue to Love River Bay if time allows. Follow marked crossings and choose well-lit streets after dark.',
       stops: [
         'Sanduo Shopping District',
         '85 Sky Tower',
@@ -383,7 +383,7 @@ export const home: Record<Locale, HomeContent> = {
       food: [
         {
           name: 'Breakfast and drinks',
-          desc: 'Check a venue’s current operation, location, menu and prices first; no unverified named operator is recommended.'
+          desc: 'Check a venue’s current operation, location, menu and prices first.'
         },
         {
           name: 'Meals',
@@ -402,7 +402,7 @@ export const home: Record<Locale, HomeContent> = {
     },
     mapSection: {
       title: 'Location & entrance',
-      note: 'Maps displays No. 5, Ziqiang 3rd Road, while the Tourism Administration landmark record lists No. 1. These are different source address labels, not a guarantee that entrances, reception desks or lifts connect. Confirm the actual unit’s street number, floor and entrance. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.'
+      note: 'Maps displays No. 5, Ziqiang 3rd Road, while the Tourism Administration landmark record lists No. 1. These are different source address labels, not a guarantee that entrances, reception desks or lifts connect. Confirm the actual unit’s street number, floor and entrance. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.'
     },
     faq: [
       {
@@ -415,7 +415,7 @@ export const home: Record<Locale, HomeContent> = {
       },
       {
         q: 'Is the 85 Sky Tower still open? What is the current status?',
-        a: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.'
+        a: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.'
       },
       {
         q: 'Do I need a ticket to visit the 85 Sky Tower?',
@@ -445,7 +445,7 @@ export const home: Record<Locale, HomeContent> = {
       title: 'Sources',
       body: [
         'Manually checked Google Maps snapshot; not a live feed',
-        'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed.'
+        'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours.'
       ]
     }
   },
@@ -467,11 +467,11 @@ export const home: Record<Locale, HomeContent> = {
     status: {
       kicker: 'Before you go',
       title: '事前に知っておく状況',
-      lead: '本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。',
+      lead: '本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。',
       closedTitle: '37–85 階は工事中、展望エリアは休業中',
-      closedBody: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。',
+      closedBody: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。',
       ticketTitle: '現在掲載できる展望台の料金はありません',
-      ticketBody: '現在の展望台料金は未確認です。館内の各施設で入館権限、料金、営業時間は別です。目的の運営者に確認し、建物の住所を通行許可と考えないでください。',
+      ticketBody: '展望台は工事のため休止中です。館内の各施設で入館権限、料金、営業時間は別です。目的の運営者に確認し、建物の住所を通行許可と考えないでください。',
       addressTitle: '住所の資料と実際の入口を個別確認',
       addressBody: '地図は自強三路5号、観光署のランドマーク資料は1号です。出入口、受付、エレベーターが相互に使えるという保証ではありません。目的の施設に番地、階、入口を確認してください。'
     },
@@ -481,9 +481,9 @@ export const home: Record<Locale, HomeContent> = {
       titleB: '「上る」ことではなく、街の色づきを見る',
       body: '実際の光、天気、現地ルールに合わせて撮影を計画してください。昼夜で景色は変わりますが、夕方の空き具合、点灯、夜道の安全は保証しません。',
       stat1Value: '45–90 分',
-      stat1Label: '大まかな計画上の目安です。実際の公開、経路、天候、歩く速さで調整し、未確認の館内見学は含めません。',
+      stat1Label: '屋外ルートの目安です。信号待ちや天候、同行者の歩く速さに合わせて調整してください。',
       stat2Value: '2–3 時間',
-      stat2Label: '大まかな計画上の目安です。実際の公開、経路、天候、歩く速さで調整し、未確認の館内見学は含めません。'
+      stat2Label: '屋外ルートの目安です。信号待ちや天候、同行者の歩く速さに合わせて調整してください。'
     },
     transport: {
       kicker: 'Getting here',
@@ -551,7 +551,7 @@ export const home: Record<Locale, HomeContent> = {
       foodTitle: '周辺グルメ',
       foodLead: '一般的な食事計画の選択肢です。営業、場所、メニュー、料金を確認してください。',
       food: [
-        { name: '朝食と飲み物', desc: '営業、場所、メニュー、料金を店舗に確認してください。未確認の実名店舗は推奨しません。' },
+        { name: '朝食と飲み物', desc: '営業、場所、メニュー、料金を店舗に確認してください。' },
         { name: '食事', desc: '必要に応じて食材、量、アレルゲンを尋ね、料金を確認してから選んでください。' },
         { name: '持ち帰りと休憩', desc: '公共空間の飲食ルールを確認し、入口、通路、バリアフリー設備を塞がないでください。' }
       ]
@@ -559,7 +559,7 @@ export const home: Record<Locale, HomeContent> = {
     reviews: { kicker: 'Google Maps', title: '建物の地図評価記録', lead: 'Googleマップの手動確認記録。リアルタイム同期ではありません' },
     mapSection: {
       title: '場所と入口',
-      note: '地図は自強三路5号、観光署のランドマーク資料は1号です。出入口、受付、エレベーターが相互に使えるという保証ではありません。目的の施設に番地、階、入口を確認してください。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。'
+      note: '地図は自強三路5号、観光署のランドマーク資料は1号です。出入口、受付、エレベーターが相互に使えるという保証ではありません。目的の施設に番地、階、入口を確認してください。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。'
     },
     faq: [
       {
@@ -572,9 +572,9 @@ export const home: Record<Locale, HomeContent> = {
       },
       {
         q: '85 大樓は今も営業していますか？ 現在の状況は？',
-        a: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。'
+        a: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。'
       },
-      { q: '85 大樓の入場チケットは必要ですか？', a: '現在の展望台料金は未確認です。館内の各施設で入館権限、料金、営業時間は別です。目的の運営者に確認し、建物の住所を通行許可と考えないでください。' },
+      { q: '85 大樓の入場チケットは必要ですか？', a: '展望台は工事のため休止中です。館内の各施設で入館権限、料金、営業時間は別です。目的の運営者に確認し、建物の住所を通行許可と考えないでください。' },
       {
         q: 'MRT や LRT ならどこから行くのが便利？',
         a: '観光署は近隣駅として三多商圈を掲載しています。位置の手がかりで、出口や徒歩分数を確認したものではありません。MRTの当日の運行、出口、必要な介助を確認してください。 高雄展示館駅は近隣駅として掲載されています。当日のLRT運行、経路、歩行者横断を確認し、固定の徒歩分数を前提にしないでください。'
@@ -596,7 +596,7 @@ export const home: Record<Locale, HomeContent> = {
       title: '出典',
       body: [
         'Googleマップの手動確認記録。リアルタイム同期ではありません',
-        '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。'
+        '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。'
       ]
     }
   }
@@ -627,7 +627,7 @@ export const floorsPage: Record<Locale, SubContent> = {
           },
           {
             name: '原觀景區與高樓層',
-            desc: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。'
+            desc: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。'
           }
         ],
         body: '專業建築資料把用途歸為旅館／辦公／零售的複合建築，這不是當日進駐或營業名單。低、中、高樓層的概念導覽也不等於可自由入內；每個單位的開放、樓層、訪客登記和電梯權限要分別確認。'
@@ -635,7 +635,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       {
         kicker: 'Current status',
         title: '目前營業現況',
-        body: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
+        body: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
       }
     ],
     faq: [
@@ -646,7 +646,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       },
       {
         q: '高雄85大樓目前還有營業嗎？',
-        a: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。未確認觀景台重開日期、現行票價或一般訪客入內時間。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
+        a: '2026年10月30日核對：交通部觀光署景點頁仍標示37–85樓整修暫不開放。這是觀光參觀狀態，不能推論整棟停用，也不能證明任何一家旅宿、商店或辦公單位正在營業。觀景台重開日期、票價與參觀時段請查觀光署及營運單位公告。 本頁介紹建築地標，不是CTtraveller Suit或其他住宿業者的官網。原地圖連結帶有住宿名稱，但2026年10月30日介面顯示「高雄85大樓／公寓大廈」。不能由這個點位判定特定業者的身分、合法登記、樓層或營業狀態；訂房前逐一向該業者核對。'
       }
     ]
   },
@@ -673,11 +673,11 @@ export const floorsPage: Record<Locale, SubContent> = {
           },
           {
             name: 'Visitors and private premises',
-            desc: 'This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.'
+            desc: 'This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.'
           },
           {
             name: 'Former deck and upper floors',
-            desc: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed.'
+            desc: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours.'
           }
         ],
         body: 'The professional building record classifies the tower as hotel/office/retail mixed use, not a current tenant or trading directory. A conceptual floor guide does not mean free indoor access; confirm each unit’s opening, floor, visitor registration and lift permissions separately.'
@@ -685,7 +685,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       {
         kicker: 'Current status',
         title: 'Current operating status',
-        body: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.'
+        body: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.'
       }
     ],
     faq: [
@@ -699,7 +699,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       },
       {
         q: 'Is the 85 Sky Tower still open?',
-        a: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. No reopening date, current deck ticket price or general indoor visiting hours has been confirmed. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. That listing does not verify a particular operator’s identity, registration, floor or trading status; check each with the operator before booking.'
+        a: 'Checked 30 October 2026: the Tourism Administration attraction page still lists floors 37–85 as temporarily closed for renovation. This is visitor-attraction information, not proof that the whole building is unused or that any particular hotel, shop or office is operating. See the Tourism Administration and venue operator for reopening, tickets and visiting hours. This guide covers the building landmark, not CTtraveller Suit or another lodging operator. The original map link carries a lodging name, but the interface displayed “85 Sky Tower / apartment building” on 30 October 2026. Before booking, look up the property in the official lodging registry and ask the operator for the floor and entrance.'
       }
     ]
   },
@@ -723,11 +723,11 @@ export const floorsPage: Record<Locale, SubContent> = {
           },
           {
             name: '一般客と私有施設',
-            desc: '本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。'
+            desc: '本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。'
           },
           {
             name: 'かつての展望台と上層階',
-            desc: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。'
+            desc: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。'
           }
         ],
         body: '専門建築資料はホテル／オフィス／商業の複合用途と分類しますが、現在の入居・営業一覧ではありません。階層の概念案内も自由な館内見学を保証しません。各施設の営業、階、来訪登録、エレベーター権限を個別に確認してください。'
@@ -735,7 +735,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       {
         kicker: 'Current status',
         title: '現在の営業状況',
-        body: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。'
+        body: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。'
       }
     ],
     faq: [
@@ -749,7 +749,7 @@ export const floorsPage: Record<Locale, SubContent> = {
       },
       {
         q: '85 大樓は今も営業していますか？',
-        a: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、現行料金、一般客の館内見学時間は未確認です。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。特定業者の身元、登録、階数、営業状況は確認できません。予約前に各業者へ個別に確認してください。'
+        a: '2026年10月30日確認：観光署の観光スポットページは37–85階を工事のため一時非公開と掲載しています。観光見学の情報であり、建物全体が使われていないことや、特定の宿泊施設・店舗・事務所が営業していることを示すものではありません。展望台の再開日、料金、見学時間は観光署と運営者の案内をご覧ください。 本ガイドの対象は建築ランドマークで、CTtraveller Suitなどの宿泊事業者の公式サイトではありません。元の地図リンクには宿泊名が含まれますが、2026年10月30日の画面は「高雄85大樓／共同住宅」を表示しました。予約前に公的な宿泊施設検索で登録を調べ、階数と入口を施設に確認してください。'
       }
     ]
   }
@@ -765,7 +765,7 @@ export const transportPage: Record<Locale, SubContent> = {
         kicker: 'By transit',
         title: '四種抵達方式',
         list: [
-          { name: '捷運｜紅線 R8 三多商圈站', desc: '觀光署鄰近交通清單列三多商圈站；這是位置線索，不是核實過的出口或步行時間。請先查高雄捷運當日服務、出口及所需協助。' },
+          { name: '捷運｜紅線 R8 三多商圈站', desc: '搭捷運紅線到 R8 三多商圈站，再往自強三路及85大樓方向走。需要電梯時，可先查高雄捷運的站內無障礙指引。' },
           { name: '輕軌｜高雄展覽館站', desc: '觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。' },
           { name: '公車｜85大樓站', desc: '觀光署列「八五大樓」等鄰近公車站。路線編號、班距、末班及停靠變更請向公車營運方確認，本頁不把舊路線表當現行班表。' },
           { name: '開車｜先確認目的入口', desc: '以確認過的目的單位門牌和入口導航，先向司機或當地管理單位核對合法上下車及停車安排；不保證固定行車路線或抵達時間。' }
@@ -774,16 +774,16 @@ export const transportPage: Record<Locale, SubContent> = {
       {
         kicker: 'Parking',
         title: '停車怎麼選',
-        body: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場，只能作為查詢線索，不代表本日營業、合法上下車點、空位、費率或完整無障礙路線已核實。出發前向停車場或當地管理單位確認，不保證一定停得到。',
+        body: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場。行前可向業者查詢空位、費率、無障礙動線及上下車位置。',
         list: [
           { name: '合法上下車', desc: '以確認過的目的單位門牌和入口導航，先向司機或當地管理單位核對合法上下車及停車安排；不保證固定行車路線或抵達時間。' },
           {
             name: '空位與費率',
-            desc: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場，只能作為查詢線索，不代表本日營業、合法上下車點、空位、費率或完整無障礙路線已核實。出發前向停車場或當地管理單位確認，不保證一定停得到。'
+            desc: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場。行前可向業者查詢空位、費率、無障礙動線及上下車位置。'
           },
           {
             name: '步行與協助',
-            desc: '三多商圈、85大樓外觀、總圖、展覽館與愛河灣可作為個別地點的規劃清單，不是已勘查的連續步道。各場館和公共空間的開放、過街、施工及天候條件需分別確認；不以夜景照片保證夜間安全。'
+            desc: '從三多商圈出發，依序看85大樓外觀、總圖與高雄展覽館。有時間再沿港灣往愛河灣走。過街請走行人穿越道，夜間選擇照明充足的街道。'
           }
         ]
       }
@@ -791,11 +791,11 @@ export const transportPage: Record<Locale, SubContent> = {
     faq: [
       {
         q: '搭捷運或輕軌怎麼去高雄85大樓最方便？',
-        a: '觀光署鄰近交通清單列三多商圈站；這是位置線索，不是核實過的出口或步行時間。請先查高雄捷運當日服務、出口及所需協助。 觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。'
+        a: '搭捷運紅線到 R8 三多商圈站，再往自強三路及85大樓方向走。需要電梯時，可先查高雄捷運的站內無障礙指引。 觀光署列高雄展覽館站為鄰近站點。請查輕軌當日服務、路線和行人過街條件；不保證固定步行分鐘數。'
       },
       {
         q: '高雄85大樓附近有停車場嗎？',
-        a: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場，只能作為查詢線索，不代表本日營業、合法上下車點、空位、費率或完整無障礙路線已核實。出發前向停車場或當地管理單位確認，不保證一定停得到。'
+        a: '觀光署周邊交通清單列有榮帝苓雅三多站、高興昌第二、實全中華路等停車場。行前可向業者查詢空位、費率、無障礙動線及上下車位置。'
       },
       { q: '開車怎麼去？', a: '以確認過的目的單位門牌和入口導航，先向司機或當地管理單位核對合法上下車及停車安排；不保證固定行車路線或抵達時間。' }
     ]
@@ -830,7 +830,7 @@ export const transportPage: Record<Locale, SubContent> = {
       {
         kicker: 'Parking',
         title: 'How to choose parking',
-        body: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. These are research leads, not verified current operation, legal drop-off, spaces, charges or complete accessible routes. Confirm with the parking operator or local authority before travel; availability is not guaranteed.',
+        body: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. Before driving, check rates, available spaces, accessible access and designated drop-off points with the car park operator.',
         list: [
           {
             name: 'Legal drop-off',
@@ -838,11 +838,11 @@ export const transportPage: Record<Locale, SubContent> = {
           },
           {
             name: 'Spaces and charges',
-            desc: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. These are research leads, not verified current operation, legal drop-off, spaces, charges or complete accessible routes. Confirm with the parking operator or local authority before travel; availability is not guaranteed.'
+            desc: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. Before driving, check rates, available spaces, accessible access and designated drop-off points with the car park operator.'
           },
           {
             name: 'Walking and assistance',
-            desc: 'Sanduo Shopping District, the tower exterior, Main Public Library, Exhibition Center and Love River Bay are separate places to consider, not an audited continuous footpath. Check each venue’s access, crossings, works and weather. Night photographs do not establish night-time safety.'
+            desc: 'Start in the Sanduo Shopping District and head toward the tower exterior, Main Public Library and Exhibition Center. Continue to Love River Bay if time allows. Follow marked crossings and choose well-lit streets after dark.'
           }
         ]
       }
@@ -854,7 +854,7 @@ export const transportPage: Record<Locale, SubContent> = {
       },
       {
         q: 'Are there parking lots near the 85 Sky Tower?',
-        a: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. These are research leads, not verified current operation, legal drop-off, spaces, charges or complete accessible routes. Confirm with the parking operator or local authority before travel; availability is not guaranteed.'
+        a: 'The Tourism Administration nearby-transport list names Rongdi Lingya Sanduo Station, Gaoxingchang 2nd and Shiquan Zhonghua Road parking. Before driving, check rates, available spaces, accessible access and designated drop-off points with the car park operator.'
       },
       {
         q: 'How do I drive there?',
