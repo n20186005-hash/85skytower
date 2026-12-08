@@ -24,7 +24,7 @@ export function harborAlternate(site: string, stop?: HarborStop) {
 
 export const harbor = {
   "zh": {
-    "title": "高雄港灣半日遊｜新光碼頭、光榮碼頭、真愛碼頭到駁二",
+    "title": "高雄港灣半日遊｜輕軌 C8 到 C12、新光碼頭到駁二",
     "intro": "從輕軌 C8 高雄展覽館站附近的新光碼頭出發，沿港灣走到駁二大義區，全程預留約 3–4 小時。若打算看室內展覽，從最後入場時間倒推出發時間。",
     "back": "查看高雄港灣半日路線",
     "sections": [
@@ -59,7 +59,7 @@ export const harbor = {
     ]
   },
   "en": {
-    "title": "Kaohsiung Harbor Half-Day Itinerary: Singuang Pier to Pier-2",
+    "title": "Kaohsiung Harbor Half-Day Itinerary: Light Rail C8 to C12",
     "intro": "Start at Singuang Pier near C8 Kaohsiung Exhibition Center and follow the waterfront to Pier-2’s Dayi warehouses. Allow 3–4 hours. If you plan to see an indoor exhibition, work backward from last admission.",
     "back": "See the Kaohsiung harbor half-day route",
     "sections": [
@@ -94,7 +94,7 @@ export const harbor = {
     ]
   },
   "ja": {
-    "title": "高雄港の半日コース｜新光碼頭・光栄碼頭・真愛碼頭から駁二へ",
+    "title": "高雄港の半日コース｜ライトレールC8からC12・新光碼頭から駁二へ",
     "intro": "C8高雄展覧館駅近くの新光碼頭から、港沿いに駁二の大義倉庫群へ。約3〜4時間が目安です。屋内展示を見る場合は、最終入場時刻から逆算して出発します。",
     "back": "高雄港の半日コースを見る",
     "sections": [

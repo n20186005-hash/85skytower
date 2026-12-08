@@ -1,5 +1,6 @@
 ---
-import { harbor, harborAlternate, stops, harborPath } from '../data/harbor';
+import { harborEntry } from '../data/arrival-guides';
+import { harborAlternate, stops, harborPath } from '../data/harbor';
 import AttractionReviews from './AttractionReviews.astro';
 import { attractionPath } from '../data/attractions';
 import { topicMap, topicPhotos, topicVisits } from '../data/topic-visit';
@@ -82,6 +83,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
     <p class="kicker mt-8">{groupLabel} · {topic.keyword}</p>
     <h1 class="mt-4 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{topic.h1}</h1>
     <p class="mt-6 max-w-3xl text-lg leading-8 text-white/80">{topic.lead}</p>
+    {(harborStop || topic.slug === 'itineraries/half-day') && <a href={harborPath(locale)} class="mt-4 inline-block font-bold text-[#9fe1d9]">{harborEntry[locale]} →</a>}
 
     {photo && <figure class="mt-8">
       <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={image} width={photo.width} height={photo.height} alt={visit.place} />
@@ -168,7 +170,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
         <p class="text-xs font-black tracking-[.12em] text-[#e4b572]">全部主題</p>
         <h3 class="mt-2 text-lg font-black">{TOPIC_UI.guideHub}</h3>
       </a>
-      {(harborStop || topic.slug === 'itineraries/half-day') && <a href={harborPath(locale)} class="card rounded-2xl p-5 font-bold hover:bg-white/7">{harbor[locale].back} →</a>}
+
       {topic.group === 'nearby' && <a href={attractionPath(locale)} class="card rounded-2xl p-5 transition hover:bg-white/7">
         <h3 class="text-lg font-black">查看全部周邊景點</h3>
       </a>}

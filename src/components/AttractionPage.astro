@@ -1,5 +1,6 @@
 ---
-import { harbor, stops, harborPath } from '../data/harbor';
+import { arrivalGuides, arrivalHeading, arrivalSource, harborEntry } from '../data/arrival-guides';
+import { stops, harborPath } from '../data/harbor';
 import AttractionReviews from './AttractionReviews.astro';
 import { attractionReviews, reviewMap } from '../data/attraction-reviews';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -63,7 +64,13 @@ const path = attractionPath(locale, place?.slug);
 const site = Astro.site?.href ?? SITE_URL;
 const canonical = new URL(path, site).href;
 const title = place ? `${name} | ${ui.all}` : ui.all;
-const description = place ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : ui.intro;
+const cijinWalk = ['cijin-old-street', 'cijin-tianhou-temple', 'kaohsiung-lighthouse'];
+const cijinStops = place && cijinWalk.includes(place.slug)
+  ? cijinWalk.flatMap((slug) => attractions.filter((entry) => entry.slug === slug && slug !== place.slug))
+  : [];
+const arrival = place ? arrivalGuides[place.slug]?.[locale] : undefined;
+const onHarborWalk = stops.some((entry) => entry.slug === place?.slug);
+const description = arrival?.intro ?? (place ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : ui.intro);
 const hreflangLinks = attractionAlternates(site, place?.slug);
 const langLinksOverride = locales.map((code) => ({
   locale: code,
@@ -120,7 +127,8 @@ const jsonLd = place ? [{
       {place && <><span class="px-2">/</span><a href={attractionPath(locale)}>{ui.directory}</a></>}
     </nav>
     <h1 class="mt-8 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{name}</h1>
-    <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{description}</p>
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{place && arrival ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : description}</p>
+    {onHarborWalk && <a href={harborPath(locale)} class="mt-4 inline-block font-bold text-[#9fe1d9]">{harborEntry[locale]} →</a>}
     {place && (
       <>
         <div class="mt-6 flex flex-wrap items-center gap-5">
@@ -137,6 +145,17 @@ const jsonLd = place ? [{
   </section>
   {place ? (
     <div class="mx-auto max-w-5xl space-y-11 px-5 py-12 lg:px-8">
+      {arrival && <section>
+        <h2 class="text-2xl font-black">{arrivalHeading[locale]}</h2>
+        <p class="mt-3 leading-7 text-white/80">{arrival.intro}</p>
+        <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-white/80">
+          {arrival.steps.map((step) => <li>{step}</li>)}
+        </ol>
+        {cijinStops.length > 0 && <ul class="mt-4 flex flex-wrap gap-4">
+          {cijinStops.map((entry) => <li><a class="font-bold text-[#9fe1d9]" href={attractionPath(locale, entry.slug)}>{entry.name[locale]} →</a></li>)}
+        </ul>}
+        <a class="mt-3 inline-block text-[#9fe1d9]" href={arrival.source}>{arrivalSource[locale]} ↗</a>
+      </section>}
       <section>
         <h2 class="text-2xl font-black">{ui.about}</h2>
         <p class="mt-4 leading-7 text-white/80">{experience}</p>
@@ -161,7 +180,7 @@ const jsonLd = place ? [{
       <section>
         <h2 class="text-2xl font-black">{ui.route}</h2>
         <ol class="mt-4 list-decimal space-y-3 pl-6 leading-7 text-white/80">
-          <li>{ui.addressTip(name)}</li><li>{description}</li><li>{next}</li>
+          <li>{ui.addressTip(name)}</li><li>{place.highlight[locale]}</li><li>{next}</li>
         </ol>
       </section>
       <section>
@@ -172,7 +191,6 @@ const jsonLd = place ? [{
         <h2 class="text-2xl font-black">{ui.stay}</h2>
         <p class="mt-4 leading-7 text-white/80">{ui.sleep}</p>
       </section>
-      {stops.some((entry) => entry.slug === place.slug) && <a href={harborPath(locale)} class="card block rounded-2xl p-5 font-bold hover:bg-white/7">{harbor[locale].back} →</a>}
       <AttractionReviews slug={place.slug} {mapUrl} {locale} />
       <section>
         <h2 class="text-2xl font-black">{ui.faq}</h2>
