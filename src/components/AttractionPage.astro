@@ -1,0 +1,202 @@
+---
+import AttractionReviews from './AttractionReviews.astro';
+import { attractionReviews, reviewMap } from '../data/attraction-reviews';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import { locales, localeMeta, type Locale } from '../i18n';
+import { attractions, attractionAlternates, attractionManagers, attractionPath, attractionVisitInfo, mapSearch, nearbyAttractions, type Attraction } from '../data/attractions';
+
+const { locale, place } = Astro.props as { locale: Locale; place: Attraction | null };
+const ui = {
+  zh: {
+    all: '高雄85大樓周邊景點', home: '高雄85大樓旅遊指南', directory: '全部周邊景點',
+    intro: '從85大樓出發，依行政區挑選港灣、旗津、鹽埕和高雄市區的景點。',
+    about: '關於', manager: '管理主體', facts: '基本資訊', address: '地址', district: '行政區',
+    access: '交通方式', route: '遊覽路線', photos: '拍照建議',
+    hours: '開放時間與費用', condition: '室內空間及活動請查場館公告。戶外區域遇活動或施工時，依現場標示通行。',
+    verify: '查看地點與營運資訊', rating: '遊客評價', review: '查看這個景點的 Google 地圖評價',
+    faq: '常見問題', sources: '資料來源', official: '交通部觀光署景點資料', photo: '照片來源',
+    nearby: '順遊景點', map: 'Google 地圖', directions: '從85大樓前往',
+    transit: (s: string) => s === 'ferry' ? '先到鼓山輪渡站，再搭船到旗津。下船後按地圖沿街道前往；較遠的海岸景點可轉乘公車或騎自行車。' : `可搭捷運或輕軌至 ${s} 站，再按地圖步行。從85大樓出發可用下方路線連結查當日轉乘。`,
+    addressTip: (n: string) => `把地圖目的地設為「${n}」，抵達後先看入口、開放範圍及當日公告。`,
+    next: (n: string) => `看完主要景觀後，可把「${n}」排成下一站，依兩地入口規劃步行或轉乘。`,
+    framing: '先拍一張包含周圍環境的全景，再移近取景。住宅、展間和宗教場地先看攝影規則，拍攝時留出通道。',
+    stay: '住宿區位', sleep: '若還安排85大樓與港灣，三多商圈適合串聯捷運與輕軌；主要逛鹽埕或搭渡輪時，可找靠近捷運橘線的住宿。',
+    questions: ['怎麼從85大樓過來？', '可以和哪裡一起逛？', '現場可以拍照嗎？', '在哪裡查開放資訊？', '到訪時先看什麼？'],
+  },
+  en: {
+    all: 'Attractions near 85 Sky Tower', home: '85 Sky Tower Travel Guide', directory: 'All nearby attractions',
+    intro: 'Plan stops around Kaohsiung Harbor, Cijin, Yancheng and the city center by district.',
+    about: 'About', manager: 'Operator', facts: 'Visitor information', address: 'Address', district: 'District',
+    access: 'Getting there', route: 'Suggested visit', photos: 'Photography',
+    hours: 'Opening hours and admission', condition: 'Check the venue for indoor opening hours and event tickets. In outdoor areas, follow posted notices during events or construction.',
+    verify: 'Find the venue and its opening information', rating: 'Visitor reviews', review: 'Read Google Maps reviews for this attraction',
+    faq: 'Frequently asked questions', sources: 'Sources', official: 'Taiwan Tourism Administration attraction data', photo: 'Photo source',
+    nearby: 'Other nearby stops', map: 'Google Maps', directions: 'Directions from 85 Sky Tower',
+    transit: (s: string) => s === 'ferry' ? 'Take the ferry from Gushan Ferry Pier to Cijin. Follow the map from the landing. A bus or bicycle can help with the farther coastal stops.' : `Take the MRT or light rail to station ${s}, then follow the map on foot. The directions link shows connections from 85 Sky Tower.`,
+    addressTip: (n: string) => `Set your destination to ${n}. Start at the entrance and check posted access and event notices.`,
+    next: (n: string) => `Continue to ${n} if you have time. Plan the walk or transfer between the two entrances.`,
+    framing: 'Start with a wide view showing the setting, then move in for detail. Check photography rules at homes, galleries and places of worship, and keep paths clear.',
+    stay: 'Where to stay', sleep: 'Sanduo Shopping District works well for a tower and harbor itinerary. For Yancheng and ferry trips, consider a stay near the MRT Orange Line.',
+    questions: ['How do I get here from 85 Sky Tower?', 'What can I visit next?', 'Can I take photos?', 'Where can I check hours?', 'What should I look for first?'],
+  },
+  ja: {
+    all: '高雄85大樓の周辺スポット', home: '高雄85大樓観光ガイド', directory: '周辺スポット一覧',
+    intro: '高雄港、旗津、鹽埕、市街地の見どころを、地区ごとに選べます。',
+    about: 'スポット紹介', manager: '運営・管理', facts: '基本情報', address: '住所', district: '地区',
+    access: 'アクセス', route: '見学ルート', photos: '撮影のポイント',
+    hours: '開館時間と入場料', condition: '屋内施設の開館時間やイベント料金は施設の案内をご覧ください。屋外は工事や催しの際に現地の表示に従ってください。',
+    verify: '地図と営業案内を見る', rating: '訪問者の口コミ', review: 'このスポットの Google マップの口コミを見る',
+    faq: 'よくある質問', sources: '情報源', official: '台湾交通部観光署の観光データ', photo: '写真提供元',
+    nearby: 'あわせて訪ねたい場所', map: 'Google マップ', directions: '高雄85大樓からの経路',
+    transit: (s: string) => s === 'ferry' ? '鼓山フェリー乗り場から旗津へ渡ります。下船後は地図を見て進み、海岸沿いの離れた場所へはバスや自転車も利用できます。' : `MRTまたはライトレールの ${s} 駅で降り、地図を見ながら歩きます。高雄85大樓からの乗り継ぎは経路リンクで確認できます。`,
+    addressTip: (n: string) => `地図の目的地を「${n}」に設定し、入口で見学できる範囲や当日の案内を確認します。`,
+    next: (n: string) => `時間があれば次に「${n}」へ。両方の入口を地図で見て、徒歩か乗り継ぎかを決めます。`,
+    framing: 'まず周囲を含めた全景を撮り、次に細部に寄ります。住宅地、展示室、宗教施設では撮影ルールを守り、通路を空けてください。',
+    stay: '宿泊エリア', sleep: '高雄85大樓と港を巡るなら三多商圏が便利です。鹽埕やフェリーを中心に回るなら、MRTオレンジ線沿いも選べます。',
+    questions: ['高雄85大樓からどう行きますか？', '次にどこへ行けますか？', '写真は撮れますか？', '開館時間はどこで調べますか？', '最初に何を見ればいいですか？'],
+  },
+}[locale];
+const name = place?.name[locale] ?? ui.all;
+const path = attractionPath(locale, place?.slug);
+const site = Astro.site?.href ?? SITE_URL;
+const canonical = new URL(path, site).href;
+const title = place ? `${name} | ${ui.all}` : ui.all;
+const description = place ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : ui.intro;
+const hreflangLinks = attractionAlternates(site, place?.slug);
+const langLinksOverride = locales.map((code) => ({
+  locale: code,
+  href: attractionPath(code, place?.slug),
+  label: localeMeta[code].label,
+}));
+const langHome = locale === 'zh' ? '/' : `/${locale}/`;
+const byDistrict = Map.groupBy(attractions, (entry) => entry.district);
+const districts: Record<string, [string, string]> = {
+  '苓雅區': ['Lingya', '苓雅区'], '前鎮區': ['Cianjhen', '前鎮区'], '鼓山區': ['Gushan', '鼓山区'],
+  '新興區': ['Sinsing', '新興区'], '前金區': ['Cianjin', '前金区'], '鹽埕區': ['Yancheng', '鹽埕区'],
+  '旗津區': ['Cijin', '旗津区'], '三民區': ['Sanmin', '三民区'], '鳳山區': ['Fengshan', '鳳山区'],
+};
+const districtLabel = (district: string) => locale === 'zh' ? district : districts[district]?.[locale === 'en' ? 0 : 1] ?? district;
+const nearby = place ? nearbyAttractions(place) : [];
+const review = place ? attractionReviews[place.slug] : undefined;
+const mapUrl = review ? reviewMap(review.cid) : place ? mapSearch(`${place.name.zh} 高雄市${place.district}`) : '';
+const directions = place ? 'https://www.google.com/maps/dir/?api=1&origin=22.611047,120.30037&destination=' +
+  encodeURIComponent(`${place.lat},${place.lon}`) : undefined;
+const manager = place ? attractionManagers[place.slug] : undefined;
+const official = place ? 'https://media.taiwan.net.tw/zh-tw/portal/travel/details/' + place.id.toLowerCase() : '';
+const visit = place ? attractionVisitInfo[place.slug] : undefined;
+const opening = visit?.summary[locale] ?? ui.condition;
+const transit = place ? ui.transit(place.station) : '';
+const next = nearby[0] ? ui.next(nearby[0].name[locale]) : '';
+const experience = place ? place.experience[locale] + (locale === 'en' ? '.' : '。') : '';
+const answers = place ? [transit, next, ui.framing, opening, experience] : [];
+const image = place?.photo ? `/images/attractions/${place.slug}.webp` : undefined;
+const jsonLd = place ? [{
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'TouristAttraction', name, description, url: canonical, hasMap: mapUrl,
+      address: { '@type': 'PostalAddress', addressLocality: '高雄市', streetAddress: place.district + place.address, addressCountry: 'TW' },
+      geo: { '@type': 'GeoCoordinates', latitude: place.lat, longitude: place.lon },
+      ...(image ? { image: new URL(image, site).href } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: ui.home, item: new URL(langHome, site).href },
+        { '@type': 'ListItem', position: 2, name: ui.all, item: new URL(attractionPath(locale), site).href },
+        { '@type': 'ListItem', position: 3, name, item: canonical },
+      ],
+    },
+  ],
+}] : [];
+---
+
+<BaseLayout {locale} {title} {description} {path} {hreflangLinks} {langLinksOverride} {jsonLd} showSiteSources={false} mapLink={mapUrl || undefined} socialImage={image}>
+  <section class="section-rule mx-auto max-w-5xl px-5 pb-10 pt-12 lg:px-8">
+    <nav class="text-sm text-white/80">
+      <a href={langHome}>{ui.home}</a>
+      {place && <><span class="px-2">/</span><a href={attractionPath(locale)}>{ui.directory}</a></>}
+    </nav>
+    <h1 class="mt-8 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{name}</h1>
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{description}</p>
+    {place && (
+      <>
+        <div class="mt-6 flex flex-wrap items-center gap-5">
+          <a class="rounded-full bg-[#e4b572] px-6 py-3 font-bold text-[#07171c]" href={mapUrl}>{ui.map}</a>
+          <a class="font-bold text-[#9fe1d9]" href={directions}>{ui.directions} ↗</a>
+          <a class="font-bold text-[#9fe1d9]" href="#reviews">{review ? `${review.score} / 5 · ` : ''}{ui.rating}</a>
+        </div>
+        {image && <figure class="mt-8">
+          <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={image} alt={name} width={place.photo.width} height={place.photo.height} />
+          <figcaption class="mt-2 text-sm text-white/70"><a href={place.photo.source}>{ui.photo} ↗</a></figcaption>
+        </figure>}
+      </>
+    )}
+  </section>
+  {place ? (
+    <div class="mx-auto max-w-5xl space-y-11 px-5 py-12 lg:px-8">
+      <section>
+        <h2 class="text-2xl font-black">{ui.about}</h2>
+        <p class="mt-4 leading-7 text-white/80">{experience}</p>
+        {manager && <p class="mt-4 leading-7"><strong>{ui.manager}</strong> · <a class="text-[#9fe1d9]" href={manager.url}>{manager.name[locale]}</a></p>}
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.facts}</h2>
+        <dl class="card mt-4 grid gap-4 rounded-2xl p-5 sm:grid-cols-2">
+          <div><dt class="font-bold text-[#9fe1d9]">{ui.district}</dt><dd class="mt-1">{districtLabel(place.district)}</dd></div>
+          <div><dt class="font-bold text-[#9fe1d9]">{ui.address}</dt><dd class="mt-1" lang="zh-Hant"><a href={mapUrl}>{place.district}{place.address}</a></dd></div>
+        </dl>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.hours}</h2>
+        <p class="mt-4 leading-7 text-white/80">{opening}</p>
+        <a class="mt-3 inline-block text-[#9fe1d9]" href={visit?.url ?? official}>{ui.verify} ↗</a>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.access}</h2>
+        <p class="mt-4 leading-7 text-white/80">{transit}</p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.route}</h2>
+        <ol class="mt-4 list-decimal space-y-3 pl-6 leading-7 text-white/80">
+          <li>{ui.addressTip(name)}</li><li>{description}</li><li>{next}</li>
+        </ol>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.photos}</h2>
+        <p class="mt-4 leading-7 text-white/80">{ui.framing}</p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.stay}</h2>
+        <p class="mt-4 leading-7 text-white/80">{ui.sleep}</p>
+      </section>
+      <AttractionReviews slug={place.slug} {mapUrl} {locale} />
+      <section>
+        <h2 class="text-2xl font-black">{ui.faq}</h2>
+        <div class="mt-4 divide-y divide-white/10">
+          {ui.questions.map((question, index) => <details class="py-4"><summary class="font-bold">{question}</summary><p class="mt-3 leading-7 text-white/80">{answers[index]}</p></details>)}
+        </div>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.nearby}</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-3">
+          {nearby.map((entry) => <li><a class="card block rounded-2xl p-4 hover:bg-white/7" href={attractionPath(locale, entry.slug)}>{entry.name[locale]}</a></li>)}
+        </ul>
+      </section>
+      <section>
+        <h2 class="text-2xl font-black">{ui.sources}</h2>
+        <a class="mt-4 inline-block text-[#9fe1d9]" href={official}>{ui.official} ↗</a>
+      </section>
+    </div>
+  ) : (
+    <section class="mx-auto max-w-5xl space-y-10 px-5 py-12 lg:px-8">
+      {[...byDistrict].map(([district, places]) => <section>
+        <h2 class="text-2xl font-black" >{districtLabel(district)}</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {places.map((entry) => <li><a class="card block rounded-2xl p-4 hover:bg-white/7" href={attractionPath(locale, entry.slug)}>{entry.name[locale]}</a></li>)}
+        </ul>
+      </section>)}
+    </section>
+  )}
+</BaseLayout>

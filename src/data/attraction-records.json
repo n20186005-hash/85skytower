@@ -1,0 +1,1046 @@
+[
+  {
+    "slug": "chen-zhong-he-memorial",
+    "id": "Attraction_397000000A_000085",
+    "station": "R8",
+    "name": {
+      "zh": "陳中和紀念館",
+      "en": "Chen Zhong-he Memorial Hall",
+      "ja": "陳中和記念館"
+    },
+    "highlight": {
+      "zh": "陳氏家族宅邸以拱廊和柱列呈現港都商人住宅的尺度",
+      "en": "The arcades and columns of the Chen family residence reveal the scale of a port merchant’s home",
+      "ja": "陳家の邸宅を囲むアーチと列柱に、港町の商人の暮らしがしのばれます"
+    },
+    "district": "苓雅區",
+    "address": "苓東路14號",
+    "lat": 22.61344,
+    "lon": 120.29558,
+    "photo": {
+      "source": "https://zaphkielyang.blogspot.com/2012/04/blog-post_28.html",
+      "width": 800,
+      "height": 534
+    },
+    "experience": {
+      "zh": "先從街上看門樓與主屋的前後關係，再留意正面的柱列；室內參觀可先向紀念館詢問安排",
+      "en": "From the street, compare the gate with the main residence and look for the front colonnade. Ask the memorial hall about indoor visits",
+      "ja": "通りから門と主屋の位置関係を見て、正面の列柱に注目します。屋内見学は記念館へお問い合わせください"
+    }
+  },
+  {
+    "slug": "mld-tai-aluminum",
+    "id": "Attraction_397000000A_000898",
+    "station": "C7",
+    "name": {
+      "zh": "MLD台鋁",
+      "en": "MLD Tai-Aluminum",
+      "ja": "MLD台鋁"
+    },
+    "highlight": {
+      "zh": "從舊鋁業廠房的高跨空間看工業建築如何轉作餐飲與休閒",
+      "en": "Look for the tall industrial bays of the former aluminum plant, now used for dining and leisure",
+      "ja": "旧アルミ工場の大空間が飲食や憩いの場に変わった様子を見られます"
+    },
+    "district": "前鎮區",
+    "address": "忠勤路8號",
+    "lat": 22.60394,
+    "lon": 120.3037,
+    "photo": {
+      "source": "https://www.tjcreativeculture.com/entry/2024/04/06/171600",
+      "width": 800,
+      "height": 600
+    },
+    "experience": {
+      "zh": "從舊廠房外側看屋頂和外牆，進入商場後再觀察舊有空間如何容納現在的店面；適合排在港灣散步前後用餐",
+      "en": "Compare the roof and exterior with the spaces that now house shops. This is an easy meal stop before or after the waterfront",
+      "ja": "旧工場の屋根と外壁を見てから、現在の店舗が建物にどう収まっているかを観察します。港の散歩前後の食事にも便利です"
+    }
+  },
+  {
+    "slug": "labor-park",
+    "id": "Attraction_397000000A_000658",
+    "station": "R7",
+    "name": {
+      "zh": "勞工公園",
+      "en": "Kaohsiung Labor Park",
+      "ja": "高雄労工公園"
+    },
+    "highlight": {
+      "zh": "從獅甲一帶的街區走進公園樹蔭，在熱鬧幹道旁留一段休息時間",
+      "en": "Step into the park’s shade in Shijia for a break from the surrounding main roads",
+      "ja": "獅甲の街から木陰に入り、幹線道路沿いのにぎわいを離れてひと休みできます"
+    },
+    "district": "前鎮區",
+    "address": "中山三路",
+    "lat": 22.60726,
+    "lon": 120.30931,
+    "photo": {
+      "source": "https://tourmate.tw/detail.aspx?p=438&q=162",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "可從獅甲站先進公園走一圈，再去台鋁；遇假日花市，可把攤區和樹蔭步道都留進行程",
+      "en": "Loop through the park from Shijia Station before heading to MLD. If the flower market is on, leave time for both the stalls and the shaded paths",
+      "ja": "獅甲駅から公園を一周して台鋁へ。休日の花市に重なれば、露店と木陰の散歩を合わせて楽しめます"
+    }
+  },
+  {
+    "slug": "glory-pier",
+    "id": "Attraction_397000000A_000084",
+    "station": "C10",
+    "name": {
+      "zh": "光榮碼頭",
+      "en": "Glory Pier",
+      "ja": "光栄碼頭"
+    },
+    "highlight": {
+      "zh": "沿昔日十三號軍用碼頭看愛河口與高雄港交會",
+      "en": "Follow the former military Pier 13 to see where the Love River meets Kaohsiung Harbor",
+      "ja": "旧軍用第13埠頭を歩き、愛河が高雄港へ注ぐ風景を眺めます"
+    },
+    "district": "苓雅區",
+    "address": "海邊路與新田路口",
+    "lat": 22.61843,
+    "lon": 120.29226,
+    "photo": {
+      "source": "https://khguide.com/glory-pier/",
+      "width": 950,
+      "height": 633
+    },
+    "experience": {
+      "zh": "白天可看碼頭邊界與昔日港務空間，傍晚則從欄杆內側把水面與音樂中心收進畫面",
+      "en": "In daylight, read the edge of the former port facility. At dusk, frame the water and the music center from behind the railing",
+      "ja": "日中は旧港湾施設の輪郭を見て、夕方は手すりの内側から水面と音楽センターを一緒に撮れます"
+    }
+  },
+  {
+    "slug": "urban-spotlight",
+    "id": "Attraction_397000000A_000668",
+    "station": "R9",
+    "name": {
+      "zh": "城市光廊",
+      "en": "Urban Spotlight",
+      "ja": "城市光廊"
+    },
+    "highlight": {
+      "zh": "沿五福路看光廊裝置與城市街景，傍晚可順走中央公園",
+      "en": "See the light installations along Wufu Road and continue to Central Park toward dusk",
+      "ja": "五福路沿いの照明作品と街並みを見て、夕方は中央公園へ足を延ばせます"
+    },
+    "district": "前金區",
+    "address": "中華三路6號",
+    "lat": 22.62305,
+    "lon": 120.2989,
+    "photo": {
+      "source": "https://eng.taiwan.net.tw/m1.aspx?id=4774&sNo=0002121",
+      "width": 960,
+      "height": 628
+    },
+    "experience": {
+      "zh": "沿著人行道先看固定裝置和座椅，天色轉暗後回看光色與路樹的變化",
+      "en": "Start with the installations and seating along the sidewalk. After dark, look back at how the lighting changes the street trees",
+      "ja": "歩道沿いの作品やベンチを先に見て、暗くなったら照明と街路樹の見え方を比べます"
+    }
+  },
+  {
+    "slug": "shinkuchan",
+    "id": "Attraction_397000000A_001461",
+    "station": "R9",
+    "name": {
+      "zh": "新堀江商圈",
+      "en": "Shinkuchan Shopping District",
+      "ja": "新堀江商圏"
+    },
+    "highlight": {
+      "zh": "從五福路轉入商圈小巷，逛服飾與街邊小吃",
+      "en": "Turn off Wufu Road into the shopping lanes for clothing and street snacks",
+      "ja": "五福路から路地へ入り、服飾店や屋台の軽食を楽しめます"
+    },
+    "district": "新興區",
+    "address": "五福二路與中山路口交會路口",
+    "lat": 22.62326,
+    "lon": 120.3019,
+    "photo": {
+      "source": "https://www.rtaiwanr.com/kaohsiung/kaohsiung-city/shinkuchan",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從靠中央公園的街口進去，逛到想坐下休息時可原路走回公園；傍晚拍街景時留意行人與往來車輛",
+      "en": "Enter from Central Park and return there for a break. When photographing the lanes at dusk, keep clear of traffic and shoppers",
+      "ja": "中央公園側から入り、休憩したくなったら公園へ戻れます。夕方の撮影では歩行者や車の通行を妨げないようにします"
+    }
+  },
+  {
+    "slug": "rosary-cathedral",
+    "id": "Attraction_397000000A_000626",
+    "station": "R9",
+    "name": {
+      "zh": "玫瑰聖母聖殿主教座堂",
+      "en": "Holy Rosary Cathedral",
+      "ja": "玫瑰聖母聖殿大聖堂"
+    },
+    "highlight": {
+      "zh": "從五福三路看教堂尖拱、立面與鐘樓，入內請尊重禮拜",
+      "en": "See the pointed arches, facade and bell tower from Wufu 3rd Road, and respect worship services inside",
+      "ja": "五福三路から尖頭アーチや鐘楼を眺め、堂内では礼拝に配慮してください"
+    },
+    "district": "苓雅區",
+    "address": "五福三路151號",
+    "lat": 22.62032,
+    "lon": 120.29162,
+    "photo": {
+      "source": "https://ku5553221.pixnet.net/blog/posts/12225268587",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從街道對側取完整立面，再到門廊附近看細部；彌撒或宗教活動時安靜通行",
+      "en": "Photograph the whole facade from across the street, then look at the entrance details. Keep quiet during Mass and other services",
+      "ja": "通りの反対側から正面全体を撮り、入口付近で細部を見ます。ミサや行事の際は静かに通行してください"
+    }
+  },
+  {
+    "slug": "love-pier",
+    "id": "Attraction_397000000A_001053",
+    "station": "C11",
+    "name": {
+      "zh": "真愛碼頭",
+      "en": "Love Pier",
+      "ja": "真愛碼頭"
+    },
+    "highlight": {
+      "zh": "從愛河西岸的碼頭回望港口，留意水岸步道與船舶航道之間的視角",
+      "en": "Look across the harbor from the pier on the west side of the Love River mouth",
+      "ja": "愛河河口の西岸にある埠頭から、港と船の航路を眺めます"
+    },
+    "district": "前金區",
+    "address": "五福路橋旁轉公園路可達",
+    "lat": 22.61862,
+    "lon": 120.28966,
+    "photo": {
+      "source": "https://doracat0099.pixnet.net/blog/posts/2030726218",
+      "width": 600,
+      "height": 450
+    },
+    "experience": {
+      "zh": "沿公共步道先找帆形構造，再往駁二方向延伸；拍攝時可把兩座帆形與背後港景一起構圖",
+      "en": "Find the sail-shaped structures from the public walk, then continue toward Pier-2. Frame both sails against the harbor",
+      "ja": "遊歩道から帆の形をした構造を探し、駁二方面へ歩きます。港を背景に二つの帆を一枚に入れられます"
+    }
+  },
+  {
+    "slug": "central-park",
+    "id": "Attraction_397000000A_001496",
+    "station": "R9",
+    "name": {
+      "zh": "中央公園",
+      "en": "Kaohsiung Central Park",
+      "ja": "高雄中央公園"
+    },
+    "highlight": {
+      "zh": "沿園內湖畔步道走到草地高處，向南望市區天際線",
+      "en": "Follow the lake path to higher ground and look south toward the city skyline",
+      "ja": "池沿いの道から芝生の高台へ進み、南側の街並みを眺めます"
+    },
+    "district": "新興區",
+    "address": "文橫一路5巷",
+    "lat": 22.6242,
+    "lon": 120.30185,
+    "photo": {
+      "source": "https://khh.travel/zh-tw/attractions/detail/336",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從捷運出口先沿樹蔭走到水邊，再到草地較高處看南側大樓；想避開陽光時可把文學館排在後段",
+      "en": "From the MRT, follow the shade to the water and then look south from higher ground. Pair the walk with the Literature Museum for an indoor break",
+      "ja": "MRT出口から木陰を通って池へ出た後、高台から南を眺めます。日差しを避けたいときは文学館も立ち寄れます"
+    }
+  },
+  {
+    "slug": "literature-museum",
+    "id": "Attraction_397000000A_000572",
+    "station": "R9",
+    "name": {
+      "zh": "高雄文學館",
+      "en": "Kaohsiung Literature Museum",
+      "ja": "高雄文学館"
+    },
+    "highlight": {
+      "zh": "從中央公園轉入文學館，透過地方作家與出版資料認識高雄",
+      "en": "Step from Central Park into the museum to discover Kaohsiung through local writers and publications",
+      "ja": "中央公園から文学館へ入り、地元作家や出版資料を通して高雄を知ることができます"
+    },
+    "district": "前金區",
+    "address": "民生二路39號",
+    "lat": 22.6255,
+    "lon": 120.29798,
+    "photo": {
+      "source": "https://khh.travel/zh-cn/attractions/detail/193",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "先看展覽主題再選一兩位想讀的作家；行程較短時，可把館內展覽與中央公園湖畔串成一站",
+      "en": "Read the exhibition theme and choose one or two writers to follow. On a short visit, pair the museum with the Central Park lake",
+      "ja": "展示テーマを見て、気になる作家を一、二人選んで読み進めます。短時間なら中央公園の池と合わせて回れます"
+    }
+  },
+  {
+    "slug": "film-archive",
+    "id": "Attraction_397000000A_000213",
+    "station": "O2",
+    "name": {
+      "zh": "高雄市立電影館",
+      "en": "Kaohsiung Film Archive",
+      "ja": "高雄市立映画館"
+    },
+    "highlight": {
+      "zh": "把愛河散步接到一場放映，先從片單選一部再安排抵達時間",
+      "en": "Pair a walk along the Love River with a screening and plan your arrival around the program",
+      "ja": "愛河散歩と映画鑑賞を組み合わせ、上映作品を選んでから到着時刻を決めます"
+    },
+    "district": "鹽埕區",
+    "address": "河西路10號",
+    "lat": 22.62244,
+    "lon": 120.28878,
+    "photo": {
+      "source": "https://kfa.kcg.gov.tw/tw/guide",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從河西路入口抵達後先看放映場次；想進場看完整一部片，建議把河邊散步排在開演前或散場後",
+      "en": "Check the screening times at the Hexi Road entrance. If you plan to watch a full film, fit the river walk around the show",
+      "ja": "河西路の入口から入り、上映時刻を確認します。一本通して観るなら、愛河散歩は上映の前後に組み込みます"
+    }
+  },
+  {
+    "slug": "dream-mall",
+    "id": "Attraction_397000000A_000571",
+    "station": "C5",
+    "name": {
+      "zh": "統一夢時代購物中心",
+      "en": "Dream Mall",
+      "ja": "夢時代ショッピングセンター"
+    },
+    "highlight": {
+      "zh": "在購物中心安排室內休息，想搭頂樓摩天輪再查當日營運",
+      "en": "Plan an indoor break at the mall and check the rooftop Ferris wheel’s service before riding",
+      "ja": "屋内で休憩でき、屋上観覧車に乗る場合は当日の運行案内を確認できます"
+    },
+    "district": "前鎮區",
+    "address": "中華五路789號",
+    "lat": 22.59515,
+    "lon": 120.30692,
+    "photo": {
+      "source": "https://spot.line.me/article/SPOT-1c2118f4-bf59-4a4e-8d0f-5b409254ea55",
+      "width": 942,
+      "height": 720
+    },
+    "experience": {
+      "zh": "可從輕軌站一側進商場，先安排用餐或室內購物；若搭摩天輪，把上樓和候位時間留足",
+      "en": "Enter from the light-rail side for dining or shopping. Allow time to reach the rooftop and queue if you want to ride the Ferris wheel",
+      "ja": "ライトレール側から入り、食事や買い物を先に済ませます。観覧車に乗るなら、屋上への移動と待ち時間も見込みます"
+    }
+  },
+  {
+    "slug": "228-peace-park",
+    "id": "Attraction_397000000A_000666",
+    "station": "O2",
+    "name": {
+      "zh": "高雄市二二八和平公園",
+      "en": "Kaohsiung 228 Peace Park",
+      "ja": "高雄二二八平和公園"
+    },
+    "highlight": {
+      "zh": "沿愛河進入紀念公園，在紀念碑一帶停步了解二二八歷史",
+      "en": "Leave the riverside path for the memorial park and pause at the monument to learn about the February 28 Incident",
+      "ja": "愛河沿いから公園に入り、記念碑で二二八事件の歴史に触れます"
+    },
+    "district": "鹽埕區",
+    "address": "中正四路",
+    "lat": 22.62551,
+    "lon": 120.28763,
+    "photo": {
+      "source": "https://www.kaohsiung.taiwank.jp/_kanko_2/park_228.html",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "從河畔走向紀念區，先讀碑文再看公園與舊市政地帶的相對位置；可接續市立歷史博物館",
+      "en": "Walk from the river to the memorial, read the inscription and look toward the former civic district. The Museum of History makes a natural next stop",
+      "ja": "川沿いから記念碑へ進み、碑文を読んで旧市政地区との位置関係を見ます。続いて歴史博物館へも行けます"
+    }
+  },
+  {
+    "slug": "nanhua-market",
+    "id": "Attraction_397000000A_001460",
+    "station": "O5",
+    "name": {
+      "zh": "南華商圈／南華觀光夜市",
+      "en": "Nanhua Shopping District",
+      "ja": "南華商圏"
+    },
+    "highlight": {
+      "zh": "沿南華路逛服飾、鞋店與小吃攤，適合和美麗島站一起走",
+      "en": "Browse clothing, footwear and snacks along Nanhua Road, an easy pairing with Formosa Boulevard Station",
+      "ja": "南華路沿いに服飾店や靴店、軽食の店が並び、美麗島駅と合わせて回れます"
+    },
+    "district": "新興區",
+    "address": "中正三路至民生一路段的南華路",
+    "lat": 22.63012,
+    "lon": 120.30282,
+    "photo": {
+      "source": "https://ihappyday.tw/blog/post/2025nanhua",
+      "width": 768,
+      "height": 512
+    },
+    "experience": {
+      "zh": "從美麗島站一帶走進有遮蔽的商街，先沿主街逛，再挑一條支巷找小吃；攤商時段各自不同",
+      "en": "From Formosa Boulevard Station, browse the covered main shopping lane before choosing a side lane for snacks. Individual vendors set their own hours",
+      "ja": "美麗島駅から屋根のある商店街へ入り、主通りを歩いてから路地の軽食を探します。営業時間は店ごとに異なります"
+    }
+  },
+  {
+    "slug": "museum-of-history",
+    "id": "Attraction_397000000A_000601",
+    "station": "O2",
+    "name": {
+      "zh": "高雄市立歷史博物館",
+      "en": "Kaohsiung Museum of History",
+      "ja": "高雄市立歴史博物館"
+    },
+    "highlight": {
+      "zh": "從舊市政府建築走進展館，把愛河沿線景色和高雄城市史接起來",
+      "en": "Enter the former city hall to connect the riverside setting with Kaohsiung’s civic history",
+      "ja": "旧市庁舎を訪ね、愛河沿いの風景と高雄の都市史を結び付けます"
+    },
+    "district": "鹽埕區",
+    "address": "中正四路272號",
+    "lat": 22.62695,
+    "lon": 120.2868,
+    "photo": {
+      "source": "https://khhr.kcg.gov.tw/News_Content.aspx?n=81DB8FFA63C8F95A&s=C85B0C5200C78C9C&sms=DA8EE354484A2608",
+      "width": 633,
+      "height": 561
+    },
+    "experience": {
+      "zh": "先在中正四路看舊市府正面，再入館讀展覽；時間充裕可沿愛河去看電影館或二二八和平公園",
+      "en": "See the former city hall’s facade from Zhongzheng 4th Road before entering. Continue along the river to the Film Archive or 228 Peace Park if time allows",
+      "ja": "中正四路から旧市庁舎の正面を見てから展示へ。時間があれば愛河沿いの映画館や二二八平和公園にも立ち寄れます"
+    }
+  },
+  {
+    "slug": "dome-of-light",
+    "id": "Attraction_397000000A_000226",
+    "station": "O5",
+    "name": {
+      "zh": "光之穹頂-O5R10美麗島捷運站",
+      "en": "Dome of Light",
+      "ja": "光のドーム"
+    },
+    "highlight": {
+      "zh": "在美麗島站大廳抬頭看彩色玻璃穹頂，再退到邊緣觀察整體構圖",
+      "en": "Look up at the colored glass in Formosa Boulevard Station, then step to the edge for the full composition",
+      "ja": "美麗島駅のコンコースで色ガラスを見上げ、端からドーム全体を眺めます"
+    },
+    "district": "新興區",
+    "address": "中山一路115號",
+    "lat": 22.63151,
+    "lon": 120.30132,
+    "photo": {
+      "source": "https://www.taiwan.net.tw/m1.aspx?id=a12-00074&sno=0001121",
+      "width": 960,
+      "height": 638
+    },
+    "experience": {
+      "zh": "穹頂在轉乘站大廳，可從立柱外側看全貌，等旅客通過後再取近景；離站可步行往南華商圈",
+      "en": "The dome is in the interchange concourse. Stand beyond the columns for a wide view and let commuters pass before moving closer; Nanhua is a short walk away",
+      "ja": "ドームは乗換駅のコンコースにあります。柱の外から全体を見て、通行を妨げない場所から細部を撮影します。駅を出たら南華商圏へ歩けます"
+    }
+  },
+  {
+    "slug": "music-hall",
+    "id": "Attraction_397000000A_000202",
+    "station": "O2",
+    "name": {
+      "zh": "高雄市音樂館",
+      "en": "Kaohsiung Music Hall",
+      "ja": "高雄市音楽館"
+    },
+    "highlight": {
+      "zh": "安排一場音樂演出，再沿愛河散步，讓室內節目和河畔行程接在一起",
+      "en": "Pair a concert with a riverside walk and build the visit around the performance time",
+      "ja": "公演時刻に合わせて音楽鑑賞を予定し、前後に愛河沿いを散歩できます"
+    },
+    "district": "鹽埕區",
+    "address": "河西路99號",
+    "lat": 22.62743,
+    "lon": 120.28646,
+    "photo": {
+      "source": "https://kaohsiungmusichall.kcg.gov.tw/home02.aspx?EXEC=L&ID=%243003&IDK=2",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "這裡行程以節目為核心，先查場次及售票規則，提早抵達後可在河邊散步",
+      "en": "Plan around the concert program and ticket rules. If you arrive early, use the extra time for a walk by the river",
+      "ja": "公演を軸に、開演時刻とチケット案内を確認します。早めに着いたら川沿いを散歩できます"
+    }
+  },
+  {
+    "slug": "cianjhen-star",
+    "id": "Attraction_397000000A_000072",
+    "station": "R6",
+    "name": {
+      "zh": "前鎮之星",
+      "en": "Cianjhen Star",
+      "ja": "前鎮之星"
+    },
+    "highlight": {
+      "zh": "沿前鎮之星的自行車橋觀察多層坡道如何跨越道路",
+      "en": "Follow the bicycle bridge to see how its ramps cross the road at different levels",
+      "ja": "自転車橋をたどり、複数の高さのスロープが道路を越える構造を見られます"
+    },
+    "district": "前鎮區",
+    "address": "中山三路與凱旋四路交叉口",
+    "lat": 22.59523,
+    "lon": 120.31527,
+    "photo": {
+      "source": "https://khh.travel/en/attractions/detail/1188",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "先在橋下看坡道走向，再上橋看車道與軌道交會；自行車與行人依現場標示通行",
+      "en": "Trace the ramps from ground level before going up to see the roads and tracks cross. Follow the signs for walking and cycling",
+      "ja": "地上からスロープの向きを見て、橋の上から道路と線路の交差を眺めます。歩行者と自転車は現地の表示に従ってください"
+    }
+  },
+  {
+    "slug": "waterworks-park",
+    "id": "Attraction_397000000A_000083",
+    "station": "O7",
+    "name": {
+      "zh": "自來水公園",
+      "en": "Waterworks Park",
+      "ja": "自来水公園"
+    },
+    "highlight": {
+      "zh": "在公園裡留意舊水塔，把市區散步接到高雄早期供水歷史",
+      "en": "Look for the old water tower and connect a city walk with Kaohsiung’s early water supply",
+      "ja": "園内の旧給水塔を見ながら、高雄の水道の歴史に触れられます"
+    },
+    "district": "苓雅區",
+    "address": "五福一路與光華一路交叉路口",
+    "lat": 22.62729,
+    "lon": 120.3149,
+    "photo": {
+      "source": "https://shin.tw/kaohsiung-waterpark/",
+      "width": 800,
+      "height": 511
+    },
+    "experience": {
+      "zh": "可把老水塔與當代遊具一起看，辨認公園如何沿用早期供水地標；走完可接文化中心",
+      "en": "View the old water tower alongside the modern play equipment to see how the waterworks landmark fits into the park. Continue to the Cultural Center afterward",
+      "ja": "旧給水塔と新しい遊具を見比べ、水道の歴史を伝える塔が公園に残る様子を見ます。その後は文化センターへも行けます"
+    }
+  },
+  {
+    "slug": "banana-pier",
+    "id": "Attraction_397000000A_000585",
+    "station": "C13",
+    "name": {
+      "zh": "香蕉碼頭",
+      "en": "Banana Pier",
+      "ja": "バナナ埠頭"
+    },
+    "highlight": {
+      "zh": "沿海側看昔日香蕉外銷倉庫與碼頭貨運空間的尺度",
+      "en": "Walk the harbor side to see the scale of the former banana export warehouse",
+      "ja": "海側を歩くと、かつてのバナナ輸出倉庫と荷役空間の規模が分かります"
+    },
+    "district": "鼓山區",
+    "address": "蓬萊路17號",
+    "lat": 22.61852,
+    "lon": 120.27834,
+    "photo": {
+      "source": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20031201000002",
+      "width": 960,
+      "height": 540
+    },
+    "experience": {
+      "zh": "沿倉庫外側看面港排列的空間，再回到靠街一側觀察入口；通往作業區的門禁請依現場標示",
+      "en": "Compare the warehouse’s harbor-facing side with the street entrances. Follow posted restrictions near active port areas",
+      "ja": "港側の倉庫の並びと道路側の入口を見比べます。港の作業区域には現地の表示に従って立ち入ってください"
+    }
+  },
+  {
+    "slug": "cultural-center",
+    "id": "Attraction_397000000A_000564",
+    "station": "O7",
+    "name": {
+      "zh": "高雄市文化中心",
+      "en": "Kaohsiung Cultural Center",
+      "ja": "高雄市文化センター"
+    },
+    "highlight": {
+      "zh": "先走戶外綠地與公共藝術，再按展演時間進入場館",
+      "en": "Explore the lawns and public art before heading indoors for an exhibition or performance",
+      "ja": "屋外の緑地とパブリックアートを巡り、展示や公演の時刻に合わせて館内へ入ります"
+    },
+    "district": "苓雅區",
+    "address": "五福一路67號",
+    "lat": 22.6258,
+    "lon": 120.31814,
+    "photo": {
+      "source": "https://english.khcc.gov.tw/home02.aspx?AP=%244000_HISTORY-0&DATA=3283&EXEC=D&ID=%244000&IDK=2",
+      "width": 720,
+      "height": 480
+    },
+    "experience": {
+      "zh": "從五福一路側先逛戶外空間，找至德堂與至善廳的位置；如有票券，再依節目指定入口入場",
+      "en": "Start on the Wufu 1st Road side, locate the two performance halls and use the entrance listed on your ticket",
+      "ja": "五福一路側から屋外を巡り、至徳堂と至善庁の位置を確認します。公演時はチケット指定の入口へ進みます"
+    }
+  },
+  {
+    "slug": "xiaoyao-villa",
+    "id": "Attraction_397000000A_001213",
+    "station": "O6",
+    "name": {
+      "zh": "逍遙園",
+      "en": "Xiaoyao Villa",
+      "ja": "逍遙園"
+    },
+    "highlight": {
+      "zh": "看日式近代住宅的屋瓦與室內格局，將庭院和建築一起看",
+      "en": "Take in the tiled roof, room layout and garden of this Japanese-style residence",
+      "ja": "日本式近代住宅の瓦屋根や室内の間取りを、庭と合わせて見学できます"
+    },
+    "district": "新興區",
+    "address": "六合一路55巷15號錦田路",
+    "lat": 22.63167,
+    "lon": 120.31007,
+    "photo": {
+      "source": "https://smiletaiwan.cw.com.tw/article/6506",
+      "width": 960,
+      "height": 576
+    },
+    "experience": {
+      "zh": "看庭院與主屋立面的落差，再從廊下辨認不同房間如何朝向庭園；實際入內範圍按館方指引",
+      "en": "Compare the garden level with the facade, then notice how rooms face the garden from the veranda. Follow the venue’s access signs",
+      "ja": "庭と主屋の高さの違いを見て、縁側から各部屋と庭の向きを観察します。入室範囲は施設の案内に従います"
+    }
+  },
+  {
+    "slug": "takao-railway-museum",
+    "id": "Attraction_397000000A_001215",
+    "station": "O1",
+    "name": {
+      "zh": "舊打狗驛故事館",
+      "en": "Takao Railway Museum",
+      "ja": "旧打狗駅物語館"
+    },
+    "highlight": {
+      "zh": "在舊站房看售票空間與鐵道文物，再往外看車站與軌道的關係",
+      "en": "See the old ticketing space and railway objects before looking out toward the tracks",
+      "ja": "旧駅舎の切符売り場や鉄道資料を見てから、駅舎と線路の位置関係を眺めます"
+    },
+    "district": "鼓山區",
+    "address": "鼓山一路32號",
+    "lat": 22.6217,
+    "lon": 120.2755,
+    "photo": {
+      "source": "https://www.tour.ne.jp/w_spot/1322082/",
+      "width": 800,
+      "height": 600
+    },
+    "experience": {
+      "zh": "先看車站建築和站名，再到戶外分辨月台與軌道；拍照時以停放車輛與月台作前後景",
+      "en": "See the station building and sign first, then compare the outdoor platform and tracks. Use the parked rolling stock and platform to frame a photo",
+      "ja": "駅舎と駅名標を見てから、外でホームと線路の位置を確かめます。車両とホームを前景・背景に入れて撮影できます"
+    }
+  },
+  {
+    "slug": "sanfong-temple",
+    "id": "Attraction_397000000A_000634",
+    "station": "R11",
+    "name": {
+      "zh": "三鳳宮",
+      "en": "Sanfong Temple",
+      "ja": "三鳳宮"
+    },
+    "highlight": {
+      "zh": "從廟埕看屋脊剪黏與成排燈籠，穿過門廊時留出參拜動線",
+      "en": "See the roof ornaments and lanterns from the forecourt, leaving room for worshippers near the doors",
+      "ja": "境内から屋根飾りや提灯を眺め、門の近くでは参拝者の通路を空けてください"
+    },
+    "district": "三民區",
+    "address": "河北二路134號",
+    "lat": 22.63584,
+    "lon": 120.29416,
+    "photo": {
+      "source": "https://www.taiwanobsessed.com/sanfong-temple-kaohsiung/",
+      "width": 800,
+      "height": 600
+    },
+    "experience": {
+      "zh": "在廟埕用廣角帶入燈籠與屋簷，再由側邊看屋脊細節；祭典期間不要擋住隊伍或香客",
+      "en": "Frame the lanterns and eaves from the forecourt, then look at the roof ridge from the side. Leave room for processions and worshippers",
+      "ja": "境内の広い位置から提灯と軒を撮り、側面から屋根の細部を見ます。祭礼時は行列や参拝者の通路を空けてください"
+    }
+  },
+  {
+    "slug": "hamasen-trading-building",
+    "id": "Attraction_397000000A_001216",
+    "station": "O1",
+    "name": {
+      "zh": "哈瑪星貿易商大樓",
+      "en": "Hamasen Trading Building",
+      "ja": "哈瑪星貿易商大楼"
+    },
+    "highlight": {
+      "zh": "站在街角看商館的外牆開窗與騎樓，連著周圍老街一起讀",
+      "en": "Study the facade, windows and covered arcade from the corner as part of the historic streetscape",
+      "ja": "街角から外壁の窓やアーケードを眺め、周囲の歴史ある街並みと合わせて見られます"
+    },
+    "district": "鼓山區",
+    "address": "臨海三路5號",
+    "lat": 22.62208,
+    "lon": 120.27481,
+    "photo": {
+      "source": "https://travel.line.me/poi/61dd2d707e05d5001fe2d16d",
+      "width": 652,
+      "height": 720
+    },
+    "experience": {
+      "zh": "建築適合從街道轉角觀察，先看兩側立面，再沿騎樓讀街屋的尺度；若門口有營運公告可照公告參訪",
+      "en": "The corner gives a view of both facades. Walk the arcade to see the historic street scale and follow any posted access notices",
+      "ja": "街角から両側の外壁を見て、歩廊を進みながら歴史ある街区の規模を感じられます。見学は入口の掲示に従ってください"
+    }
+  },
+  {
+    "slug": "cijin-shell-museum",
+    "id": "Attraction_397000000A_000615",
+    "station": "ferry",
+    "name": {
+      "zh": "旗津貝殼館",
+      "en": "Cijin Shell Museum",
+      "ja": "旗津貝殻館"
+    },
+    "highlight": {
+      "zh": "走進室內展間看各種貝殼的形狀與紋理，與海岸散步搭配",
+      "en": "Compare shell shapes and textures indoors, then continue your outing along the coast",
+      "ja": "館内で貝殻の形や模様を見比べ、その後は海岸散歩を続けられます"
+    },
+    "district": "旗津區",
+    "address": "旗津三路887號2F",
+    "lat": 22.60115,
+    "lon": 120.27425,
+    "photo": {
+      "source": "https://fullfenblog.tw/cijin-shell-museum/",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "先看保存標本再走到海邊，比較人工展示與自然岸線；遇雨時可把室內展間排在前面",
+      "en": "See the displayed specimens before walking to the shore. On rainy days, put the indoor exhibition first",
+      "ja": "館内で標本を見てから海岸へ歩くと、展示と実際の海辺を合わせて楽しめます。雨の日は屋内から回れます"
+    }
+  },
+  {
+    "slug": "cijin-windmill-park",
+    "id": "Attraction_397000000A_000616",
+    "station": "ferry",
+    "name": {
+      "zh": "旗津風車公園",
+      "en": "Cijin Windmill Park",
+      "ja": "旗津風車公園"
+    },
+    "highlight": {
+      "zh": "在海側步道看風車與岸線，風大時把停留安排在白天",
+      "en": "Follow the coastal path for views of windmills and the shore, and favor daylight in strong winds",
+      "ja": "海側の道から風車と海岸線が見え、風の強い日は明るい時間帯に立ち寄れます"
+    },
+    "district": "旗津區",
+    "address": "旗津二路",
+    "lat": 22.58829,
+    "lon": 120.28415,
+    "photo": {
+      "source": "https://www.peopo.org/news/55503",
+      "width": 900,
+      "height": 599
+    },
+    "experience": {
+      "zh": "從海側留意風向，再往園內找能同時看到多座風車的角度；風浪強時留在步道上",
+      "en": "Check the wind along the shore and look for a view that includes several windmills. Stay on the path in rough weather",
+      "ja": "海辺で風向きを見てから、複数の風車を見渡せる位置へ歩きます。風浪の強い日は遊歩道から外れないでください"
+    }
+  },
+  {
+    "slug": "shoushan-love-lookout",
+    "id": "Attraction_397000000A_000563",
+    "station": "O1",
+    "name": {
+      "zh": "壽山Love情人觀景台",
+      "en": "Shoushan LOVE Lookout",
+      "ja": "寿山LOVE展望台"
+    },
+    "highlight": {
+      "zh": "先看港口與市區地形，再退幾步把 LOVE 字樣與天際線同框",
+      "en": "Read the harbor and city layout from above, then step back to frame the LOVE sign against the skyline",
+      "ja": "高台から港と市街地を眺め、少し下がってLOVEの文字と街並みを一枚に収めます"
+    },
+    "district": "鼓山區",
+    "address": "忠義路30號(忠烈祠旁)",
+    "lat": 22.62548,
+    "lon": 120.27401,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File%3AKaohsiung_skyline_from_Shoushan_LOVE_Valentine%27s_Lookout_20230206.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "這一站適合從高處辨認港灣東西兩側，再安排山下哈瑪星；天黑後離開時走有照明的路",
+      "en": "Use the high viewpoint to read both sides of the harbor before heading down to Hamasen. Choose lit streets when leaving after dark",
+      "ja": "高台から港の両岸を見渡してから、麓の哈瑪星へ。日没後に下りる際は照明のある道を選びます"
+    }
+  },
+  {
+    "slug": "cijin-tianhou-temple",
+    "id": "Attraction_397000000A_000184",
+    "station": "ferry",
+    "name": {
+      "zh": "旗津天后宮",
+      "en": "Cijin Tianhou Temple",
+      "ja": "旗津天后宮"
+    },
+    "highlight": {
+      "zh": "從渡輪站走到廟前路，在媽祖廟看旗津漁港聚落的信仰歷史",
+      "en": "Walk from the ferry to the Mazu temple to see a center of religious life in the fishing settlement",
+      "ja": "フェリー乗り場から媽祖廟へ歩き、漁港の集落で育まれた信仰に触れます"
+    },
+    "district": "旗津區",
+    "address": "廟前路93號",
+    "lat": 22.61338,
+    "lon": 120.26843,
+    "photo": {
+      "source": "https://www.taiwan.net.tw/m1.aspx?id=A12-00075&sNo=0001121",
+      "width": 960,
+      "height": 610
+    },
+    "experience": {
+      "zh": "入廟前先在廟埕看門面和香客動線，可和廟前路小吃一起安排；廟內攝影依現場規則",
+      "en": "See the temple front and worship route from the forecourt. Pair it with a snack on Miaoqian Road and follow the temple’s photography rules",
+      "ja": "境内から正面と参拝の流れを見て、廟前路の軽食と合わせて回れます。堂内では撮影ルールに従ってください"
+    }
+  },
+  {
+    "slug": "cijin-old-street",
+    "id": "Attraction_397000000A_001219",
+    "station": "ferry",
+    "name": {
+      "zh": "旗津老街（廟前路）",
+      "en": "Cijin Old Street",
+      "ja": "旗津老街"
+    },
+    "highlight": {
+      "zh": "沿廟前路從渡輪端往海邊走，在小吃與海產店之間安排用餐",
+      "en": "Follow Miaoqian Road from the ferry toward the beach and stop for snacks or seafood",
+      "ja": "フェリー側から廟前路を海へ向かい、軽食や海鮮の店に立ち寄れます"
+    },
+    "district": "旗津區",
+    "address": "廟前路",
+    "lat": 22.61266,
+    "lon": 120.26824,
+    "photo": {
+      "source": "https://autos.yahoo.com.tw/%E6%90%AD%E6%B8%A1%E8%BC%AA%E9%80%9B%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97%E3%80%81%E8%B8%8F%E6%B2%99%E7%8E%A9%E6%B0%B4%EF%BC%8C%E6%97%97%E6%B4%A5%E8%80%81%E8%A1%97%E5%BF%85%E8%B2%B7%E4%BC%B4%E6%89%8B%E7%A6%AE%E5%92%8C%E5%BF%85%E5%90%83%E7%BE%8E%E9%A3%9F%E4%B8%80%E6%AC%A1%E6%90%9C%EF%BC%81-032404680.html",
+      "width": 850,
+      "height": 567
+    },
+    "experience": {
+      "zh": "可從渡輪站一路穿過商店到海岸，時間不多就把廟口與一段街市排成短路線",
+      "en": "Walk from the ferry through the shops toward the coast. On a short visit, combine the temple forecourt with a stretch of the market",
+      "ja": "フェリーから商店街を抜けて海へ。時間が限られる場合は、廟の前と市場の一部を短く回れます"
+    }
+  },
+  {
+    "slug": "kaohsiung-lighthouse",
+    "id": "Attraction_397000000A_000182",
+    "station": "ferry",
+    "name": {
+      "zh": "高雄燈塔(旗津旗后燈塔)",
+      "en": "Kaohsiung Lighthouse",
+      "ja": "高雄灯台"
+    },
+    "highlight": {
+      "zh": "走上旗後山看白色燈塔，再從高處辨認港口航道",
+      "en": "Climb up to the white lighthouse for a view of the harbor channel",
+      "ja": "旗後山を上って白い灯台を見学し、高台から港の航路を眺めます"
+    },
+    "district": "旗津區",
+    "address": "旗下巷34號",
+    "lat": 22.61552,
+    "lon": 120.26471,
+    "photo": {
+      "source": "https://www.asiaodysseytravel.com/taiwan/kaohsiung-itinerary.html",
+      "width": 700,
+      "height": 496
+    },
+    "experience": {
+      "zh": "山坡路段留足上下坡時間，抵達後可看塔身、白色外牆及海面航道；風大時在欄杆內拍照",
+      "en": "Allow time for the uphill and downhill walk. At the top, look at the white tower and the channel below, and stay behind railings in strong wind",
+      "ja": "坂の上り下りに余裕を持ち、白い塔と眼下の航路を見ます。風が強い日は手すりの内側で撮影してください"
+    }
+  },
+  {
+    "slug": "cijin-star-tunnel",
+    "id": "Attraction_397000000A_000180",
+    "station": "ferry",
+    "name": {
+      "zh": "旗津星空隧道",
+      "en": "Cijin Star Tunnel",
+      "ja": "旗津星空トンネル"
+    },
+    "highlight": {
+      "zh": "穿過山壁隧道，從另一端走到礫岸與海景步道",
+      "en": "Pass through the tunnel in the hillside to reach the rocky shore and sea views",
+      "ja": "山腹のトンネルを抜けると、石の海岸と海を望む遊歩道に出ます"
+    },
+    "district": "旗津區",
+    "address": "廟前路1巷",
+    "lat": 22.61287,
+    "lon": 120.26411,
+    "photo": {
+      "source": "https://bj.crntt.com/doc/93_20162_160187660_1_1215000817.html",
+      "width": 640,
+      "height": 493
+    },
+    "experience": {
+      "zh": "從入口走到向海出口，停在通道側邊觀察明暗轉換；遇浪大就沿公共步道回程",
+      "en": "Walk from the entrance to the seaward exit and pause at the side to notice the change in light. Return along the public path in rough seas",
+      "ja": "入口から海側出口まで歩き、端に寄って明暗の変化を眺めます。波が高いときは公共の遊歩道を戻ります"
+    }
+  },
+  {
+    "slug": "zhongdu-wetlands",
+    "id": "Attraction_397000000A_000010",
+    "station": "C17",
+    "name": {
+      "zh": "中都愛河濕地公園",
+      "en": "Zhongdu Wetlands Park",
+      "ja": "中都愛河湿地公園"
+    },
+    "highlight": {
+      "zh": "沿木棧道觀察水道、潮間帶植被與鳥類，與愛河市區段的景色對照",
+      "en": "Follow the boardwalk to look for channels, intertidal plants and birds",
+      "ja": "木道を歩き、水路や潮間帯の植物、水鳥を観察できます"
+    },
+    "district": "三民區",
+    "address": "同盟三路與十全三路交叉處",
+    "lat": 22.64655,
+    "lon": 120.28653,
+    "photo": {
+      "source": "https://takao.kcg.gov.tw/article/193",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "走木道時可從欄杆旁觀察水面，不離開步道；有望遠鏡可留意水鳥停棲的位置",
+      "en": "Watch the water from the boardwalk without stepping off it. Binoculars help you spot where waterbirds are resting",
+      "ja": "木道の手すり側から水面を観察し、道から外れないようにします。双眼鏡があれば水鳥の休む場所も探せます"
+    }
+  },
+  {
+    "slug": "weiwuying",
+    "id": "Attraction_397000000A_000247",
+    "station": "O10",
+    "name": {
+      "zh": "衛武營國家藝術文化中心",
+      "en": "National Kaohsiung Center for the Arts",
+      "ja": "衛武営国家芸術文化センター"
+    },
+    "highlight": {
+      "zh": "從榕樹廣場穿過連續屋頂下方，再按演出場館入口進場",
+      "en": "Walk beneath the continuous roof from Banyan Plaza before heading to your performance hall",
+      "ja": "ガジュマル広場から一続きの屋根の下を歩き、鑑賞するホールの入口へ向かいます"
+    },
+    "district": "鳳山區",
+    "address": "三多一路1號",
+    "lat": 22.623,
+    "lon": 120.34244,
+    "photo": {
+      "source": "https://www.domusweb.it/en/architecture/2018/09/25/kaohsiung-mecanoos-huge-performing-arts-centre-is-inspired-by-banyan-trees.html",
+      "width": 960,
+      "height": 639
+    },
+    "experience": {
+      "zh": "白天先從廣場看大尺度曲面，演出入場時依票券分流；拍建築可利用廣場與屋頂交界取景",
+      "en": "See the sweeping curves from the plaza in daylight, then follow your ticket to the correct hall. Frame the roof where it meets the plaza",
+      "ja": "日中は広場から大きな曲面を見て、公演はチケット指定のホールへ。広場と屋根の境目も撮影に向きます"
+    }
+  },
+  {
+    "slug": "weiwuying-mural-village",
+    "id": "Attraction_397000000A_001454",
+    "station": "O10",
+    "name": {
+      "zh": "衛武迷迷村(苓雅國際壁畫區)",
+      "en": "Weiwuying Mural Village",
+      "ja": "衛武迷迷村"
+    },
+    "highlight": {
+      "zh": "沿苓雅住宅巷弄逐幅看牆面彩繪，拍照時保留住戶出入口",
+      "en": "Explore the murals through residential lanes and keep doorways clear while taking photos",
+      "ja": "住宅街の路地を歩いて壁画を巡り、撮影時は住民の出入口を空けてください"
+    },
+    "district": "苓雅區",
+    "address": "衛武里行禮街與尚勇路(周邊)",
+    "lat": 22.62716,
+    "lon": 120.34393,
+    "photo": {
+      "source": "https://english.khcc.gov.tw/home02.aspx?AP=%244000_HISTORY-0&DATA=3338&EXEC=D&ID=%244000&IDK=2",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "用街角全景先定位壁畫，再走進巷內看細部；住宅大門與車道請保持暢通",
+      "en": "Start at a corner for a wide view, then follow the lanes to see mural details. Keep doors and driveways clear",
+      "ja": "街角から壁画の全体を見て、路地に入って細部を眺めます。住宅の玄関や車の出入口を空けてください"
+    }
+  },
+  {
+    "slug": "fine-arts-museum",
+    "id": "Attraction_397000000A_000158",
+    "station": "C21A",
+    "name": {
+      "zh": "高雄市立美術館",
+      "en": "Kaohsiung Museum of Fine Arts",
+      "ja": "高雄市立美術館"
+    },
+    "highlight": {
+      "zh": "先在展間看當期展覽，再到外圍綠地散步",
+      "en": "Visit the current exhibition first, then take a walk in the surrounding green space",
+      "ja": "館内で開催中の展覧会を見てから、周辺の緑地を散策できます"
+    },
+    "district": "鼓山區",
+    "address": "美術館路80號",
+    "lat": 22.65669,
+    "lon": 120.28655,
+    "photo": {
+      "source": "https://www.kkday.com/en/product/168694-kaohsiung-museum-fine-arts-special-exhibition",
+      "width": 960,
+      "height": 641
+    },
+    "experience": {
+      "zh": "從館前看建築與綠地的尺度，再依展覽主題選展間；拍照請依各展廳公告",
+      "en": "See how the museum meets the park before choosing galleries by exhibition theme. Follow each gallery’s photography signs",
+      "ja": "正面から建物と緑地の広がりを見て、テーマで展示室を選びます。撮影は各展示室の案内に従ってください"
+    }
+  }
+]

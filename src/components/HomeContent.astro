@@ -4,6 +4,7 @@ import { facts } from '../data/site';
 import { t, type Locale } from '../i18n';
 import { STATUS_NOTICE } from '../data/topics';
 import TopicLinks from './TopicLinks.astro';
+import { attractionPath } from '../data/attractions';
 
 export interface Props {
   locale: Locale;
@@ -201,6 +202,9 @@ const viewAllText = t(locale, 'hero.viewAll');
       </div>
     </div>
   </div>
+  <a href={attractionPath(locale)} class="mt-8 inline-block rounded-full border border-white/18 px-6 py-3 font-bold hover:bg-white/7">
+    {{ zh: '查看周邊景點', en: 'Explore nearby attractions', ja: '周辺スポットを見る' }[locale]} →
+  </a>
 </section>
 
 <TopicLinks />

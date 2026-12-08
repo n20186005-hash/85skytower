@@ -15,17 +15,19 @@ export interface Props {
   hreflangLinks?: { hreflang: string; href: string }[];
   langLinksOverride?: { locale: Locale; href: string; label: string }[];
   showSiteSources?: boolean;
+  mapLink?: string;
+  socialImage?: string;
 }
 
-const { locale, title, description, page, path, jsonLd, hreflangLinks, langLinksOverride, showSiteSources = true } = Astro.props;
+const { locale, title, description, page, path, jsonLd, hreflangLinks, langLinksOverride, showSiteSources = true, mapLink, socialImage } = Astro.props;
 
 const pageKey: PageKey = page ?? 'home';
 const canonicalPath = path ?? pagePaths[pageKey][locale];
 const canonical = Astro.site ? new URL(canonicalPath, Astro.site).toString() : undefined;
-const ogImage = Astro.site ? new URL('/images/og-cover.png', Astro.site).toString() : undefined;
+const ogImage = Astro.site ? new URL(socialImage ?? '/images/og-cover.png', Astro.site).toString() : undefined;
 const meta = localeMeta[locale];
 const hreflangs = hreflangLinks ?? (page ? alternates(page, SITE_URL) : []);
-const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
+const mapUrl = mapLink ?? 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
 
 // 語言切換器：同一邏輯頁面在各語的路徑，標籤使用各語言的母語名稱（endonym）。
 const langLinks = langLinksOverride ?? locales.map((l) => ({ locale: l, href: pagePaths[pageKey][l], label: localeMeta[l].label }));
@@ -77,7 +79,7 @@ const navItems =
     <meta property="og:description" content={description} />
     {canonical && <meta property="og:url" content={canonical} />}
     {ogImage && <meta property="og:image" content={ogImage} />}
-    {ogImage && <meta property="og:image:alt" content={t(locale, 'og.imageAlt')} />}
+    {ogImage && <meta property="og:image:alt" content={socialImage ? title : t(locale, 'og.imageAlt')} />}
     <meta name="twitter:card" content="summary_large_image" />
     {hreflangs.map((h) => <link rel="alternate" hreflang={h.hreflang} href={h.href} />)}
     {jsonLd.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>)}

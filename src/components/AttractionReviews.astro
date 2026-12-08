@@ -1,0 +1,20 @@
+---
+import { attractionReviews, reviewDate, reviewMap, reviewSource } from '../data/attraction-reviews';
+import { localeMeta, type Locale } from '../i18n';
+const { slug, mapUrl, locale } = Astro.props as { slug: string; mapUrl: string; locale: Locale };
+const copy = {
+  zh: { title: '遊客評價', count: '則評價', source: '第三方收錄的 Google 地圖快照', link: '查看這個景點的 Google 地圖評價' },
+  en: { title: 'Visitor reviews', count: 'reviews', source: 'Google Maps snapshot reported by a third-party directory', link: 'Read Google Maps reviews for this attraction' },
+  ja: { title: '訪問者の口コミ', count: '件の口コミ', source: '第三者サイト掲載の Google マップ集計', link: 'このスポットの Google マップの口コミを見る' },
+}[locale];
+const review = attractionReviews[slug];
+const count = review?.count.toLocaleString(localeMeta[locale].htmlLang);
+---
+<section id="reviews">
+  <h2 class="text-2xl font-black">{copy.title}</h2>
+  {review && <>
+    <p class="mt-4 font-bold">{review.score} / 5 · {count} {copy.count}</p>
+    <p class="mt-2 text-sm text-white/80"><a href={reviewSource}>{copy.source}</a> · <time datetime={reviewDate}>{reviewDate}</time></p>
+  </>}
+  <a class="mt-4 inline-block text-[#9fe1d9]" href={review ? reviewMap(review.cid) : mapUrl}>{copy.link} ↗</a>
+</section>

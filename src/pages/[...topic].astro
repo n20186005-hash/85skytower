@@ -1,17 +1,30 @@
 ---
 import TopicPage from '../components/TopicPage.astro';
+import AttractionPage from '../components/AttractionPage.astro';
 import { TOPICS, type Topic } from '../data/topics';
+import { attractions, type Attraction } from '../data/attractions';
+import { locales, type Locale } from '../i18n';
 
-// 靜態產出 36 篇繁中主題頁；slug 可含斜線（如 nearby/singuang-pier）。
-// 既有 /floors/、/transport/ 與 /en/、/ja/ 下的靜態路由優先，不會被這裡覆蓋。
+type PageProps = { topic: Topic } | { locale: Locale; place: Attraction | null };
+
 export function getStaticPaths() {
-  return TOPICS.map((topic) => ({
+  const topicPages = TOPICS.map((topic) => ({
     params: { topic: topic.slug },
     props: { topic },
   }));
+  const attractionPages = locales.flatMap((locale) => {
+    const root = locale === 'zh' ? 'attractions' : `${locale}/attractions`;
+    return [
+      { params: { topic: root }, props: { locale, place: null } },
+      ...attractions.map((place) => ({
+        params: { topic: `${root}/${place.slug}` },
+        props: { locale, place },
+      })),
+    ];
+  });
+  return [...topicPages, ...attractionPages];
 }
 
-const { topic } = Astro.props as { topic: Topic };
+const page = Astro.props as PageProps;
 ---
-
-<TopicPage topic={topic} />
+{'topic' in page ? <TopicPage topic={page.topic} /> : <AttractionPage locale={page.locale} place={page.place} />}

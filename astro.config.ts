@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { attractionAlternates } from './src/data/attractions';
 import { TOPIC_PATHS } from './src/data/topics';
 
 // 網域唯一設定處：確定正式網域後，只需在此填入完整 https URL（例如 https://your-domain.tw）。
@@ -28,6 +29,14 @@ export default defineConfig({
           },
           serialize: (item) => {
             const path = new URL(item.url).pathname;
+            const attraction = path.match(/^\/(?:(?:en|ja)\/)?attractions\/(?:(?<slug>[^/]+)\/)?$/);
+            if (attraction) {
+              return {
+                ...item,
+                links: attractionAlternates(SITE_URL, attraction.groups?.slug)
+                  .map(({ hreflang, href }) => ({ lang: hreflang, url: href })),
+              };
+            }
             if (TOPIC_PATH_SET.has(path)) {
               return {
                 ...item,

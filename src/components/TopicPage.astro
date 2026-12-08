@@ -1,4 +1,7 @@
 ---
+import AttractionReviews from './AttractionReviews.astro';
+import { attractionPath } from '../data/attractions';
+import { topicMap, topicPhotos, topicVisits } from '../data/topic-visit';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE_URL } from '../config';
 import {
@@ -47,7 +50,11 @@ const relatedLinks = topic.related
   .map((ref) => resolveRelated(ref))
   .filter((item): item is { href: string; label: string } => item !== null);
 
-const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
+const mapUrl = topicMap(topic.slug);
+const visit = topicVisits[topic.slug];
+const attractionSlug = topic.slug.split('/').at(-1) ?? '';
+const photo = topicPhotos[attractionSlug];
+const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
 ---
 
 <BaseLayout
@@ -59,6 +66,8 @@ const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
   hreflangLinks={hreflangLinks}
   langLinksOverride={langLinksOverride}
   showSiteSources={false}
+  mapLink={mapUrl}
+  socialImage={image}
 >
   <section class="section-rule mx-auto max-w-5xl px-5 pb-10 pt-12 lg:px-8">
     <nav aria-label="麵包屑導覽" class="text-xs text-white/80">
@@ -72,6 +81,10 @@ const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
     <h1 class="mt-4 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{topic.h1}</h1>
     <p class="mt-6 max-w-3xl text-lg leading-8 text-white/80">{topic.lead}</p>
 
+    {photo && <figure class="mt-8">
+      <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={image} width={photo.width} height={photo.height} alt={visit.place} />
+      <figcaption class="mt-2 text-sm text-white/70"><a href={photo.source}>照片來源 ↗</a></figcaption>
+    </figure>}
     <div class="mt-8 rounded-2xl border border-[#e4b572]/50 bg-[#e4b572]/10 p-5">
       <p class="text-xs font-black tracking-[.16em] text-[#e4b572]">{TOPIC_UI.statusTitle}</p>
       <p class="mt-2 text-sm leading-7 text-white/90">{STATUS_NOTE}</p>
@@ -94,6 +107,15 @@ const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
 
   <section class="section-rule mx-auto max-w-5xl px-5 py-12 lg:px-8">
     <div class="space-y-12">
+      {visit && <section>
+        <h2 class="text-2xl font-black">關於{visit.place}</h2>
+        <dl class="card mt-4 grid gap-4 rounded-2xl p-5 sm:grid-cols-2">
+          <div><dt class="font-bold">地址</dt><dd class="mt-1"><a href={mapUrl}>{visit.address}</a></dd></div>
+          <div><dt class="font-bold">交通方式</dt><dd class="mt-1">{visit.transit}</dd></div>
+          {visit.organization && <div><dt class="font-bold">管理主體</dt><dd class="mt-1"><a href={visit.organization.url}>{visit.organization.name}</a></dd></div>}
+          {visit.hours && <div><dt class="font-bold">開放資訊</dt><dd class="mt-1">{visit.hours}</dd></div>}
+        </dl>
+      </section>}
       {topic.sections.map((section) => (
         <article>
           <h2 class="text-2xl font-black sm:text-3xl">{section.heading}</h2>
@@ -115,6 +137,7 @@ const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
           )}
         </article>
       ))}
+      {visit && <AttractionReviews slug={attractionSlug} {mapUrl} {locale} />}
     </div>
   </section>
 
@@ -143,6 +166,9 @@ const mapUrl = 'https://maps.app.goo.gl/RUknnzQqELmLteJh6';
         <p class="text-xs font-black tracking-[.12em] text-[#e4b572]">全部主題</p>
         <h3 class="mt-2 text-lg font-black">{TOPIC_UI.guideHub}</h3>
       </a>
+      {topic.group === 'nearby' && <a href={attractionPath(locale)} class="card rounded-2xl p-5 transition hover:bg-white/7">
+        <h3 class="text-lg font-black">查看全部周邊景點</h3>
+      </a>}
     </div>
   </section>
 
