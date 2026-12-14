@@ -60,6 +60,30 @@ export const attractionVisitInfo: Record<string, {
   url: string;
   summary: Record<Locale, string>;
 }> = {
+  'great-harbor-bridge': {
+    url:'https://khh.travel/zh-tw/attractions/detail/1147/',
+    summary:{
+      zh:'免費步行，騎自行車須下車牽行。旋轉秀每日 15:00，週五至週日加開 19:00。想看開合可提前約 10 分鐘到岸邊，另留等候恢復通行的時間。',
+      en:'Free to cross on foot. Walk your bicycle across. The bridge rotates daily at 15:00 and again at 19:00 Friday to Sunday. Arrive on shore about ten minutes early and allow extra time for the deck to reopen.',
+      ja:'徒歩無料。自転車は押して渡ります。旋回は毎日15時、金〜日曜は19時にもあります。約10分前に岸へ着き、通行再開までの時間も見込みます。'
+    }
+  },
+  kw2:{
+    url:'https://www.kw2.com.tw/',
+    summary:{
+      zh:'商場入內免票。週日至週四 10:00–21:00，週五、週六、國定假日及假日前夕 10:00–22:00。晚餐另看各店最後點餐時間。',
+      en:'Free entry. Open Sunday to Thursday 10:00–21:00, Friday, Saturday, public holidays and holiday eves 10:00–22:00. Restaurant kitchens may take last orders earlier.',
+      ja:'入場無料。日〜木曜は10:00〜21:00、金・土曜と祝日・祝前日は10:00〜22:00です。飲食店はラストオーダーも確認します。'
+    }
+  },
+  'shoushan-zoo':{
+    url:'https://zoo.kcg.gov.tw/zh-tw/tour-information/',
+    summary:{
+      zh:'週二至週日 09:00–17:00，16:30 截止入園。週一及農曆除夕休園，週一逢國定假日開園。全票新臺幣 40 元。',
+      en:'Tuesday to Sunday 09:00–17:00, last entry 16:30. Closed on Mondays except public holidays, and on Lunar New Year’s Eve. Standard admission NT$40.',
+      ja:'火〜日曜09:00〜17:00、最終入園16:30。月曜は祝日を除き休園、旧暦の大晦日も休園です。一般券は40台湾ドルです。'
+    }
+  },
   'cijin-shell-museum': {
     url: 'https://khh.travel/zh-tw/attractions/detail/230/',
     summary: {

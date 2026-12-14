@@ -1,4 +1,5 @@
 ---
+import ExploreStory from './ExploreStory.astro';
 import legacyFaq from '../data/legacy-faq.json';
 import { checkFaq } from '../data/spot-faq';
 import { harborEntry } from '../data/arrival-guides';
@@ -125,6 +126,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
           {visit.hours && <div><dt class="font-bold">開放資訊</dt><dd class="mt-1">{visit.hours}</dd></div>}
         </dl>
       </section>}
+      {(visit || topic.slug === 'shopping/sanduo') && <ExploreStory slug={attractionSlug} name={visit?.place ?? '三多商圈'} {locale} />}
       {topic.sections.map((section) => (
         <article>
           <h2 class="text-2xl font-black sm:text-3xl">{section.heading}</h2>

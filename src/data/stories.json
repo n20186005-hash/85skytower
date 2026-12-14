@@ -1,0 +1,1298 @@
+{
+  "great-harbor-bridge": {
+    "more": [
+      "kw2",
+      "hamasen-railway"
+    ],
+    "zh": {
+      "title": "等橋轉，還是先過橋？",
+      "body": "先站在大義端，找出橋面另一頭對準的倉庫。橋身轉向時，原本筆直的步行路線讓出一條水道，這一刻最能看懂為什麼港裡要造一座會動的橋。想看完整過程，留在同一岸，讓岸邊建築當固定參照。"
+    },
+    "en": {
+      "title": "Watch the turn or cross first?",
+      "body": "From Dayi, pick out the warehouse in line with the far end of the deck. When the span swings aside, the straight pedestrian route becomes a channel for boats. Stay on one bank and keep the same warehouse in view to see just how far the bridge moves."
+    },
+    "ja": {
+      "title": "旋回を待つか、先に渡るか",
+      "body": "大義側で橋の先に重なる倉庫を一つ決めます。橋桁が回ると、まっすぐだった歩行者の道が船の通り道に変わります。同じ岸から倉庫を目印に見続けると、橋の動く幅がよく分かります。"
+    }
+  },
+  "kw2": {
+    "more": [
+      "port-history",
+      "banana-pier"
+    ],
+    "zh": {
+      "title": "沿著砂糖出港的方向走",
+      "body": "在面海的長牆前停一下，想像一袋糖從倉庫深處搬到船邊要經過哪些門。轉到山牆下，再回頭看今天的店鋪，室內一間間小店和屋頂下方連成一氣的空間，恰好說明倉庫改建時保留了什麼。"
+    },
+    "en": {
+      "title": "Follow the sugar to the quay",
+      "body": "Stand by the long waterfront wall and trace the doors a sack of sugar would pass through on its way to a ship. From the gable end, look over the little shops. The uninterrupted roof above them gives away the size of the original storage floor."
+    },
+    "ja": {
+      "title": "砂糖が船に届くまで",
+      "body": "海側の長い壁から、奥の砂糖袋がどの扉を通って船に届いたか想像します。妻側に回って店並みを振り返ると、小さな店舗の上に一続きの屋根が残り、かつての倉庫の広さが伝わります。"
+    }
+  },
+  "port-history": {
+    "more": [
+      "kw2",
+      "hamasen-trading-building"
+    ],
+    "zh": {
+      "title": "在碼頭找一棟辦公樓",
+      "body": "蓬萊路上最有趣的差別在窗戶。碼頭倉庫把寬門留給貨物，港史館則用一格一格的窗替室內引光。沿街慢慢數過幾個開間，就能分辨當年人員辦公和貨物周轉需要的兩種空間。"
+    },
+    "en": {
+      "title": "Spot the office among the sheds",
+      "body": "Windows tell the story on Penglai Road. The sheds needed wide doors for cargo, while rows of windows brought light to desks in the port offices. Count a few bays as you walk and compare the space needed to move goods with the space needed to administer them."
+    },
+    "ja": {
+      "title": "埠頭で事務所を見分ける",
+      "body": "蓬萊路では窓に注目します。倉庫は荷物用の広い扉を備え、港の事務所には机に光を届ける窓が並びます。数区画を歩けば、荷を動かす空間と事務をする空間の違いが見えてきます。"
+    }
+  },
+  "hamasen-railway": {
+    "more": [
+      "takao-railway-museum",
+      "great-harbor-bridge"
+    ],
+    "zh": {
+      "title": "挑一列車，跟它跑完一段",
+      "body": "模型最容易讓人分心的是同時有太多地方可看。不妨從一座小站出發，只跟著一列車，看它在哪裡讓車、轉彎、進山。記下軌道分岔的樣子，走到戶外舊車站，眼前那片鐵軌便有了方向。"
+    },
+    "en": {
+      "title": "Follow one train through the landscape",
+      "body": "There is almost too much to see at once. Pick a small station and follow a single train through a bend, a passing point or a mountain section. Remember the shape of a junction. It gives you a way to read the much larger fan of rails outside at the old station."
+    },
+    "ja": {
+      "title": "一列車を追いかける",
+      "body": "見どころの多い模型では小さな駅を一つ選び、そこを出る列車だけを目で追います。すれ違いやカーブ、山に入る地点を見つけましょう。分岐の形を覚えると、旧駅前に広がる実物の線路も読みやすくなります。"
+    }
+  },
+  "music-center": {
+    "more": [
+      "glory-pier",
+      "love-pier"
+    ],
+    "zh": {
+      "title": "用一首歌的時間換個角度",
+      "body": "近看牆面的幾何開口，走到對岸又能看見整組建築沿河口延伸。若是來聽演唱會，先在白天走一遍從車站到場館的路。散場時人潮順著橋和步道分流，白天認過的入口會比手機上的定位好找。"
+    },
+    "en": {
+      "title": "See how the buildings follow the water",
+      "body": "Up close, look into the geometric openings in the facade. Across the river, the individual volumes resolve into a long waterfront ensemble. For a concert, walk from your stop to the hall in daylight. That entrance will be easier to recognize when crowds fan out along the bridges after dark."
+    },
+    "ja": {
+      "title": "対岸から建物の連なりを見る",
+      "body": "近くで壁の幾何学的な開口を見てから対岸へ渡ると、建物群が河口に沿って続く様子が分かります。公演の日は明るいうちに駅から会場へ歩いておくと、終演後に人の流れが分かれても入口を見つけやすくなります。"
+    }
+  },
+  "british-consulate": {
+    "more": [
+      "sizihwan",
+      "hamasen-trading-building"
+    ],
+    "zh": {
+      "title": "從辦公的海邊走到生活的山上",
+      "body": "山下適合先想像船靠岸後，人如何來到領事館辦事。古道把視線從街巷慢慢拉到港口，走完最後一段階梯才看見官邸的海景。若兩處只能選一處，想讀港口史選山下，想看拱廊與船影選山上。"
+    },
+    "en": {
+      "title": "From waterfront offices to a hillside home",
+      "body": "Begin below by imagining the walk from a newly arrived ship to the consular offices. On the old path, lanes give way to harbor views as you reach the residence. Choose the lower site for port history or the upper one for brick arches framing passing ships."
+    },
+    "ja": {
+      "title": "海辺の仕事場から丘の住まいへ",
+      "body": "船を降りた人が領事館を訪れる道を山下で想像します。古道を上ると街路から港へ視界が開け、官邸に着きます。時間が限られるなら港の歴史は山下、回廊越しの船影は山上がおすすめです。"
+    }
+  },
+  "sizihwan": {
+    "more": [
+      "british-consulate",
+      "shoushan-love-lookout"
+    ],
+    "zh": {
+      "title": "日落前先找進港的船",
+      "body": "海面還亮的時候，先找防波堤盡頭和船隻轉向的位置。等到太陽接近海平線，原本不顯眼的船身會變成清楚的剪影。雲層厚的日子也值得留一會兒，山和海之間的光帶常比太陽本身更適合入鏡。"
+    },
+    "en": {
+      "title": "Watch ships before sunset",
+      "body": "While the sea is bright, locate the tip of the breakwater and the point where ships turn. As the sun drops, hulls that blended into the water become distinct silhouettes. Even on a cloudy evening, wait for the narrow strip of light between the hills and sea."
+    },
+    "ja": {
+      "title": "日没前に入港する船を探す",
+      "body": "海が明るいうちに防波堤の先と船が向きを変える場所を探します。日が傾くと海に溶け込んでいた船体が影になります。雲の厚い日も山と海の間の細い光に注目です。"
+    }
+  },
+  "shoushan-zoo": {
+    "more": [
+      "shoushan-love-lookout",
+      "sizihwan"
+    ],
+    "zh": {
+      "title": "同一處展區看兩次",
+      "body": "從地面看時，先讓孩子找動物躲在哪片樹蔭或岩石後。到了高架步道，試著認出剛才那棵樹，看看樹冠和地面之間還有哪些活動空間。天熱時選兩三處慢慢等，比趕著逛完整座山更輕鬆。"
+    },
+    "en": {
+      "title": "Return to one habitat at a different height",
+      "body": "At ground level, find the patch of shade or rock an animal has chosen. From the elevated path try to identify the same tree and see what lies between ground and canopy. On a hot day give two or three habitats time instead of hurrying around the whole hillside."
+    },
+    "ja": {
+      "title": "同じ場所を違う高さから眺める",
+      "body": "地上では動物が選んだ木陰や岩を探します。高架歩道から同じ木を見つけ、地面から枝の間にどんな空間があるか観察します。暑い日は二、三か所で動きを待つと無理なく楽しめます。"
+    }
+  },
+  "cihou-fort": {
+    "more": [
+      "kaohsiung-lighthouse",
+      "cijin-star-tunnel"
+    ],
+    "zh": {
+      "title": "從紅磚門洞走到開闊山頂",
+      "body": "山下的旗津是一條條通往海邊的街，到了山頂才看清聚落被港池和外海夾在中間。穿過門洞前後各停一次，先看磚牆上的光影，再找遠處渡輪留下的白線，兩種尺度放在一起格外鮮明。"
+    },
+    "en": {
+      "title": "See the island open out beyond the brick arch",
+      "body": "Down in Cijin, streets seem to lead straight to the beach. From the hill you can see how tightly the settlement fits between open water and the sheltered harbor. Pause either side of the gate to compare the shadows on the brick with the fine white wake of a distant ferry."
+    },
+    "ja": {
+      "title": "れんがの門を抜けて島を見渡す",
+      "body": "麓では海へ続く道が並び、丘からは集落が港と外海の間に細く広がる様子が見えます。門の前後で足を止め、れんがの陰影と遠くの渡船が引く白い航跡を見比べます。"
+    }
+  },
+  "liuhe-night-market": {
+    "more": [
+      "dome-of-light",
+      "nanhua-market"
+    ],
+    "zh": {
+      "title": "兩個人怎麼分一桌夜市菜",
+      "body": "先從街頭走到街尾，記住哪一攤能坐下來吃。兩人可以先分一碗海鮮粥或一份熱炒，再各挑一樣小吃。水果和木瓜牛奶放在回程，既不用一路提飲料，也能按剩下的胃口決定份量。"
+    },
+    "en": {
+      "title": "Build a night-market dinner for two",
+      "body": "Walk the street once to locate a stall with seats. Share seafood congee or a stir-fried dish, then choose a snack each. Leave fruit and papaya milk for the return walk so your hands are free and you can decide how much room is left."
+    },
+    "ja": {
+      "title": "二人で組み立てる夜市の夕食",
+      "body": "まず端まで歩き、席のある店を覚えます。海鮮粥か炒め物を分けてから、一人一品ずつ軽食を選びます。果物とパパイヤミルクは帰りにすれば、両手が空き、量も調整できます。"
+    }
+  },
+  "science-museum": {
+    "more": [
+      "waterworks-park",
+      "cultural-center"
+    ],
+    "zh": {
+      "title": "把一個問題帶進展廳",
+      "body": "孩子喜歡按按鈕，就挑一件能重複操作的展示。第一次自由試，第二次只改一個條件，例如方向或速度。離開展廳前讓孩子說出兩次結果哪裡不同。這一輪通常比逐件排隊更容易記住原理。"
+    },
+    "en": {
+      "title": "Take one question into the gallery",
+      "body": "Choose an exhibit that can be reset. Let children experiment freely once, then change just one variable such as direction or speed. Ask what changed between the two attempts before leaving. This small experiment makes the principle easier to remember than a succession of queues."
+    },
+    "ja": {
+      "title": "一つの疑問を持って展示室へ",
+      "body": "繰り返し操作できる展示を選びます。最初は自由に試し、二回目は向きや速さなど一つだけ条件を変えます。二回の結果の違いを言葉にすると仕組みが記憶に残ります。"
+    }
+  },
+  "heart-of-love-river": {
+    "more": [
+      "aozihdi-forest-park",
+      "hakka-museum"
+    ],
+    "zh": {
+      "title": "一座橋，兩種水面",
+      "body": "站在橋頭看東西兩湖，一邊把車流和樓影收進水中，另一邊的岸線更容易看出池子的彎度。黃昏先走外圈，天色變暗再回橋頭；同一條弧線會從橋體的輪廓變成一串倒影。"
+    },
+    "en": {
+      "title": "One bridge and two stretches of water",
+      "body": "From the bridgehead, compare the two lakes. Look for traffic and buildings reflected in one and trace the curved bank of the other. Walk the outer path at dusk and return as it darkens to watch the arc of the bridge turn into a line of reflections."
+    },
+    "ja": {
+      "title": "橋の両側の水面を比べる",
+      "body": "橋のたもとで東西の池を見比べます。片側に車やビルの反射を探し、もう片側では岸の曲線をたどります。夕方に外周を歩いて戻ると、橋の輪郭が水面の光の列に変わります。"
+    }
+  },
+  "hakka-museum": {
+    "more": [
+      "heart-of-love-river",
+      "meinong-hakka"
+    ],
+    "zh": {
+      "title": "從院子看懂三合院",
+      "body": "站到院子中央，試想從正廳端著一碗飯走到側房，哪一段能沿屋簷避雨？再回到廊下看門與門如何相對。這個簡單的走法，把展櫃裡的餐具、農具放回一家人日常來往的空間裡。"
+    },
+    "en": {
+      "title": "Read a courtyard house from the inside out",
+      "body": "Stand in the courtyard and imagine carrying a bowl from the main hall to a side room. How much of the route stays dry under the eaves? Check which doors face each other. This puts utensils and tools back into the spaces where families used them."
+    },
+    "ja": {
+      "title": "中庭から三合院を読み解く",
+      "body": "正庁から脇の部屋まで茶碗を運ぶとしたら、どこまで軒下で雨を避けられるでしょう。向かい合う扉も確かめると、展示された食器や農具を使った日々の動きが想像できます。"
+    }
+  },
+  "aozihdi-forest-park": {
+    "more": [
+      "heart-of-love-river",
+      "ruifeng-night-market"
+    ],
+    "zh": {
+      "title": "在高樓間留一段安靜的路",
+      "body": "從捷運站方向進來，先留意車聲在哪一段被樹帶隔開。沿池邊慢走，當對岸的住宅重新出現在樹冠上方，就到了一處能把城市和公園一起看清楚的位置。野餐可選回到主路方便的草地邊緣。"
+    },
+    "en": {
+      "title": "Find a quiet stretch between the towers",
+      "body": "Coming from the MRT, notice where the trees begin to screen out traffic. Follow the pond until apartments reappear above the far canopy. Here the city and park share a single view. For a picnic choose the edge of a lawn with an easy route back to the main path."
+    },
+    "ja": {
+      "title": "ビルの間で静かな道を探す",
+      "body": "駅から入り、木立で車の音が遠のく場所を探します。池沿いで対岸の木々の上に住宅が再び見えると、街と公園を同時に眺められます。ピクニックには園路に戻りやすい芝生の端が便利です。"
+    }
+  },
+  "ruifeng-night-market": {
+    "more": [
+      "aozihdi-forest-park",
+      "lotus-pond"
+    ],
+    "zh": {
+      "title": "把夜市拆成兩條短巷",
+      "body": "第一趟挑有座位的熟食攤，先把需要筷子和桌面的餐點吃完。第二趟轉到相鄰一排，選能帶走的小吃和飲料。若同行者分頭排隊，拍下交會處的招牌，比只說「在入口等」更容易碰面。"
+    },
+    "en": {
+      "title": "Make two short passes through the market",
+      "body": "On the first pass, pick a cooked-food stall with seats and eat the dishes that need a table and chopsticks. Use the next aisle for snacks and drinks to go. If you split up to queue, share a photo of the sign at the junction so everyone finds the same meeting point."
+    },
+    "ja": {
+      "title": "二列に分けて屋台を巡る",
+      "body": "一列目で席のある屋台を探し、箸とテーブルが必要な料理を先に食べます。隣の列で持ち帰れる軽食と飲み物を選びます。別々に並ぶ時は交差する場所の看板を撮って共有すると便利です。"
+    }
+  },
+  "lotus-pond": {
+    "more": [
+      "dragon-tiger-pagodas",
+      "zuoying-old-city"
+    ],
+    "zh": {
+      "title": "一小時和半天，走法差在哪裡？",
+      "body": "只有一小時就選西南岸，從龍虎塔沿水邊走到春秋閣，回望兩組建築如何伸進湖裡。有半天再往北走到孔廟，沿途挑一座曲橋走到盡頭，回頭看廟宇、街屋和湖岸排成的三層景色。"
+    },
+    "en": {
+      "title": "An hour or half a day on the lake?",
+      "body": "With one hour, follow the southwest shore from the Dragon and Tiger Pagodas to the Spring and Autumn Pavilions. Look back at how both extend over the lake. With half a day continue north to the Confucius Temple, taking one winding bridge out for a view back at the temples, houses and bank."
+    },
+    "ja": {
+      "title": "一時間と半日で歩き分ける",
+      "body": "一時間なら南西岸の龍虎塔から春秋閣へ歩き、二つの建物が湖に張り出す様子を振り返ります。半日なら北の孔子廟へ。途中で曲がり橋の先から廟と家並み、岸が重なる景色を眺めます。"
+    }
+  },
+  "dragon-tiger-pagodas": {
+    "more": [
+      "lotus-pond",
+      "zuoying-old-city"
+    ],
+    "zh": {
+      "title": "從龍口到虎口，記得回望岸上",
+      "body": "遠看兩座塔幾乎對稱，真正走到曲橋上，每轉一個彎，龍和虎就輪流擋住另一座塔。走完再朝慈濟宮望回去，會發現最熱鬧的湖面地標，和岸上廟埕其實是一趟連續的參拜路線。"
+    },
+    "en": {
+      "title": "Look back toward the temple from the bridge",
+      "body": "From shore the towers look almost symmetrical. At every bend of the approach, the dragon and tiger take turns obscuring the other tower. Look back toward Ciji Temple at the end to see how the lakeside landmark and temple forecourt form a single devotional walk."
+    },
+    "ja": {
+      "title": "橋から岸の廟を振り返る",
+      "body": "岸からは対称に見える双塔も、橋を曲がるたびに龍と虎が交互にもう一方の塔を隠します。最後に慈済宮を振り返ると、湖の塔と廟前の広場が一続きの参拝路に見えてきます。"
+    }
+  },
+  "zuoying-old-city": {
+    "more": [
+      "dragon-tiger-pagodas",
+      "lotus-pond"
+    ],
+    "zh": {
+      "title": "為什麼鳳山縣的舊城在左營？",
+      "body": "清代縣治遷往今天的鳳山之前，行政中心就在左營。從北門沿著殘牆看，想像城牆原本如何圍合街區，再看看今日道路從什麼地方穿過。找東門時記得輸入鳳儀門，別誤選鳳山的鳳儀書院。"
+    },
+    "en": {
+      "title": "Why is the old seat of Fengshan in Zuoying?",
+      "body": "Before the Qing county administration moved to present-day Fengshan it was based here. Follow the wall from the North Gate and see where modern streets interrupt the former enclosure. For the East Gate search for Fengyi Gate, a different destination from Fengyi Academy in Fengshan."
+    },
+    "ja": {
+      "title": "鳳山県の旧城が左營にある理由",
+      "body": "清代の役所が現在の鳳山へ移る以前、県の中心は左營にありました。北門から壁をたどり、今の道が城壁を横切る場所を探します。東門の検索名は鳳儀門です。鳳山の鳳儀書院とは場所が異なります。"
+    }
+  },
+  "national-stadium": {
+    "more": [
+      "lotus-pond",
+      "qiaotou-sugar"
+    ],
+    "zh": {
+      "title": "散場前先認清屋頂的缺口",
+      "body": "從世運大道走近，挑一處看台上緣當目標，留意屋頂如何從低處一路升起又向外打開。穿過人潮時，這道缺口比一長串外觀相近的支柱更好認。看完表演要集合，仍要約定具體的門號。"
+    },
+    "en": {
+      "title": "Find the opening in the roofline",
+      "body": "Approach on Shiyun Boulevard and follow the edge of the stands with your eye as the roof rises and opens out. In a crowd this gap is easier to recognize than a row of similar columns. Agree on a numbered gate as your precise meeting point after the show."
+    },
+    "ja": {
+      "title": "屋根が開く位置を覚える",
+      "body": "世運大道から近づき、客席の縁に沿って屋根が低い位置からせり上がり開く様子を追います。人混みでは似た柱の列よりこの切れ目が目印になります。終演後は門番号も決めておきます。"
+    }
+  },
+  "fengyi-academy": {
+    "more": [
+      "shuangci-temple",
+      "dadong-arts"
+    ],
+    "zh": {
+      "title": "沿著學生的一天走書院",
+      "body": "入門先別急著找最漂亮的屋頂。沿著院落走到講堂，回頭看看先生站的位置能看見多少個座位。再轉到側邊齋舍，想像下課後從講堂走回房間的距離。短短幾步就把清代讀書人的一天串了起來。"
+    },
+    "en": {
+      "title": "Follow a student through the academy",
+      "body": "Walk through the courts to the lecture hall before looking up at the roof. From the teacher’s position, see how many seats you can take in at once. Then turn toward the side quarters. The short distance from study to sleep tells you something about a Qing student’s day."
+    },
+    "ja": {
+      "title": "書院で学生の一日をたどる",
+      "body": "中庭を抜け講堂へ進み、先生の位置からどこまで席が見えるか確かめます。次に脇の寄宿舎へ。学ぶ場所と寝起きする場所の近さから、清代の学生の一日が見えてきます。"
+    }
+  },
+  "dadong-arts": {
+    "more": [
+      "fengyi-academy",
+      "fengshan-longshan"
+    ],
+    "zh": {
+      "title": "在漏斗形屋頂下找一圈天空",
+      "body": "站到廣場邊緣，薄膜看起來像從樓上垂落的布。往中央移幾步，開口會突然露出一圈天空。若趕上傍晚，先看日光如何透過薄膜，再等室內燈亮起，觀察原本透亮的屋頂慢慢變成剪影。"
+    },
+    "en": {
+      "title": "Find a ring of sky under the canopy",
+      "body": "From the edge of the plaza the membrane seems to hang like fabric from an upper floor. A few steps inward bring a circle of sky into view. At dusk, compare daylight filtering through the canopy with the silhouette that forms as the interior lights come on."
+    },
+    "ja": {
+      "title": "膜屋根の下で丸い空を探す",
+      "body": "広場の端からは上階から垂れた布のような膜が、中央へ進むと丸い空を切り取ります。夕方なら膜を通る日差しと、館内に明かりがついて浮かぶ輪郭を見比べます。"
+    }
+  },
+  "weiwuying-park": {
+    "more": [
+      "weiwuying",
+      "weiwuying-mural-village"
+    ],
+    "zh": {
+      "title": "從榕樹下走到白色屋頂",
+      "body": "先在老樹下仰望枝條向四周散開的樣子，再往藝術中心走。遠處屋頂的曲線和樹冠隔著草坪互相呼應。只想野餐可把池邊當折返點，若帶著演出票，先記下從草坪回到指定大廳的路。"
+    },
+    "en": {
+      "title": "From banyan branches to a white roof",
+      "body": "Look up at the spreading branches of an old banyan before walking toward the arts center. Across the lawn, the sweep of its roof echoes the canopy. Turn back at the pond for a picnic or trace your route back to the correct foyer if you have a performance ticket."
+    },
+    "ja": {
+      "title": "ガジュマルの枝から白い屋根へ",
+      "body": "古木の枝の広がりを見上げてから芸術センターへ歩くと、芝生越しに屋根と樹冠の曲線が響き合います。ピクニックなら池で折り返し、観劇なら芝生からロビーへ戻る道を覚えます。"
+    }
+  },
+  "fengshan-longshan": {
+    "more": [
+      "shuangci-temple",
+      "dadong-arts"
+    ],
+    "zh": {
+      "title": "沿著一根石柱往上看",
+      "body": "從柱腳開始，順著石刻往上找木構件交接的位置。視線一路從灰色石材移到有色彩的梁枋，再到屋頂邊緣。小小廟埕不用走很遠，只要換一個角度，原本貼在一起的雕刻便顯出前後層次。"
+    },
+    "en": {
+      "title": "Trace one column from base to beam",
+      "body": "Begin at the foot of a stone column. Follow the carving up to the timber joints, then let your eye move from gray stone to painted beams and the edge of the roof. A small step sideways in the forecourt separates layers of carving that seemed to overlap head-on."
+    },
+    "ja": {
+      "title": "一本の石柱を下から上へ",
+      "body": "柱の根元から石彫をたどり、木組みとの接点を探します。灰色の石から彩色された梁、屋根の端へと視線を移します。廟前で少し横へ動くと重なっていた彫刻に奥行きが見えます。"
+    }
+  },
+  "shuangci-temple": {
+    "more": [
+      "fengyi-academy",
+      "fengshan-longshan"
+    ],
+    "zh": {
+      "title": "從街市走進兩種信仰相會的地方",
+      "body": "三民路的店招一路排到廟前。進門先讀殿名和匾額，分辨祭祀媽祖與觀音的空間，再回到街口看人們怎樣在買菜、吃飯的途中進來上香。這段日常往來是老城最動人的一幕。"
+    },
+    "en": {
+      "title": "From the market street into a shared shrine",
+      "body": "Shop signs line Sanmin Road almost to the temple. Read the hall names to distinguish the spaces devoted to Mazu and Guanyin. Back on the street, notice how people fit a brief visit between shopping and lunch. It is a quiet glimpse of daily life in the old town."
+    },
+    "ja": {
+      "title": "商店街から二つの信仰が出会う廟へ",
+      "body": "三民路の看板が廟前まで続きます。扁額を読んで媽祖と観音を祀る空間を見分け、通りに戻って買い物や食事の合間にお参りする人々を眺めると、旧市街の日常が伝わります。"
+    }
+  },
+  "chengcing-lake": {
+    "more": [
+      "science-museum",
+      "weiwuying-park"
+    ],
+    "zh": {
+      "title": "九曲橋每個彎都值得停嗎？",
+      "body": "先在岸上看清橋的折線，再選橋中央一個視野開闊的轉角。從這裡往回看，原本連成一排的樹會把岸線切成好幾段。帶長輩同行時，把時間留給這一段和岸邊休息，免去繞湖的長距離移動。"
+    },
+    "en": {
+      "title": "Where to pause on the zigzag bridge",
+      "body": "Read the angles of the bridge from shore, then choose a bend near the middle with an open view. Look back to see the apparently continuous line of trees divide the bank into little coves. For a gentler outing, pair this crossing with a lakeside rest and skip the long circuit."
+    },
+    "ja": {
+      "title": "九曲橋のどこで立ち止まる？",
+      "body": "岸で橋の折れ方を見て、中央付近の開けた角に進みます。振り返ると一列に見えた木々が岸をいくつもの入り江に分けています。負担を減らすなら一周せず、橋と湖畔の休憩を組み合わせます。"
+    }
+  },
+  "hongmaogang": {
+    "more": [
+      "banana-pier",
+      "port-history"
+    ],
+    "zh": {
+      "title": "在老屋窗框裡等一艘船",
+      "body": "先在聚落圖上找海邊和巷子的方向，再走到戶外，把一扇窗當成老屋主人每天看出去的視野。當大型船舶經過，小小的門窗和港口之間的比例格外鮮明，也讓遷村故事有了具體的地理背景。"
+    },
+    "en": {
+      "title": "Wait for a ship in a window frame",
+      "body": "Locate the lanes and shore on the village map, then look through an old window as a resident might have done. A large ship passing behind a domestic doorway brings the scale of the modern port into focus and gives the story of relocation a physical setting."
+    },
+    "ja": {
+      "title": "古い窓枠の中に船を待つ",
+      "body": "集落図で路地と海の方向を見て、家の住人の目線で窓をのぞきます。小さな開口の向こうを大きな船が通ると、港の規模と集落が移転した場所の関係が実感できます。"
+    }
+  },
+  "qiaotou-sugar": {
+    "more": [
+      "kw2",
+      "takao-railway-museum"
+    ],
+    "zh": {
+      "title": "跟著甘蔗找工廠入口",
+      "body": "鐵軌在糖廠裡比招牌更會說故事。從運蔗車可以靠近的地方看廠房開口，接著把目光移向煙囪，再轉到樹林裡的宿舍。貨物與人各有一條路，兩條路合在一起才是完整的糖廠生活。"
+    },
+    "en": {
+      "title": "Follow the cane to the mill",
+      "body": "The tracks make a useful guide. Look for the factory openings a cane wagon could approach, then find the chimney and turn toward the homes among the trees. Following freight first and people second shows how an industrial site also functioned as a neighborhood."
+    },
+    "ja": {
+      "title": "サトウキビの道をたどる",
+      "body": "線路に沿って運搬車が近づける工場の開口を探し、煙突から木立の宿舎へ目を移します。荷物と人の二つの道をたどると、工場が生活の場でもあったことが分かります。"
+    }
+  },
+  "buddha-museum": {
+    "more": [
+      "meinong-hakka",
+      "qishan-old-street"
+    ],
+    "zh": {
+      "title": "八座塔之間怎麼走才不累？",
+      "body": "去程從中軸走一小段，看兩側塔列如何把視線引向大佛。接著改走側邊回廊，挑一個開口回望來路，才會感覺到廣場有多深。回程保留一段坐下休息的時間，別把最後一班車當作散場提醒。"
+    },
+    "en": {
+      "title": "Pace the walk between the eight pagodas",
+      "body": "Walk the center line briefly to see how the towers lead the eye toward the Buddha. Move into a side arcade and look back through one opening to appreciate the depth of the plaza. Plan a seated rest on the way back with time to spare before the last bus."
+    },
+    "ja": {
+      "title": "八つの塔の間を無理なく歩く",
+      "body": "中央を少し進み、塔の列が大仏へ視線を導く様子を見ます。側廊に移り開口から振り返ると広場の奥行きが実感できます。帰りは座って休む時間を取り、最終バスに余裕を持たせます。"
+    }
+  },
+  "qishan-old-street": {
+    "more": [
+      "meinong-hakka",
+      "qiaotou-sugar"
+    ],
+    "zh": {
+      "title": "在石拱下讀香蕉城的街屋",
+      "body": "走進亭仔腳，陽光被一道道拱圈切成明暗交替的片段。再從街對面回看，樓上的裝飾和樓下賣香蕉點心的店鋪便能同時入眼。買點心時可比較現吃的香蕉冰和方便帶走的蛋糕，替回程留一點餘裕。"
+    },
+    "en": {
+      "title": "Walk under the arches of a banana town",
+      "body": "Inside the arcade, stone arches divide the sunlight into alternating bands. Cross at a junction and look back to see decorated upper floors above shops selling banana treats. Try an icy banana dessert here and choose cake if you want something to carry home."
+    },
+    "ja": {
+      "title": "バナナの町の石造りの回廊へ",
+      "body": "石のアーチが光と影を交互に落とします。向かいから振り返ると二階の装飾とバナナ菓子の店が同時に見えます。現地ではバナナアイス、持ち帰りにはケーキという楽しみ方もあります。"
+    }
+  },
+  "meinong-hakka": {
+    "more": [
+      "qishan-old-street",
+      "hakka-museum"
+    ],
+    "zh": {
+      "title": "屋頂的形狀和農作有什麼關係？",
+      "body": "先在戶外看高出屋面的通風部分，再把這個輪廓帶進展廳，找菸葉乾燥和農村生活的線索。看完回到院子，普通的窗、門和屋頂都多了一層用途。若想搭配粄條午餐，可把用餐排在回美濃市街時。"
+    },
+    "en": {
+      "title": "What does the roof tell us about farming?",
+      "body": "Notice the raised ventilation features before going inside to look for clues to tobacco drying and rural work. Back in the courtyard, even ordinary windows and doors take on a practical meaning. Plan a bowl of flat rice noodles when you return to central Meinong."
+    },
+    "ja": {
+      "title": "屋根の形と農作業の関係は？",
+      "body": "屋根の高い換気部分を見てから、館内でたばこの葉の乾燥や農村生活の手掛かりを探します。庭へ戻ると窓や扉の用途も見えてきます。昼食は美濃の街へ戻って平たい米麺の粄條をどうぞ。"
+    }
+  },
+  "chen-zhong-he-memorial": {
+    "more": [
+      "glory-pier",
+      "rosary-cathedral"
+    ],
+    "zh": {
+      "title": "一條街看懂宅邸的深度",
+      "body": "從正面看，拱廊像一排整齊的框。往側邊走幾步，才看見柱列後方還有一層陰影。把門樓、庭院與主屋依次放回視線裡，便能想像昔日訪客從街上走進商人宅邸需要經過幾道空間。"
+    },
+    "en": {
+      "title": "How deep is the merchant’s house?",
+      "body": "Seen head-on, the arcade looks like a tidy set of frames. Move sideways and another layer of shade appears behind the columns. Line up the gate, court and main house to imagine the sequence of spaces a visitor once crossed from the street."
+    },
+    "ja": {
+      "title": "商家の奥行きを通りから読む",
+      "body": "正面ではアーチが整然と並び、横へ動くと列柱の奥にもう一層の影が現れます。門と庭と母屋を順に目で追うと、昔の客が通りから入る道を想像できます。"
+    }
+  },
+  "mld-tai-aluminum": {
+    "more": [
+      "dream-mall",
+      "labor-park"
+    ],
+    "zh": {
+      "title": "吃飯前先抬頭看廠房",
+      "body": "走到兩間店交界處往上看，隔間在這裡結束，屋架卻一直向前延伸。推想以前機械與材料如何在同一片屋頂下進出，再看看現在人們端著托盤找座位的路線，舊工廠的變化就變得很具體。"
+    },
+    "en": {
+      "title": "Look above the shop partitions",
+      "body": "Stand where two shops meet. Their partitions end, yet the roof structure continues overhead. Imagine machinery and materials moving across that floor, then watch diners finding seats with trays. It is an easy way to see how a factory has changed uses."
+    },
+    "ja": {
+      "title": "店の仕切りより上を見る",
+      "body": "店の境で見上げると、壁が終わっても屋根の骨組みが続きます。機械や材料が動いた場所で、今はトレーを持った人が席を探します。工場の用途の変化を実感できる場所です。"
+    }
+  },
+  "labor-park": {
+    "more": [
+      "mld-tai-aluminum",
+      "dream-mall"
+    ],
+    "zh": {
+      "title": "把獅甲排成一段午休",
+      "body": "從幹道轉進樹下，找一段還能看見捷運出口的步道。短暫停留可以在這一側坐下，想走遠一點再從草地外圍繞回來。若接著要逛台鋁，先在這裡整理購物袋和隨身物品，下一段走起來更輕鬆。"
+    },
+    "en": {
+      "title": "A lunch break in Shihjia",
+      "body": "Leave the main road for a shaded path that keeps the MRT exit in view. Stay on this side for a quick sit-down or loop around the edge of the lawn for a longer break. Before heading to MLD, this is a convenient place to reorganize bags for the next walk."
+    },
+    "ja": {
+      "title": "獅甲で昼休みを過ごす",
+      "body": "大通りから木陰に入り、駅の出口が見える道を探します。短い休憩はこの側で、余裕があれば芝生の外周を歩きます。台鋁へ向かう前に荷物をまとめておくと身軽です。"
+    }
+  },
+  "glory-pier": {
+    "more": [
+      "music-center",
+      "love-pier"
+    ],
+    "zh": {
+      "title": "從碼頭邊緣回看港都",
+      "body": "站到水邊，先沿碼頭筆直的邊線看向港池，再轉身找城市天際線。原來供船隻靠泊的寬闊空地，今天給人留出足夠距離看清音樂中心的完整輪廓。遇上演出日，先辨認哪一段仍是公共步道。"
+    },
+    "en": {
+      "title": "Turn your back on the harbor",
+      "body": "Follow the straight quay edge toward the basin, then turn toward the skyline. The broad apron once needed for ships now gives you room to see the music center in full. On concert days identify the stretch still open as a public promenade before setting off."
+    },
+    "ja": {
+      "title": "岸壁から街を振り返る",
+      "body": "岸壁の直線を港へたどり、街を振り返ります。かつて接岸に使われた広い場所から、今は音楽センターの全体が見渡せます。公演日は開放された遊歩道の範囲を確認します。"
+    }
+  },
+  "urban-spotlight": {
+    "more": [
+      "central-park",
+      "shinkuchan"
+    ],
+    "zh": {
+      "title": "等街燈亮起的那一刻",
+      "body": "趁樹葉仍看得見顏色，從五福路側選一件裝置，記住它和樹幹的相對位置。繞進公園走一小段再回來，路燈、車燈和作品的亮度已換了順序。這段路最適合放在晚餐前。"
+    },
+    "en": {
+      "title": "Catch the change of light",
+      "body": "Choose an installation facing Wufu Road while leaves still have color and notice its position against the trees. Return after a short park loop. The balance between headlights, streetlamps and the work will have shifted, making this a rewarding pre-dinner walk."
+    },
+    "ja": {
+      "title": "街に明かりがともる頃",
+      "body": "葉の色が残るうちに五福路側で作品を一つ選び、幹との位置を覚えます。公園を少し巡って戻ると車のライト、街灯、作品の明るさの関係が変わります。夕食前に向く散歩です。"
+    }
+  },
+  "shinkuchan": {
+    "more": [
+      "central-park",
+      "urban-spotlight"
+    ],
+    "zh": {
+      "title": "先走一條小巷再決定買什麼",
+      "body": "大街適合找方向，小巷適合慢慢比較。記下轉角店的樓層與招牌，沿一條巷子走到底再折返，常能發現從反方向才看得見的樓上小店。遇到想排隊的小吃，先問取餐位置，方便同伴分頭逛。"
+    },
+    "en": {
+      "title": "Shop one lane in both directions",
+      "body": "Use the main street for bearings and a side lane for comparisons. Remember the corner sign and floor number, then walk the lane both ways. Some upstairs shops only come into view on the return. Check the pickup point before splitting up at a busy snack stall."
+    },
+    "ja": {
+      "title": "同じ路地を往復する",
+      "body": "大通りで方向を確かめ、角の看板と階数を覚えて路地を往復します。反対から歩くと初めて見える二階の店もあります。軽食の列では受け取り場所を確認してから別行動にします。"
+    }
+  },
+  "rosary-cathedral": {
+    "more": [
+      "love-pier",
+      "glory-pier"
+    ],
+    "zh": {
+      "title": "從河岸找鐘樓，再到街邊看尖拱",
+      "body": "隔著街區，尖塔先從屋頂之間露出來。走到五福三路，才會看見尖拱在門窗上反覆出現。若遇禮拜，把教堂當成愛河散步的地標，從河邊再回望一次，看看塔頂如何標出街道方向。"
+    },
+    "en": {
+      "title": "Find the spire from the river",
+      "body": "The spire appears between rooftops long before the facade comes into view. On Wufu Third Road the same pointed shape repeats in doors and windows. During services stay outside and use the tower as a landmark to find your bearings from the river."
+    },
+    "ja": {
+      "title": "川から尖塔を探す",
+      "body": "屋根の間から尖塔が先に現れ、五福三路まで近づくと窓と扉にも尖った形が繰り返されます。礼拝中は外から見学し、川辺で塔を振り返って通りの方向を確かめます。"
+    }
+  },
+  "love-pier": {
+    "more": [
+      "music-center",
+      "great-harbor-bridge"
+    ],
+    "zh": {
+      "title": "沿著河流走到港口打開的地方",
+      "body": "先面向愛河上游，看兩岸步道如何把視線引到橋下。轉向港口時，水面突然變寬，船隻與建築之間多出大片留白。想在短時間拍出兩種高雄，從同一位置朝相反方向各拍一張即可。"
+    },
+    "en": {
+      "title": "Where the river opens into the port",
+      "body": "Face upstream and follow the promenades with your eye toward the bridge. Turn toward the harbor and the water widens, opening up space between boats and buildings. Two photographs in opposite directions from this one spot capture quite different versions of Kaohsiung."
+    },
+    "ja": {
+      "title": "川が港へ開く場所",
+      "body": "上流を向くと両岸の道が橋の下へ視線を導きます。港へ向き直ると水面が広がり、船と建物の間に余白が生まれます。同じ場所で前後を撮るだけで二つの高雄が写ります。"
+    }
+  },
+  "central-park": {
+    "more": [
+      "literature-museum",
+      "shinkuchan"
+    ],
+    "zh": {
+      "title": "用一座公園串起安靜和熱鬧",
+      "body": "從車站出來先走向水邊，把車流留在身後。想讀書就從草地轉往文學館，想吃東西則向五福路走。兩個出口帶來的街區氣氛完全不同，因此先決定午餐或晚餐的位置，就能少走一趟回頭路。"
+    },
+    "en": {
+      "title": "One park with two very different exits",
+      "body": "Leave the station for the water and let the sound of traffic recede. Turn toward the literary museum for a quiet hour or toward Wufu Road for food. The edges of the park feel quite different. Choose your meal stop first to avoid retracing the path."
+    },
+    "ja": {
+      "title": "静かな出口とにぎやかな出口",
+      "body": "駅から水辺へ進むと車の音が遠ざかります。読書なら文学館側、食事なら五福路側へ。出口ごとに街の雰囲気が変わるので、食事場所を決めておくと戻らずに済みます。"
+    }
+  },
+  "literature-museum": {
+    "more": [
+      "central-park",
+      "dome-of-light"
+    ],
+    "zh": {
+      "title": "帶著一個地名離開展廳",
+      "body": "看到一段寫高雄的文字，先挑出作者提到的街名或交通工具。試著從文中的聲音、氣味和移動速度想像那條路。出館後在公園長椅坐一會兒，聽今天的車聲，能把閱讀延伸到街頭。"
+    },
+    "en": {
+      "title": "Take a place name out of the gallery",
+      "body": "Find a street or a means of transport in a text about Kaohsiung. Reconstruct the journey through its sounds, smells and pace. Afterward sit on a park bench and listen to the traffic today. The comparison carries the reading out into the city."
+    },
+    "ja": {
+      "title": "地名を一つ持ち帰る",
+      "body": "高雄を描く文章から道の名や乗り物を一つ選び、音や匂い、移動の速さから当時の道を想像します。外のベンチで今の街の音を聞くと、読書が街歩きへ続きます。"
+    }
+  },
+  "film-archive": {
+    "more": [
+      "museum-of-history",
+      "love-pier"
+    ],
+    "zh": {
+      "title": "讓一場電影決定散步方向",
+      "body": "下午場適合先看電影，散場後沿愛河往河口走，正好接上傍晚的光線。晚場則可以反過來，在河邊吃完簡餐再入館。挑片時除了開演時間，也要看字幕語言與片長，方便安排回程。"
+    },
+    "en": {
+      "title": "Let a screening set the direction",
+      "body": "After a matinee walk downstream toward the evening light. For a later screening reverse the trip and eat by the river first. Along with the start time check the subtitle language and running time so you can plan the ride home."
+    },
+    "ja": {
+      "title": "上映時刻で歩く方向を決める",
+      "body": "昼の回なら鑑賞後に夕方の河口へ。夜の回なら先に川辺で軽く食事をします。開演だけでなく字幕の言語と上映時間を見て帰りの便を決めます。"
+    }
+  },
+  "dream-mall": {
+    "more": [
+      "mld-tai-aluminum",
+      "cianjhen-star"
+    ],
+    "zh": {
+      "title": "在地面和高處各看一次前鎮",
+      "body": "先在戶外找摩天輪與商場屋頂相接的地方，再決定要不要上樓。想看遠處的港口，搭乘前先看能見度。若低雲遮住天際線，留在室內用餐，等入夜後從地面看輪圈亮起也很有意思。"
+    },
+    "en": {
+      "title": "Two perspectives on Cianjhen",
+      "body": "Outside, find where the Ferris wheel meets the roof. Check visibility before going up for distant harbor views. If low cloud hides the skyline, stay for dinner and return to street level after dark to see the outline of the wheel in lights."
+    },
+    "ja": {
+      "title": "地上と高所から前鎮を眺める",
+      "body": "屋外で観覧車と屋根の境を見つけます。遠くの港を見たい時は乗車前に視界を確認。低い雲が街を隠すなら館内で食事をし、夜に地上から輪の明かりを眺めます。"
+    }
+  },
+  "228-peace-park": {
+    "more": [
+      "museum-of-history",
+      "music-hall"
+    ],
+    "zh": {
+      "title": "把歷史館的時間線帶到河邊",
+      "body": "先在歷史博物館了解二二八事件在高雄的脈絡，再到紀念碑前讀文字。把碑文中的時間、地點與剛走過的街道連起來，會更清楚這座公園為何位在城市日常行走的路線上。請為追思者留出空間。"
+    },
+    "en": {
+      "title": "Bring a timeline to the riverside",
+      "body": "Start at the history museum for the local context of the February 28 Incident, then read the memorial inscription. Match dates and places to the streets you walked through to understand why remembrance belongs on this everyday route. Give people paying respects room."
+    },
+    "ja": {
+      "title": "歴史館の時間軸を川辺へ",
+      "body": "歴史博物館で高雄の二・二八事件の背景を知り、記念碑の文を読みます。日付と地名を歩いた通りに重ねると、日常の道にある記念公園の意味が伝わります。追悼する人に場所を譲ります。"
+    }
+  },
+  "nanhua-market": {
+    "more": [
+      "dome-of-light",
+      "liuhe-night-market"
+    ],
+    "zh": {
+      "title": "白天買衣服，晚上吃小吃",
+      "body": "南華最有意思的是店面和攤位共用同一條街。若為了買鞋或衣服而來，先逛固定店面，問清楚試穿與換貨方式。入夜後想繼續吃東西，可以穿過美麗島站周邊，接到六合二路。"
+    },
+    "en": {
+      "title": "From clothes shopping to an evening snack",
+      "body": "Permanent shops and temporary stalls share the same street. Start with the shops for shoes or clothes and ask about fitting and exchanges before buying. For a second round of food in the evening, continue past Formosa Boulevard Station toward Liuhe Second Road."
+    },
+    "ja": {
+      "title": "昼の買い物から夜の軽食へ",
+      "body": "固定の店と屋台が同じ通りに並びます。服や靴ならまず店で試着と交換条件を確認。夜も食べ歩くなら美麗島駅周辺から六合二路へ進みます。"
+    }
+  },
+  "museum-of-history": {
+    "more": [
+      "228-peace-park",
+      "film-archive"
+    ],
+    "zh": {
+      "title": "找一張能在館外重拍的舊照片",
+      "body": "優先找照片裡不容易移動的東西，例如橋的位置、河道彎曲的方向和市役所的塔樓。出館再走到河岸，用這些線索找相近的角度。新道路與舊岸線的差異，比單看兩個年代的地圖更容易記住。"
+    },
+    "en": {
+      "title": "Find an old photograph you can retake",
+      "body": "Look for stable reference points such as a bridge, a bend in the river or the tower of the former city hall. Outside, use them to reconstruct the camera angle. Changes between the old bank and today’s roads become surprisingly easy to spot."
+    },
+    "ja": {
+      "title": "古写真と同じ構図を探す",
+      "body": "橋の位置、川の曲がり方、旧市役所の塔など動きにくい目印を探します。外で同じ角度に立つと、昔の岸と現在の道路の違いが見えてきます。"
+    }
+  },
+  "dome-of-light": {
+    "more": [
+      "nanhua-market",
+      "liuhe-night-market"
+    ],
+    "zh": {
+      "title": "先看整圈，再選一種顏色",
+      "body": "從圓頂外緣看，畫面像一整片流動的色帶。挑一段藍色沿著玻璃接縫追下去，會逐漸看清人物和水流的線條。趕轉車時只看外圈也足夠，想細看則等一班車的人潮散去。"
+    },
+    "en": {
+      "title": "Follow a single color across the dome",
+      "body": "From the perimeter the glass reads as a moving band of color. Follow a blue section along the seams until figures and currents emerge. Stay at the edge for a short transfer or wait for one train’s crowd to clear for a closer look."
+    },
+    "ja": {
+      "title": "一色を選んでドームをたどる",
+      "body": "外周からは色が一続きに流れて見えます。青い部分をガラスの継ぎ目に沿って追うと人物や水の線が浮かびます。乗り換えなら外周で、細部は人波が引いてから眺めます。"
+    }
+  },
+  "music-hall": {
+    "more": [
+      "museum-of-history",
+      "228-peace-park"
+    ],
+    "zh": {
+      "title": "把演出前的一小時留在愛河邊",
+      "body": "先到音樂館確認入場口，再沿河往舊市役所方向走。若時間只夠看一處，就站到能比較兩座建築正面的地方，看看公共建築如何面對街道與河岸。開演前留出取票和找座位的時間。"
+    },
+    "en": {
+      "title": "An hour on the river before the concert",
+      "body": "Locate the hall entrance first and walk toward the former city hall. For one short stop, compare the way the two public buildings present themselves to the street and river. Turn back with time to collect tickets and find your row."
+    },
+    "ja": {
+      "title": "開演前の一時間を愛河で",
+      "body": "入口を確認して旧市役所へ歩きます。短い時間なら両方の建物が街路と川にどう向き合うかを比較します。発券と着席の時間を残して戻ります。"
+    }
+  },
+  "cianjhen-star": {
+    "more": [
+      "dream-mall",
+      "mld-tai-aluminum"
+    ],
+    "zh": {
+      "title": "在路口追一條上升的曲線",
+      "body": "先在地面找出通往不同方向的坡道，試著用眼睛追蹤自行車如何從平面轉到高處。到了橋上，原本複雜的線條變成前方一連串重複的框架。拍照和停留都選不影響通行的寬處。"
+    },
+    "en": {
+      "title": "Trace a rising curve through the junction",
+      "body": "From the ground follow a cyclist’s route from street level up a ramp. On the bridge the complicated curves resolve into repeated frames ahead. Pause only where there is room to stand clear of moving traffic."
+    },
+    "ja": {
+      "title": "交差点から曲線を追う",
+      "body": "地上で自転車が坂を上がる道筋を目で追います。橋に上がると複雑だった曲線が正面に続く枠へ変わります。立ち止まる時は通行を妨げない広い場所を選びます。"
+    }
+  },
+  "waterworks-park": {
+    "more": [
+      "cultural-center",
+      "science-museum"
+    ],
+    "zh": {
+      "title": "從水塔想像一座城市怎麼用水",
+      "body": "先找水塔底座，再抬頭看儲水的位置。水被送到高處後，利用高低差就能在管線中形成水壓。帶孩子來時可以請他們找附近哪棟屋頂和水塔差不多高，把抽象的高度變成街頭就能做的比較。"
+    },
+    "en": {
+      "title": "How height helps supply a city",
+      "body": "Find the tower base and look up to where the water was stored. Raising water creates the pressure that carries it through pipes. Ask children to find a nearby roof of similar height to make the engineering visible at street level."
+    },
+    "ja": {
+      "title": "給水塔の高さに注目する",
+      "body": "塔の根元から水をためる位置を見上げます。水を高く上げると高低差で管に水圧が生まれます。子どもと同じ高さの屋根を探すと街の中で仕組みを実感できます。"
+    }
+  },
+  "banana-pier": {
+    "more": [
+      "kw2",
+      "port-history"
+    ],
+    "zh": {
+      "title": "香蕉裝箱以後去了哪裡？",
+      "body": "在倉庫外沿著簷下走，想像一批箱子要在哪裡集結、在哪裡轉向船舷。走到建築端頭時回望，長牆和泊位之間那塊空地就像一張貨物流向圖。若也去旗山，兩站正好連起產地和港口。"
+    },
+    "en": {
+      "title": "After the bananas were packed",
+      "body": "Walk under the eaves and imagine where crates gathered before turning toward a ship. From the end of the shed the space between the wall and berth reads like a diagram of cargo flow. A separate trip to Qishan connects the growing region with this export port."
+    },
+    "ja": {
+      "title": "箱詰めのバナナの行き先",
+      "body": "軒下を歩き、木箱を集めて船へ向ける場所を想像します。端から振り返ると長い壁と岸壁の間に荷の流れが見えます。別日に旗山を訪れると産地と輸出港がつながります。"
+    }
+  },
+  "cultural-center": {
+    "more": [
+      "waterworks-park",
+      "xiaoyao-villa"
+    ],
+    "zh": {
+      "title": "展廳外也有一條藝術散步線",
+      "body": "從廣場外圈開始，挑一件戶外作品，先遠看它與主館的大小關係，再移近看表面材質。進展廳後找一件使用相似材料的作品，比較同一種材質在自然光和展燈下呈現的顏色。"
+    },
+    "en": {
+      "title": "Start the art walk outside",
+      "body": "Choose a work on the edge of the plaza. Compare its size with the main hall from a distance, then move closer to examine the surface. In the gallery look for a similar material and see how its color changes under exhibition lighting."
+    },
+    "ja": {
+      "title": "屋外から始める美術散歩",
+      "body": "広場の外周で作品を選び、遠くで本館との大きさを比べ、近くで表面を見ます。展示室で似た素材を探し、自然光と照明で色がどう変わるか見比べます。"
+    }
+  },
+  "xiaoyao-villa": {
+    "more": [
+      "cultural-center",
+      "dome-of-light"
+    ],
+    "zh": {
+      "title": "從同一座庭院看見兩種住宅",
+      "body": "先讓屋瓦、窗框和廊下的界線落在同一個畫面裡，再轉到洋式立面前。兩邊對庭院開窗的方式不同，從室外就能想像人在室內坐下時會看見哪一段花木。拍照時留一點庭院當前景。"
+    },
+    "en": {
+      "title": "Two faces of a garden residence",
+      "body": "Frame the roof tiles, windows and veranda together before turning toward the Western-style facade. The two sides open onto the garden differently. Imagine which plants a seated person could see through each window and leave part of that garden in the foreground."
+    },
+    "ja": {
+      "title": "一つの庭から二つの住まいを見る",
+      "body": "瓦と窓枠と縁側を一緒に眺めてから洋風の壁へ回ります。庭への窓の開き方が異なるので、室内に座った人に見える草木を想像します。写真には庭を少し残します。"
+    }
+  },
+  "takao-railway-museum": {
+    "more": [
+      "hamasen-railway",
+      "banana-pier"
+    ],
+    "zh": {
+      "title": "從售票口走到貨運的世界",
+      "body": "站房內的尺度很親切，一扇窗口就能想像買票的情景。轉向戶外，鐵軌向不同方向散開，才發現港口貨運需要多大的腹地。把站房和遠處倉庫放進同一張照片，鐵路與港口的關係就很清楚。"
+    },
+    "en": {
+      "title": "From ticket window to freight yard",
+      "body": "Inside, a small ticket window brings the passenger journey to mind. Turn outside and the spreading rails reveal the acreage needed for port freight. Frame the station and distant warehouses together to show how railway and harbor depended on each other."
+    },
+    "ja": {
+      "title": "出札口から貨物ヤードへ",
+      "body": "小さな窓口から旅客が切符を買う様子が浮かびます。外を見ると線路が広がり、港の貨物に必要な土地の広さが分かります。駅舎と遠い倉庫を一枚に収めてみましょう。"
+    }
+  },
+  "sanfong-temple": {
+    "more": [
+      "dome-of-light",
+      "liuhe-night-market"
+    ],
+    "zh": {
+      "title": "燈籠之外再找三種顏色",
+      "body": "在廟埕選一個屋脊轉角，先看剪黏碎片怎樣拼成細小的圖案，再到廊下看彩繪和紅燈籠。日光下的屋頂和陰影中的木作各自有層次，若只對著燈籠仰拍，很容易漏看這些細節。"
+    },
+    "en": {
+      "title": "Look beyond the red lanterns",
+      "body": "Pick one corner of the roof and see how tiny ceramic fragments form a pattern. Compare it with the painted timber under the eaves and the red lantern rows. Sunlight on the roof and shade in the galleries bring out very different colors."
+    },
+    "ja": {
+      "title": "提灯のほかにも色を探す",
+      "body": "屋根の角で小さな陶片が模様になる様子を見て、軒下の彩色と赤い提灯に目を移します。日なたの屋根と陰の木組みでは色の見え方が変わります。"
+    }
+  },
+  "hamasen-trading-building": {
+    "more": [
+      "takao-railway-museum",
+      "port-history"
+    ],
+    "zh": {
+      "title": "從街角想像生意怎麼做",
+      "body": "站在轉角對面，先找兩條路上都看得見的窗與門。再往旁邊走一個街口，看看店屋面寬和騎樓怎樣改變。把老商館排在車站和碼頭之間，正好能從街道讀到商業活動留下的痕跡。"
+    },
+    "en": {
+      "title": "Read a trading street from its corner",
+      "body": "Across the junction, identify the doors and windows visible from both streets. Walk a block to compare shop widths and covered walkways. A stop here between station and quay fills in the commercial neighborhood that linked the two."
+    },
+    "ja": {
+      "title": "角から商いの通りを読む",
+      "body": "向かいから二本の通りに面する窓と扉を探します。一区画歩いて店の間口と軒下の変化を比べると、駅と埠頭の間に広がった商業街の跡が見えてきます。"
+    }
+  },
+  "cijin-shell-museum": {
+    "more": [
+      "cijin-windmill-park",
+      "cijin-old-street"
+    ],
+    "zh": {
+      "title": "從一枚小小的殼開始看海",
+      "body": "選一枚螺殼，從尖端沿著旋紋一路看到開口，再找一枚有放射狀紋路的雙殼貝。到了海邊，試著只用眼睛在沙地上找相似輪廓。孩子很快就能把展櫃裡的形狀和腳下的海岸連起來。"
+    },
+    "en": {
+      "title": "Start at the tip of a shell",
+      "body": "Trace a spiral from its tip to the opening, then find the radiating ribs of a bivalve. On the beach look for those outlines without picking anything up. Children can connect shapes from the display cases with the shore under their feet."
+    },
+    "ja": {
+      "title": "一枚の貝から海を見る",
+      "body": "巻貝の先から口までらせんをたどり、次に二枚貝の放射状の筋を探します。浜では拾わずに同じ形を目で探すと、展示と足元の海岸がつながります。"
+    }
+  },
+  "cijin-windmill-park": {
+    "more": [
+      "cijin-shell-museum",
+      "cijin-old-street"
+    ],
+    "zh": {
+      "title": "先看風向，再決定騎多遠",
+      "body": "到了海岸先觀察衣角和草葉往哪邊吹。若去程一路順風，回程通常得多踩幾下，這時把風車當折返點最容易控制時間。想慢慢拍照，先把車停在步道外的指定位置再走到海側。"
+    },
+    "en": {
+      "title": "Let the wind set your turnaround",
+      "body": "Watch the grass and the edge of your shirt as you reach the shore. An easy tailwind out can mean a harder ride back. Use the windmills as a turnaround if time is short. Park in a designated spot before walking over for photographs."
+    },
+    "ja": {
+      "title": "風を見て折り返しを決める",
+      "body": "海辺で草や服の裾がなびく方向を見ます。行きが追い風なら帰りに余力を残し、風車を折り返しの目安にします。撮影前に指定場所へ駐輪して海側へ歩きます。"
+    }
+  },
+  "shoushan-love-lookout": {
+    "more": [
+      "shoushan-zoo",
+      "sizihwan"
+    ],
+    "zh": {
+      "title": "從山上看懂明天的路線",
+      "body": "站到視野開闊的位置，先找容易辨認的85大樓，再沿著港池辨認碼頭和旗津的狹長陸地。隔水看似很近的兩個點，往往得繞到渡輪站才能串起來。下山前看一次地圖，隔天搭船就更有方向感。"
+    },
+    "en": {
+      "title": "Plan tomorrow from above",
+      "body": "Start with the easily recognizable tower, then trace the docks and the slender strip of Cijin. Places that look almost adjacent across the water can require a trip to a ferry terminal. Compare the view with your map before descending to make tomorrow’s crossing easier to picture."
+    },
+    "ja": {
+      "title": "山から明日の行程を考える",
+      "body": "85ビルを目印に港と細長い旗津を探します。水を挟んですぐに見えても渡船場を回る場所があります。下山前に地図と見比べておくと翌日の船旅が想像しやすくなります。"
+    }
+  },
+  "cijin-tianhou-temple": {
+    "more": [
+      "cijin-old-street",
+      "kaohsiung-lighthouse"
+    ],
+    "zh": {
+      "title": "為何渡輪下船後先到媽祖廟？",
+      "body": "從渡輪站走到廟前路，短短一段便從港邊進入聚落的信仰中心。看過屋脊和門神後，再回頭看看人流往海邊和渡口分開的方向。把廟放在第一站，老街的名字和漁村生活便有了連結。"
+    },
+    "en": {
+      "title": "Why begin at the Mazu temple?",
+      "body": "A short walk from the landing brings you from the harbor into the religious heart of the settlement. After viewing the ridge and door guardians, turn back to see people divide toward the beach and ferry. The name Miaoqian, or Temple Front Road, now makes sense."
+    },
+    "ja": {
+      "title": "渡船の後に媽祖廟へ寄る理由",
+      "body": "船着き場から少し歩くと港から集落の信仰の中心へ移ります。屋根と門神を見てから浜と渡船場へ分かれる人の流れを振り返ると、廟前路という名前がよく分かります。"
+    }
+  },
+  "cijin-old-street": {
+    "more": [
+      "cijin-tianhou-temple",
+      "cijin-star-tunnel"
+    ],
+    "zh": {
+      "title": "一條路吃兩趟旗津",
+      "body": "下船先順著廟前路挑一樣方便分食的小點，留著胃口往海邊走。回程再坐下點海產，先問清楚份量、做法和整盤價格。若還想上旗後山，最好把正餐放在下山後，吃完再慢慢走回渡口。"
+    },
+    "en": {
+      "title": "Eat your way out and back",
+      "body": "Share a small snack on Miaoqian Road on the way to the sea. Sit down for seafood on the return, confirming portion, cooking method and total price first. If climbing Cihou Hill, save the main meal for after the descent and stroll back to the ferry."
+    },
+    "ja": {
+      "title": "往復で楽しむ旗津の食べ歩き",
+      "body": "海へ向かう廟前路で軽食を分け、帰りに量や調理法、総額を聞いて海鮮を注文します。旗後山へ登るなら下山後に食事をし、ゆっくり渡船場へ戻ります。"
+    }
+  },
+  "kaohsiung-lighthouse": {
+    "more": [
+      "cihou-fort",
+      "cijin-tianhou-temple"
+    ],
+    "zh": {
+      "title": "在白塔旁找出港口的門",
+      "body": "先看近處的白塔，再把視線移向兩岸最接近的地方。等一艘船通過，遠近岸線的關係就清楚了。下山再坐渡輪時，回望山上的白色地標，會發現剛才從高處看見的水道就在身邊。"
+    },
+    "en": {
+      "title": "Find the gateway to the harbor",
+      "body": "Look from the white tower to the point where the two shores come closest. Wait for a ship to pass to understand how the banks line up. On the return ferry look back up at the tower from the very channel you saw from above."
+    },
+    "ja": {
+      "title": "白い塔から港の入口を探す",
+      "body": "白い塔から両岸が近づく所へ視線を移します。船が通ると手前と奥の岸の位置が分かります。帰りの渡船から塔を振り返ると、山上で見た水路を実感できます。"
+    }
+  },
+  "cijin-star-tunnel": {
+    "more": [
+      "cihou-fort",
+      "cijin-old-street"
+    ],
+    "zh": {
+      "title": "從暗處走向海浪聲",
+      "body": "入口的山壁擋住了海面，隧道中段只剩前方出口的一塊亮光。快到出口時先聽浪聲，再走出去看岩岸。記得回頭看一次，從海邊望回洞口，才能看出這條通道穿過了多厚的山壁。"
+    },
+    "en": {
+      "title": "Walk toward the sound of waves",
+      "body": "Rock hides the sea at the entrance. Midway down the tunnel the exit becomes a patch of light. Listen for surf before stepping out onto the coastal path. From the seaward side, turn back to appreciate the thickness of the headland you crossed."
+    },
+    "ja": {
+      "title": "波音へ向かって歩く",
+      "body": "入口の岩壁が海を隠し、中ほどでは出口が小さな光になります。外へ出る前に波音を聞き、岩岸から入口を振り返ると通り抜けた山の厚みが分かります。"
+    }
+  },
+  "zhongdu-wetlands": {
+    "more": [
+      "fine-arts-museum",
+      "heart-of-love-river"
+    ],
+    "zh": {
+      "title": "在同一座橋上看兩次水位",
+      "body": "去程先找一根靠水的樹根，記住水面落在哪裡。沿棧道回來時再看一次，留意泥灘的範圍和鳥停留的位置。若只想觀鳥，在橋頭安靜等上一會兒，比反覆靠近水邊更容易看到牠們覓食。"
+    },
+    "en": {
+      "title": "Check the same root twice",
+      "body": "On the way out, notice where the water reaches a root. Look again after the boardwalk circuit and compare the visible mud and the birds’ positions. Waiting quietly at the bridgehead often gives a better view of feeding than moving closer to the water."
+    },
+    "ja": {
+      "title": "同じ根を二度見る",
+      "body": "往路で木の根のどこまで水が来ているか覚え、木道から戻って泥の広さや鳥の位置を見比べます。橋のたもとで静かに待つと採餌の様子を観察しやすくなります。"
+    }
+  },
+  "weiwuying": {
+    "more": [
+      "weiwuying-park",
+      "weiwuying-mural-village"
+    ],
+    "zh": {
+      "title": "沒有演出票也能欣賞的建築",
+      "body": "從公園看屋頂像一條起伏的白線，到了榕樹廣場，它又變成頭頂一整片陰影。從一個開口走到下一個，注意聲音和光線怎麼改變。短時間看建築，把這段由遠到近的路走完就很值得。"
+    },
+    "en": {
+      "title": "Architecture without a performance ticket",
+      "body": "From the park the roof is a rolling white line. In Banyan Plaza it becomes a deep canopy overhead. Walk from opening to opening listening for changes in sound and watching the light. This approach alone makes a rewarding short architecture visit."
+    },
+    "ja": {
+      "title": "公演券がなくても楽しめる建築",
+      "body": "公園で白い波に見えた屋根がガジュマル広場では頭上を覆う大きな陰になります。開口から開口へ音と光の変化をたどるだけでも建築の魅力が伝わります。"
+    }
+  },
+  "weiwuying-mural-village": {
+    "more": [
+      "weiwuying",
+      "weiwuying-park"
+    ],
+    "zh": {
+      "title": "找畫家怎麼處理一扇窗",
+      "body": "先從街口看整棟牆面的構圖，再走近找窗框、冷氣機和水管。哪些被畫面藏起來，哪些又成了圖案的一部分？這些小地方只有在巷子裡才看得清楚。住戶進出時讓出門口，沿人行空間移動。"
+    },
+    "en": {
+      "title": "What did the artist do with the window?",
+      "body": "See the whole wall from the corner, then look for windows, air conditioners and pipes. Which disappear into the picture and which become part of the design? The details reward a closer look from the public walkway, with entrances kept clear for residents."
+    },
+    "ja": {
+      "title": "窓が絵の中でどう変わるか",
+      "body": "角から壁全体を見て、窓枠や室外機、配管を探します。絵に溶け込むものと図柄の一部になるものを見分けます。住民の玄関を空けて歩道から楽しみます。"
+    }
+  },
+  "fine-arts-museum": {
+    "more": [
+      "zhongdu-wetlands",
+      "aozihdi-forest-park"
+    ],
+    "zh": {
+      "title": "用一件雕塑量一段散步的距離",
+      "body": "隔著草地看作品，先猜它和人相比有多高。走近時留意表面的接縫和影子，再移到另一面，讓湖水取代樹木成為背景。若展廳已看得很累，這段戶外散步正好能把注意力放回一件作品上。"
+    },
+    "en": {
+      "title": "Measure a walk with one sculpture",
+      "body": "From across the lawn guess the scale of a work against a person. Approach to inspect joints and shadows, then move until water replaces trees behind it. After a busy gallery visit, this slow circuit brings your attention back to a single work."
+    },
+    "ja": {
+      "title": "彫刻一つを巡る散歩",
+      "body": "芝生の向こうから人と大きさを比べ、近づいて継ぎ目と影を見ます。背景が木々から湖に変わるまで回ると、展示室を見た後も一作品にゆっくり集中できます。"
+    }
+  },
+  "singuang-pier": {
+    "more": [
+      "glory-pier",
+      "music-center"
+    ],
+    "zh": {
+      "title": "從海邊看懂大樓的高度",
+      "body": "站在高樓腳下很難把屋頂和地面看全，新光路盡頭卻能讓整片街區一起進入視野。從岸邊回望，先找85大樓兩翼間的空隙，再看前方展覽館低低的屋頂，兩種輪廓把港都的高度差拉開了。"
+    },
+    "en": {
+      "title": "See the tower in proportion",
+      "body": "At the foot of a skyscraper it is hard to see both roof and pavement. The harbor end of Xinguang Road puts the whole block in view. Find the gap between the tower wings and compare it with the exhibition center’s low roof in front."
+    },
+    "ja": {
+      "title": "海辺からビルの高さを実感する",
+      "body": "足元では見切れる超高層ビルも新光路の突き当たりから街区ごと見えます。85ビル両翼の間の空間と手前の展覧館の低い屋根を見比べます。"
+    }
+  },
+  "pier-2-art-center": {
+    "more": [
+      "great-harbor-bridge",
+      "hamasen-railway"
+    ],
+    "zh": {
+      "title": "大義、大勇、蓬萊如何選？",
+      "body": "想拍倉庫外牆和港口，從大義往大港橋走。想把逛展和鹽埕小吃接起來，走大勇路最直接。帶孩子追火車就先到蓬萊，把鐵道館的場次排好，再決定剩下的時間夠走到哪裡。"
+    },
+    "en": {
+      "title": "Dayi, Dayong or Penglai?",
+      "body": "For painted warehouses and harbor views walk from Dayi to the Great Harbor Bridge. Dayong Road leads naturally from galleries to Yancheng snacks. For children who love trains begin at Penglai and arrange the railway museum first, then see how far the remaining time takes you."
+    },
+    "ja": {
+      "title": "大義・大勇・蓬萊の選び方",
+      "body": "倉庫の壁と港なら大義から大港橋へ。展示と鹽埕の軽食を組み合わせるなら大勇路が便利です。鉄道好きの子どもとなら蓬萊で鉄道館の時間を決めてから先へ進みます。"
+    }
+  },
+  "kaohsiung-library": {
+    "more": [
+      "mld-tai-aluminum",
+      "glory-pier"
+    ],
+    "zh": {
+      "title": "站在樹下看一座圖書館",
+      "body": "總館最值得花時間的地方之一就在入口外。從街邊看，方正的建築像懸在樹冠上；走到下方，抬高的底層把日照強烈的廣場變成可以停步的陰影。再走到側面看玻璃反射，剛才那排樹又出現在高處。"
+    },
+    "en": {
+      "title": "A library above the trees",
+      "body": "Seen from the street, the square building seems to hover over the canopy. Walk underneath to see how the raised floor shades the entrance plaza. From the side, reflections carry the same line of trees high into the glass facade."
+    },
+    "ja": {
+      "title": "木々の上の図書館",
+      "body": "通りでは四角い建物が木の上に浮かんで見えます。下へ進むと高い床が広場に陰を作り、横に回ると同じ並木がガラスの上部に映ります。"
+    }
+  },
+  "kaohsiung-exhibition-center": {
+    "more": [
+      "glory-pier",
+      "mld-tai-aluminum"
+    ],
+    "zh": {
+      "title": "屋頂像浪，走近才看見展館的跨度",
+      "body": "從港邊先看高低起伏的外輪廓，再沿街走到能看清入口尺度的位置。把一旁行人、車輛和門廳放在一起比較，便能想像大型展品需要的空間。參展日先找指定展廳，休息時間再繞到臨水側看屋頂。"
+    },
+    "en": {
+      "title": "A roof like a wave",
+      "body": "Trace the silhouette from the harbor, then compare the height of the entrance with people and vehicles. The scale hints at the space needed for large exhibits. On event days find your hall before taking a waterside break."
+    },
+    "ja": {
+      "title": "波のような屋根",
+      "body": "港側から屋根をたどり、入口と人や車の高さを比べると展示の規模が分かります。催事の日は会場を先に探し、休憩中に水辺へ回ります。"
+    }
+  },
+  "love-river-bay": {
+    "more": [
+      "glory-pier",
+      "love-pier"
+    ],
+    "zh": {
+      "title": "一趟單程散步收進兩岸",
+      "body": "從光榮碼頭看高流建築沿河口攤開，再沿開放的跨河步道往真愛碼頭。到了對岸，原本在遠處的建築變成頭頂的細節。回程改搭輕軌，車窗裡剛好能把走過的兩岸接成一幅全景。"
+    },
+    "en": {
+      "title": "One walk across two banks",
+      "body": "Start at Glory Pier and follow the pedestrian crossing to Love Pier. Distant architecture becomes detail overhead. Ride light rail back to see both banks in one panorama."
+    },
+    "ja": {
+      "title": "両岸を結ぶ片道散歩",
+      "body": "光栄碼頭から歩道橋で真愛碼頭へ。遠くの建物が頭上の細部に変わり、帰りのライトレールから両岸を一望できます。"
+    }
+  },
+  "sanduo": {
+    "more": [
+      "central-park",
+      "labor-park"
+    ],
+    "zh": {
+      "title": "把購物留在回車站之前",
+      "body": "從三多商圈出站先輕裝往新光路走，順路看總館與港灣。回程再挑一座百貨吃飯或買伴手禮，既不用提著紙袋在碼頭吹風，也能直接帶著採買的東西搭紅線離開。"
+    },
+    "en": {
+      "title": "Save shopping for the return",
+      "body": "Travel light to Xinguang Road and the harbor. Shop and eat on your return so you can take purchases straight onto the Red Line."
+    },
+    "ja": {
+      "title": "買い物は駅に戻ってから",
+      "body": "新光路と港へは身軽に歩き、帰りに百貨店で食事や買い物をして赤線に乗ります。"
+    }
+  }
+}

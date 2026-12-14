@@ -1,4 +1,5 @@
 ---
+import ExploreStory from './ExploreStory.astro';
 import legacyFaq from '../data/legacy-faq.json';
 import { checkFaq } from '../data/spot-faq';
 import { faqJsonLd } from '../lib/schema';
@@ -70,6 +71,7 @@ const jsonLd = [{
       <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={image} alt={copy.names[index]} width={photo.width} height={photo.height} loading="lazy" />
       <figcaption class="mt-2 text-sm text-white/75"><a href={photo.source}>{copy.sources[2]} ↗</a></figcaption>
     </figure>
+    {stop && <ExploreStory {slug} name={title} {locale} />}
     <ul class="space-y-2 text-[#9fe1d9]">
       <li><a href="https://www.krtc.com.tw/KLRT/station_guide">{copy.sources[0]} ↗</a></li>
       {(!stop || stop.slug === 'pier-2-art-center') && <li><a href="https://pier2.khcc.gov.tw/">{copy.sources[1]} ↗</a></li>}

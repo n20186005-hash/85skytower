@@ -1,0 +1,1124 @@
+{
+  "great-harbor-bridge": {
+    "zh": [
+      "大義岸看橋身全景",
+      "橋頭等旋轉結束再步行過橋",
+      "蓬萊岸回望倉庫"
+    ],
+    "en": [
+      "View the span from Dayi",
+      "Wait for the rotation to finish before crossing",
+      "Look back at the warehouses from Penglai"
+    ],
+    "ja": [
+      "大義岸から橋の全景を見る",
+      "旋回が終わってから歩いて渡る",
+      "蓬萊岸から倉庫を振り返る"
+    ]
+  },
+  "kw2": {
+    "zh": [
+      "從港側山牆進入",
+      "沿中央走道看舊屋架",
+      "回海側挑一間店休息"
+    ],
+    "en": [
+      "Start at the harbor gable",
+      "Trace the old roof trusses along the aisle",
+      "Rest at a waterfront café"
+    ],
+    "ja": [
+      "港側の妻壁から入る",
+      "通路から梁をたどる",
+      "海側の店で休む"
+    ]
+  },
+  "port-history": {
+    "zh": [
+      "蓬萊路看正立面",
+      "從樹隙找紅磚窗框",
+      "轉往港邊對照倉庫"
+    ],
+    "en": [
+      "Start on Penglai Road",
+      "Find the brick windows through the trees",
+      "Compare the waterfront sheds"
+    ],
+    "ja": [
+      "蓬萊路で正面を見る",
+      "木々の間にれんがの窓を探す",
+      "港の倉庫と見比べる"
+    ]
+  },
+  "hamasen-railway": {
+    "zh": [
+      "確認模型展演場次",
+      "跟著一列車看城鎮到山線",
+      "出館到鐵道園區找實景"
+    ],
+    "en": [
+      "Check model show times",
+      "Follow a train from town to mountains",
+      "Compare the full-size railway park outside"
+    ],
+    "ja": [
+      "模型の実演時刻を確認",
+      "町から山へ列車を追う",
+      "外の鉄道公園で実物を見る"
+    ]
+  },
+  "music-center": {
+    "zh": [
+      "真愛碼頭看音浪塔",
+      "沿人行橋看河口",
+      "光榮碼頭看建築倒影"
+    ],
+    "en": [
+      "Find the towers at Love Pier",
+      "Cross the footbridge over the river mouth",
+      "See reflections from Glory Pier"
+    ],
+    "ja": [
+      "真愛碼頭で塔を見る",
+      "歩道橋から河口を見る",
+      "光栄碼頭で反射を見る"
+    ]
+  },
+  "british-consulate": {
+    "zh": [
+      "哨船頭看山下領事館",
+      "走古道上山",
+      "官邸拱廊看旗津"
+    ],
+    "en": [
+      "See the lower consulate at Shaochuantou",
+      "Climb the historic path",
+      "Frame Cijin through the residence arches"
+    ],
+    "ja": [
+      "哨船頭の領事館へ",
+      "古道を登る",
+      "官邸のアーチから旗津を見る"
+    ]
+  },
+  "sizihwan": {
+    "zh": [
+      "從中山大學方向接海岸",
+      "找防波堤與進港航線",
+      "退回步道等日落"
+    ],
+    "en": [
+      "Approach from the university side",
+      "Locate the breakwater and shipping lane",
+      "Wait for sunset on the promenade"
+    ],
+    "ja": [
+      "大学側から海辺へ",
+      "防波堤と航路を探す",
+      "遊歩道で日没を待つ"
+    ]
+  },
+  "shoushan-zoo": {
+    "zh": [
+      "入口看坡度與休息區",
+      "地面步道找動物活動點",
+      "高架段換角度觀察"
+    ],
+    "en": [
+      "Check slopes and rest stops at the gate",
+      "Locate an animal at ground level",
+      "Switch to the elevated path"
+    ],
+    "ja": [
+      "入口で坂と休憩所を確認",
+      "地上から動物を探す",
+      "高架歩道から見比べる"
+    ]
+  },
+  "cihou-fort": {
+    "zh": [
+      "從旗津渡輪站往旗後山",
+      "沿上坡指標到磚門",
+      "開放平台看海後下山"
+    ],
+    "en": [
+      "Head from the ferry to Cihou Hill",
+      "Follow the ascent to the brick arch",
+      "Pause at the terrace before descending"
+    ],
+    "ja": [
+      "渡船場から旗後山へ",
+      "坂を上ってれんがの門へ",
+      "海を見て下山する"
+    ]
+  },
+  "liuhe-night-market": {
+    "zh": [
+      "美麗島站走到街口",
+      "比較份量後坐下吃熱食",
+      "回程再買水果飲料"
+    ],
+    "en": [
+      "Walk from Formosa Boulevard Station",
+      "Compare portions and sit for a hot dish",
+      "Buy fruit drinks on the way back"
+    ],
+    "ja": [
+      "美麗島駅から入口へ",
+      "量を比べて温かい料理を食べる",
+      "帰りに果物の飲み物を買う"
+    ]
+  },
+  "science-museum": {
+    "zh": [
+      "先查定時體驗",
+      "選兩個相鄰展廳",
+      "預留最後一輪操作時間"
+    ],
+    "en": [
+      "Check timed activities",
+      "Pick two neighboring galleries",
+      "Leave time to repeat an experiment"
+    ],
+    "ja": [
+      "体験時刻を確認",
+      "隣り合う展示室を二つ選ぶ",
+      "最後に実験をもう一度試す"
+    ]
+  },
+  "heart-of-love-river": {
+    "zh": [
+      "博愛橋看東西兩湖",
+      "沿岸走到弧形橋",
+      "換岸看城市燈影"
+    ],
+    "en": [
+      "Start at Boai Bridge",
+      "Follow the shore to the curved bridge",
+      "Look back at city lights across the water"
+    ],
+    "ja": [
+      "博愛橋から二つの池を見る",
+      "岸を歩いて曲線の橋へ",
+      "対岸から街の光を見る"
+    ]
+  },
+  "hakka-museum": {
+    "zh": [
+      "三合院前庭看屋瓦",
+      "沿側廊走向正廳",
+      "回院中對照生活器物"
+    ],
+    "en": [
+      "Study the courtyard tiles",
+      "Follow a side corridor to the hall",
+      "Relate household objects to the courtyard"
+    ],
+    "ja": [
+      "庭から瓦を見る",
+      "回廊から正庁へ",
+      "庭と生活道具を結びつける"
+    ]
+  },
+  "aozihdi-forest-park": {
+    "zh": [
+      "至聖路進入樹林",
+      "繞到池邊看住宅倒影",
+      "南屏路側離開"
+    ],
+    "en": [
+      "Enter the trees from Zhisheng Road",
+      "Follow the pond for reflections",
+      "Exit on Nanping Road"
+    ],
+    "ja": [
+      "至聖路から林へ",
+      "池で住宅の反射を見る",
+      "南屏路側から出る"
+    ]
+  },
+  "ruifeng-night-market": {
+    "zh": [
+      "裕誠路街口集合",
+      "進第一排找內用座位",
+      "從隔壁一排買小吃折返"
+    ],
+    "en": [
+      "Meet on Yucheng Road",
+      "Find seats in the first aisle",
+      "Return through the snack stalls next door"
+    ],
+    "ja": [
+      "裕誠路で集合",
+      "一列目で席を探す",
+      "隣の列で軽食を買って戻る"
+    ]
+  },
+  "lotus-pond": {
+    "zh": [
+      "龍虎塔開始西岸散步",
+      "沿湖走到春秋閣",
+      "有餘力再往孔廟"
+    ],
+    "en": [
+      "Start at the twin pagodas",
+      "Walk north to the Spring and Autumn Pavilions",
+      "Extend to the Confucius Temple if time allows"
+    ],
+    "ja": [
+      "龍虎塔から西岸へ",
+      "春秋閣まで北上",
+      "余裕があれば孔子廟へ"
+    ]
+  },
+  "dragon-tiger-pagodas": {
+    "zh": [
+      "從慈濟宮看兩塔",
+      "沿曲橋走向龍口",
+      "依開放動線從虎口出"
+    ],
+    "en": [
+      "See both towers from Ciji Temple",
+      "Follow the bridge toward the dragon",
+      "Use the tiger exit when open"
+    ],
+    "ja": [
+      "慈済宮から双塔を見る",
+      "橋を進み龍の口へ",
+      "開放時は虎の口から出る"
+    ]
+  },
+  "zuoying-old-city": {
+    "zh": [
+      "先辨認北門石拱",
+      "沿殘牆找新舊街道交界",
+      "另設東門或湖岸為終點"
+    ],
+    "en": [
+      "Find the North Gate arch",
+      "Trace the wall to a modern street",
+      "Choose the East Gate or lake to finish"
+    ],
+    "ja": [
+      "北門の石造アーチへ",
+      "壁と街路の境をたどる",
+      "東門か湖で終える"
+    ]
+  },
+  "national-stadium": {
+    "zh": [
+      "世運大道遠看屋頂",
+      "沿開放外圍看支柱",
+      "按票面門號入場或原路回站"
+    ],
+    "en": [
+      "Approach on Shiyun Boulevard",
+      "Follow the supports from outside",
+      "Use your ticket gate or walk back to the station"
+    ],
+    "ja": [
+      "世運大道から屋根を見る",
+      "外周で支柱を追う",
+      "指定ゲートか駅へ"
+    ]
+  },
+  "fengyi-academy": {
+    "zh": [
+      "從鳳明街進門廳",
+      "沿中軸到講堂",
+      "經側邊齋舍回院落"
+    ],
+    "en": [
+      "Enter from Fengming Street",
+      "Follow the axis to the lecture hall",
+      "Return by the student quarters"
+    ],
+    "ja": [
+      "鳳明街から入る",
+      "中央の講堂へ",
+      "寄宿舎を通り庭へ"
+    ]
+  },
+  "dadong-arts": {
+    "zh": [
+      "大東站走向廣場",
+      "沿外側看膜頂落點",
+      "從開口之間仰拍"
+    ],
+    "en": [
+      "Walk from Dadong Station",
+      "Trace the canopy to the ground",
+      "Look up between its openings"
+    ],
+    "ja": [
+      "大東駅から広場へ",
+      "膜の下端をたどる",
+      "開口の間から見上げる"
+    ]
+  },
+  "weiwuying-park": {
+    "zh": [
+      "從藝術中心南側入園",
+      "穿草地到榕樹下",
+      "沿池折返"
+    ],
+    "en": [
+      "Enter south of the arts center",
+      "Cross the lawn to the banyans",
+      "Turn back along the pond"
+    ],
+    "ja": [
+      "芸術センター南側から入る",
+      "芝生からガジュマルへ",
+      "池沿いで折り返す"
+    ]
+  },
+  "fengshan-longshan": {
+    "zh": [
+      "從中山路到廟埕",
+      "看屋脊與石柱",
+      "沿側面細看木雕"
+    ],
+    "en": [
+      "Approach from Zhongshan Road",
+      "Compare ridge and columns",
+      "Look for woodcarving at the side"
+    ],
+    "ja": [
+      "中山路から廟前へ",
+      "屋根と柱を見る",
+      "脇で木彫を探す"
+    ]
+  },
+  "shuangci-temple": {
+    "zh": [
+      "三民路找入口匾額",
+      "依參拜動線看兩殿",
+      "回街口看廟頂"
+    ],
+    "en": [
+      "Read the plaque on Sanmin Road",
+      "Follow the worship route through the halls",
+      "Look back at the roof from the street"
+    ],
+    "ja": [
+      "三民路で扁額を探す",
+      "順路で二つの殿へ",
+      "街角で屋根を振り返る"
+    ]
+  },
+  "chengcing-lake": {
+    "zh": [
+      "正門找九曲橋指標",
+      "從橋彎回看湖岸",
+      "沿樹蔭走一小段再回正門"
+    ],
+    "en": [
+      "Follow signs for Jiuqu Bridge",
+      "Look back from a bend",
+      "Take the shaded shore back to the gate"
+    ],
+    "ja": [
+      "正門で九曲橋の案内を探す",
+      "橋から岸を振り返る",
+      "木陰から正門へ戻る"
+    ]
+  },
+  "hongmaogang": {
+    "zh": [
+      "先讀遷村前的地圖",
+      "沿復原街巷找門窗",
+      "轉到港邊看船"
+    ],
+    "en": [
+      "Read the old village plan",
+      "Explore the reconstructed lanes",
+      "Watch ships from the waterfront"
+    ],
+    "ja": [
+      "移転前の地図を見る",
+      "復元された路地を歩く",
+      "岸から船を見る"
+    ]
+  },
+  "qiaotou-sugar": {
+    "zh": [
+      "糖廠站找運蔗軌道",
+      "循鐵軌方向看廠房",
+      "繞往宿舍區吃冰"
+    ],
+    "en": [
+      "Find the cane railway by the station",
+      "Follow its direction to the mill",
+      "Visit the housing area and stop for ice cream"
+    ],
+    "ja": [
+      "駅で運搬線を探す",
+      "線路に沿って工場へ",
+      "宿舎とアイスを楽しむ"
+    ]
+  },
+  "buddha-museum": {
+    "zh": [
+      "禮敬大廳確認展覽",
+      "沿八塔側廊前進",
+      "本館參觀後預留回程"
+    ],
+    "en": [
+      "Check exhibits at the Front Hall",
+      "Take the arcade by the pagodas",
+      "Visit the Main Hall and allow for the walk back"
+    ],
+    "ja": [
+      "礼敬大庁で展示を確認",
+      "八塔の側廊へ",
+      "本館からの帰路を確保"
+    ]
+  },
+  "qishan-old-street": {
+    "zh": [
+      "從轉運站到舊車站",
+      "沿中山路找石拱",
+      "回程挑香蕉點心"
+    ],
+    "en": [
+      "Start at the old railway station from the bus terminal",
+      "Find stone arches on Zhongshan Road",
+      "Return for a banana snack"
+    ],
+    "ja": [
+      "バス乗り場から旧駅へ",
+      "中山路の石造アーチへ",
+      "帰りにバナナ菓子を選ぶ"
+    ]
+  },
+  "meinong-hakka": {
+    "zh": [
+      "院外看菸樓式屋頂",
+      "進展廳找農具",
+      "往湖邊走再回市街"
+    ],
+    "en": [
+      "View the barn-inspired roof",
+      "Find agricultural tools inside",
+      "Walk toward the lake before returning to town"
+    ],
+    "ja": [
+      "屋根を外から見る",
+      "展示室で農具を探す",
+      "湖から街へ戻る"
+    ]
+  },
+  "chen-zhong-he-memorial": {
+    "zh": [
+      "街側看門樓",
+      "斜看拱廊",
+      "沿院牆回望主屋"
+    ],
+    "en": [
+      "Start at the gate",
+      "Angle toward the arcade",
+      "Look back along the garden wall"
+    ],
+    "ja": [
+      "街側から門へ",
+      "斜めから回廊を見る",
+      "塀沿いに母屋を振り返る"
+    ]
+  },
+  "mld-tai-aluminum": {
+    "zh": [
+      "沿廠房長邊走",
+      "入內看梁架",
+      "選店用餐"
+    ],
+    "en": [
+      "Follow the long wall",
+      "Look up at the trusses",
+      "Stop for a meal"
+    ],
+    "ja": [
+      "長い壁沿いへ",
+      "中で梁を見る",
+      "食事の店を選ぶ"
+    ]
+  },
+  "labor-park": {
+    "zh": [
+      "獅甲站走進樹蔭",
+      "繞草地半圈",
+      "回到捷運側休息"
+    ],
+    "en": [
+      "Enter from Shihjia",
+      "Walk halfway around the lawn",
+      "Rest near the station side"
+    ],
+    "ja": [
+      "獅甲駅から木陰へ",
+      "芝生を半周",
+      "駅側で休む"
+    ]
+  },
+  "glory-pier": {
+    "zh": [
+      "從 C10 進入廣場",
+      "沿碼頭看航道",
+      "向高流回拍"
+    ],
+    "en": [
+      "Enter from C10",
+      "Trace the channel along the quay",
+      "Turn toward the music center"
+    ],
+    "ja": [
+      "C10から広場へ",
+      "岸壁で航路を見る",
+      "音楽センターを振り返る"
+    ]
+  },
+  "urban-spotlight": {
+    "zh": [
+      "五福路找裝置",
+      "穿到樹下換角度",
+      "傍晚回街口"
+    ],
+    "en": [
+      "Find installations on Wufu Road",
+      "View them from beneath the trees",
+      "Return at dusk"
+    ],
+    "ja": [
+      "五福路で作品を探す",
+      "木の下から眺める",
+      "夕方に街角へ戻る"
+    ]
+  },
+  "shinkuchan": {
+    "zh": [
+      "五福路認入口",
+      "沿服飾街比較店家",
+      "從平行巷折返"
+    ],
+    "en": [
+      "Start on Wufu Road",
+      "Compare clothing shops",
+      "Return via a parallel lane"
+    ],
+    "ja": [
+      "五福路から入る",
+      "衣料店を比べる",
+      "隣の路地から戻る"
+    ]
+  },
+  "rosary-cathedral": {
+    "zh": [
+      "從五福三路看尖塔",
+      "移近看尖拱",
+      "沿河回望鐘樓"
+    ],
+    "en": [
+      "Find the spire on Wufu Third Road",
+      "Approach the arches",
+      "Look back from the river"
+    ],
+    "ja": [
+      "五福三路で尖塔を見る",
+      "アーチに近づく",
+      "川から鐘楼を振り返る"
+    ]
+  },
+  "love-pier": {
+    "zh": [
+      "從 C11 走到水邊",
+      "沿河口找橋身",
+      "轉向港池"
+    ],
+    "en": [
+      "Reach the river from C11",
+      "Follow the bank toward the bridge",
+      "Turn to the basin"
+    ],
+    "ja": [
+      "C11から水辺へ",
+      "川沿いで橋を探す",
+      "港へ向き直る"
+    ]
+  },
+  "central-park": {
+    "zh": [
+      "車站出口看頂棚",
+      "繞湖到草地",
+      "往五福路離開"
+    ],
+    "en": [
+      "Start beneath the station canopy",
+      "Walk by the pond to the lawn",
+      "Exit toward Wufu Road"
+    ],
+    "ja": [
+      "駅の屋根を見る",
+      "池から芝生へ",
+      "五福路へ出る"
+    ]
+  },
+  "literature-museum": {
+    "zh": [
+      "從公園入館",
+      "挑一篇高雄作品",
+      "回長椅對照街景"
+    ],
+    "en": [
+      "Enter from the park",
+      "Read one local work",
+      "Compare the street from a park bench"
+    ],
+    "ja": [
+      "公園から入館",
+      "地元の作品を読む",
+      "ベンチで街と比べる"
+    ]
+  },
+  "film-archive": {
+    "zh": [
+      "先到館內取票",
+      "開演前沿河散步",
+      "回館入場"
+    ],
+    "en": [
+      "Collect tickets",
+      "Walk the river before the film",
+      "Return for the screening"
+    ],
+    "ja": [
+      "先に発券",
+      "上映前に川辺へ",
+      "戻って入場"
+    ]
+  },
+  "dream-mall": {
+    "zh": [
+      "地面看輪圈",
+      "按樓層安排購物",
+      "留時間搭摩天輪"
+    ],
+    "en": [
+      "See the wheel from below",
+      "Shop by floor",
+      "Allow time for the wheel"
+    ],
+    "ja": [
+      "地上から観覧車を見る",
+      "階ごとに買い物",
+      "乗車時間を取る"
+    ]
+  },
+  "228-peace-park": {
+    "zh": [
+      "從河邊進園",
+      "讀紀念碑文字",
+      "沿園路安靜離開"
+    ],
+    "en": [
+      "Enter by the river",
+      "Read the inscription",
+      "Leave quietly along the path"
+    ],
+    "ja": [
+      "川側から入る",
+      "碑文を読む",
+      "静かに園路へ"
+    ]
+  },
+  "nanhua-market": {
+    "zh": [
+      "南華路找棚架",
+      "先看服飾鞋店",
+      "回程吃小吃"
+    ],
+    "en": [
+      "Find the canopy on Nanhua Road",
+      "Browse clothing and shoes",
+      "Return for snacks"
+    ],
+    "ja": [
+      "南華路で屋根を探す",
+      "服と靴を見る",
+      "帰りに軽食"
+    ]
+  },
+  "museum-of-history": {
+    "zh": [
+      "正面看舊市役所",
+      "展廳找河岸照片",
+      "走到橋邊對照"
+    ],
+    "en": [
+      "View the old city hall",
+      "Find river photographs",
+      "Compare from the bridge"
+    ],
+    "ja": [
+      "旧市役所正面へ",
+      "川の写真を探す",
+      "橋で見比べる"
+    ]
+  },
+  "dome-of-light": {
+    "zh": [
+      "大廳外圈看全景",
+      "近看玻璃接縫",
+      "沿指標轉乘"
+    ],
+    "en": [
+      "Take in the whole dome",
+      "Look closely at glass seams",
+      "Follow transfer signs"
+    ],
+    "ja": [
+      "外周で全景を見る",
+      "ガラスの継ぎ目へ",
+      "乗り換え案内へ"
+    ]
+  },
+  "music-hall": {
+    "zh": [
+      "先找入場口",
+      "河岸看兩館外觀",
+      "回到大廳入座"
+    ],
+    "en": [
+      "Locate the entrance",
+      "Compare the buildings from the bank",
+      "Return to take your seat"
+    ],
+    "ja": [
+      "入口を確認",
+      "岸から二館を見る",
+      "戻って着席"
+    ]
+  },
+  "cianjhen-star": {
+    "zh": [
+      "地面找坡道",
+      "從行人區看鋼構",
+      "沿行人標示下橋"
+    ],
+    "en": [
+      "Find the ramps",
+      "See steel frames from the pedestrian area",
+      "Follow pedestrian exit signs"
+    ],
+    "ja": [
+      "坂を探す",
+      "歩行区間から鉄骨を見る",
+      "案内に従い橋を下りる"
+    ]
+  },
+  "waterworks-park": {
+    "zh": [
+      "園邊找水塔",
+      "樹蔭下看底座",
+      "退到步道看高度"
+    ],
+    "en": [
+      "Locate the water tower",
+      "View the base from the shade",
+      "Step back for its height"
+    ],
+    "ja": [
+      "塔を探す",
+      "木陰から基部を見る",
+      "園路から高さを見る"
+    ]
+  },
+  "banana-pier": {
+    "zh": [
+      "沿倉庫長牆走",
+      "端頭看碼頭距離",
+      "從海側看屋簷"
+    ],
+    "en": [
+      "Follow the warehouse wall",
+      "Check the distance to the quay",
+      "View the eaves from the water side"
+    ],
+    "ja": [
+      "倉庫沿いへ",
+      "端で岸との距離を見る",
+      "海側から軒を見る"
+    ]
+  },
+  "cultural-center": {
+    "zh": [
+      "廣場外圈選雕塑",
+      "沿側廊找展廳",
+      "回主館前集合"
+    ],
+    "en": [
+      "Pick a plaza sculpture",
+      "Find the gallery via the side corridor",
+      "Meet at the main hall"
+    ],
+    "ja": [
+      "広場で彫刻を選ぶ",
+      "回廊から展示室へ",
+      "本館前に集合"
+    ]
+  },
+  "xiaoyao-villa": {
+    "zh": [
+      "庭院看日式屋簷",
+      "轉往洋式立面",
+      "回廊下看窗景"
+    ],
+    "en": [
+      "Start by the Japanese eaves",
+      "Turn to the Western facade",
+      "View the garden from the veranda"
+    ],
+    "ja": [
+      "庭から和風の軒を見る",
+      "洋風の壁へ",
+      "縁側から庭を見る"
+    ]
+  },
+  "takao-railway-museum": {
+    "zh": [
+      "舊站房看窗口",
+      "往外看軌道分岔",
+      "沿公開步道看倉庫"
+    ],
+    "en": [
+      "See the ticket window",
+      "Trace the track junctions",
+      "Follow the public path toward the sheds"
+    ],
+    "ja": [
+      "駅舎の窓口へ",
+      "線路の分岐を見る",
+      "通路から倉庫を見る"
+    ]
+  },
+  "sanfong-temple": {
+    "zh": [
+      "廟埕看屋脊",
+      "廊下看彩繪",
+      "側邊拍燈籠"
+    ],
+    "en": [
+      "Study the roof ridge",
+      "Find the painted beams",
+      "View the lanterns from one side"
+    ],
+    "ja": [
+      "廟前で屋根を見る",
+      "彩色された梁へ",
+      "脇から提灯を見る"
+    ]
+  },
+  "hamasen-trading-building": {
+    "zh": [
+      "轉角看窗列",
+      "沿騎樓看店面",
+      "對街回看整棟"
+    ],
+    "en": [
+      "Start at the corner windows",
+      "Trace the covered shopfronts",
+      "Look back from across the street"
+    ],
+    "ja": [
+      "角の窓を見る",
+      "軒下で店を見る",
+      "向かい側から全景を見る"
+    ]
+  },
+  "cijin-shell-museum": {
+    "zh": [
+      "二樓找螺殼",
+      "比較扇形雙殼貝",
+      "回沙岸找形狀"
+    ],
+    "en": [
+      "Find spiral shells upstairs",
+      "Compare fan-shaped bivalves",
+      "Look for shapes on the shore"
+    ],
+    "ja": [
+      "二階で巻貝を探す",
+      "二枚貝と比べる",
+      "浜で形を探す"
+    ]
+  },
+  "cijin-windmill-park": {
+    "zh": [
+      "步道端看風車列",
+      "海側看單座風車",
+      "順原路回程"
+    ],
+    "en": [
+      "Line up the windmills",
+      "Frame one by the sea",
+      "Retrace the path"
+    ],
+    "ja": [
+      "風車を並べて見る",
+      "海側で一基を見る",
+      "来た道を戻る"
+    ]
+  },
+  "shoushan-love-lookout": {
+    "zh": [
+      "先找85大樓",
+      "沿港辨認旗津",
+      "從字牌後退拍全景"
+    ],
+    "en": [
+      "Locate the tower",
+      "Trace Cijin along the harbor",
+      "Step back for the sign and skyline"
+    ],
+    "ja": [
+      "85ビルを探す",
+      "港から旗津を探す",
+      "文字と街を撮る"
+    ]
+  },
+  "cijin-tianhou-temple": {
+    "zh": [
+      "廟前路看廟門",
+      "側看門神",
+      "沿街走向海岸"
+    ],
+    "en": [
+      "View the gate on Miaoqian Road",
+      "Find the door guardians",
+      "Walk toward the shore"
+    ],
+    "ja": [
+      "廟前路から門を見る",
+      "門神を眺める",
+      "海へ歩く"
+    ]
+  },
+  "cijin-old-street": {
+    "zh": [
+      "渡口選小吃",
+      "沿廟前路到海邊",
+      "回程坐下吃海產"
+    ],
+    "en": [
+      "Snack near the ferry",
+      "Follow Miaoqian Road to the sea",
+      "Return for seafood"
+    ],
+    "ja": [
+      "渡船場で軽食",
+      "廟前路から浜へ",
+      "帰りに海鮮"
+    ]
+  },
+  "kaohsiung-lighthouse": {
+    "zh": [
+      "從旗後山步道上坡",
+      "白塔旁看航道",
+      "循原路下山搭船"
+    ],
+    "en": [
+      "Climb Cihou Hill",
+      "View the channel beside the tower",
+      "Descend for the ferry"
+    ],
+    "ja": [
+      "旗後山を登る",
+      "白塔から航路を見る",
+      "下山して船へ"
+    ]
+  },
+  "cijin-star-tunnel": {
+    "zh": [
+      "入口看岩壁",
+      "洞內找光點",
+      "出口看岩岸"
+    ],
+    "en": [
+      "Study the rock face",
+      "Follow the tunnel lights",
+      "View the rocky shore"
+    ],
+    "ja": [
+      "岩肌を見る",
+      "洞内の光を追う",
+      "出口から岩岸を見る"
+    ]
+  },
+  "zhongdu-wetlands": {
+    "zh": [
+      "橋頭看水道",
+      "沿棧道觀鳥",
+      "回橋頭比較水位"
+    ],
+    "en": [
+      "Trace channels at the bridge",
+      "Watch birds from the boardwalk",
+      "Compare water levels on return"
+    ],
+    "ja": [
+      "橋から水路を見る",
+      "木道で野鳥を見る",
+      "戻って水位を比べる"
+    ]
+  },
+  "weiwuying": {
+    "zh": [
+      "草地看屋頂",
+      "穿榕樹廣場",
+      "循廳別指標入場"
+    ],
+    "en": [
+      "View the roof from the lawn",
+      "Cross Banyan Plaza",
+      "Follow signs for your hall"
+    ],
+    "ja": [
+      "芝生から屋根を見る",
+      "広場を横断",
+      "ホールの案内へ"
+    ]
+  },
+  "weiwuying-mural-village": {
+    "zh": [
+      "街口看整棟壁畫",
+      "沿巷找小作品",
+      "回大路往公園"
+    ],
+    "en": [
+      "Find a full-wall mural",
+      "Look for smaller works in lanes",
+      "Return to the main road toward the park"
+    ],
+    "ja": [
+      "角で壁画を見る",
+      "路地で小作品を探す",
+      "大通りから公園へ"
+    ]
+  },
+  "fine-arts-museum": {
+    "zh": [
+      "入口選展廳",
+      "沿湖找戶外雕塑",
+      "換角度看作品背景"
+    ],
+    "en": [
+      "Choose a gallery",
+      "Find a lakeside sculpture",
+      "Circle it for another backdrop"
+    ],
+    "ja": [
+      "展示室を選ぶ",
+      "湖畔で彫刻を探す",
+      "回って背景を変える"
+    ]
+  }
+}

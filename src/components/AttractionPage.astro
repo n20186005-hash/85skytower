@@ -1,5 +1,9 @@
 ---
-import { spotFaq } from '../data/spot-faq';
+import stories from '../data/stories.json';
+import ExploreStory from './ExploreStory.astro';
+import city from '../data/city-guide.json';
+import walks from '../data/walks.json';
+import { checkFaq, spotFaq } from '../data/spot-faq';
 import { faqJsonLd } from '../lib/schema';
 import { fromTower, additions, costs, groups, noteBySlug } from '../data/outings';
 import { arrivalGuides, arrivalHeading, arrivalSource, harborEntry } from '../data/arrival-guides';
@@ -62,18 +66,21 @@ const ui = {
     questions: ['高雄85大樓からどう行きますか？', '次にどこへ行けますか？', '写真は撮れますか？', '開館時間はどこで調べますか？', '最初に何を見ればいいですか？'],
   },
 }[locale];
-const name = place?.name[locale] ?? ui.all;
+const guide = city[locale];
+const name = place?.name[locale] ?? {zh:'高雄怎麼玩？',en:'Things to Do in Kaohsiung',ja:'高雄の楽しみ方'}[locale];
+const label = {zh:'高雄怎麼玩？30 個必訪景點與一至三日行程',en:'Things to Do in Kaohsiung: 30 Places and 1–3 Day Itineraries',ja:'高雄の楽しみ方｜おすすめ30スポットと1〜3日のモデルコース'}[locale];
+const planTitle = {zh:'一到三天怎麼排？',en:'Suggested Kaohsiung itinerary',ja:'1〜3日のモデルコース'}[locale];
 const path = attractionPath(locale, place?.slug);
 const site = Astro.site?.href ?? SITE_URL;
 const canonical = new URL(path, site).href;
-const title = place ? `${name} | ${ui.all}` : ui.all;
+const title = place ? {zh:`${name}怎麼玩？看點、交通與順遊路線`,en:`Things to Do at ${name} | Kaohsiung Travel Guide`,ja:`${name}の楽しみ方｜見どころ・アクセス・周辺散策`}[locale] : label;
 const cijinWalk = ['cijin-old-street', 'cijin-tianhou-temple', 'kaohsiung-lighthouse'];
 const cijinStops = place && cijinWalk.includes(place.slug)
   ? cijinWalk.flatMap((slug) => attractions.filter((entry) => entry.slug === slug && slug !== place.slug))
   : [];
 const arrival = place ? arrivalGuides[place.slug]?.[locale] : undefined;
 const onHarborWalk = stops.some((entry) => entry.slug === place?.slug);
-const description = arrival?.intro ?? (place ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : ui.intro);
+const description = arrival?.intro ?? (place ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : guide.sections[0].first);
 const hreflangLinks = attractionAlternates(site, place?.slug);
 const langLinksOverride = locales.map((code) => ({
   locale: code,
@@ -109,7 +116,7 @@ const next = nearby[0] ? ui.next(nearby[0].name[locale]) : '';
 const experience = place ? place.experience[locale] + (locale === 'en' ? '.' : '。') : '';
 const answers = place ? [transit, next, ui.framing, opening, place.highlight[locale] + (locale==='en'?'.':'。')] : [];
 const faq = place ? spotFaq(place, locale, districtLabel(place.district),
-  ui.questions.map((q,i) => ({q, a:answers[i]}))) : [];
+  ui.questions.map((q,i) => ({q, a:answers[i]}))) : checkFaq(guide.faq);
 const image = place?.photo ? `/images/attractions/${place.slug}.webp` : undefined;
 const jsonLd = place ? [{
   '@context': 'https://schema.org',
@@ -129,7 +136,13 @@ const jsonLd = place ? [{
       ],
     },
   ],
-}, faqJsonLd(faq, canonical)] : [];
+}, faqJsonLd(faq, canonical)] : [faqJsonLd(faq,canonical), {
+  '@context':'https://schema.org','@type':'ItemList',name:label,
+  itemListElement:groups.flatMap(g=>g.stops).map((slug,i)=>({
+    '@type':'ListItem',position:i+1,url:new URL(attractionPath(locale,slug),site).href,
+    name:additions.find(x=>x.slug===slug)!.name[locale]
+  }))
+}];
 ---
 
 <BaseLayout placeName={place?.name[locale]} {locale} {title} {description} {path} {hreflangLinks} {langLinksOverride} {jsonLd} showSiteSources={false} mapLink={mapUrl || undefined} socialImage={image}>
@@ -139,7 +152,11 @@ const jsonLd = place ? [{
       {place && <><span class="px-2">/</span><a href={attractionPath(locale)}>{ui.directory}</a></>}
     </nav>
     <h1 id="place" class="mt-8 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{name}</h1>
-    <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{place && arrival ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : description}</p>
+    <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{place && arrival ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : place ? description : ui.intro}</p>
+    {!place && <figure class="mt-7">
+      <img class="aspect-[2.2/1] w-full rounded-xl object-cover" src="/images/attractions/great-harbor-bridge.webp" alt={additions.find(a=>a.slug==='great-harbor-bridge')!.name[locale]} />
+      <figcaption class="mt-2 text-sm"><a href={attractionPath(locale,'great-harbor-bridge')}>{additions.find(a=>a.slug==='great-harbor-bridge')!.name[locale]} →</a></figcaption>
+    </figure>}
     {note && <p class="mt-4 font-bold text-[#e4b572]">{districtLabel(place.district)} · {{zh:'建議停留',en:'Allow',ja:'滞在目安'}[locale]} {note.minutes} {minutes}</p>}
     {onHarborWalk && <a href={harborPath(locale)} class="mt-4 inline-block font-bold text-[#9fe1d9]">{harborEntry[locale]} →</a>}
     {place && (
@@ -158,6 +175,11 @@ const jsonLd = place ? [{
   </section>
   {place ? (
     <div class="mx-auto max-w-5xl space-y-11 px-5 py-12 lg:px-8">
+      <nav class="flex flex-wrap gap-x-6 gap-y-3 font-bold text-[#9fe1d9]">
+        <a href="#explore">{ui.about}</a><a href="#visit">{ui.facts}</a><a href="#route">{ui.route}</a><a href="#faq">{ui.faq}</a>
+      </nav>
+      {manager && <p class="mt-4 leading-7"><strong>{ui.manager}</strong> · <a class="text-[#9fe1d9]" href={manager.url}>{manager.name[locale]}</a></p>}
+      <ExploreStory slug={place.slug} {locale} {name} detail={experience} />
       {arrival && <section>
         <h2 class="text-2xl font-black">{arrivalHeading[locale]}</h2>
         <p class="mt-3 leading-7 text-white/80">{arrival.intro}</p>
@@ -169,13 +191,7 @@ const jsonLd = place ? [{
         </ul>}
         <a class="mt-3 inline-block text-[#9fe1d9]" href={arrival.source}>{arrivalSource[locale]} ↗</a>
       </section>}
-      <section>
-        <h2 class="text-2xl font-black">{ui.about}</h2>
-        <p class="mt-4 leading-7 text-white/80">{extra && note ? note.tip[locale] : experience}</p>
-
-        {manager && <p class="mt-4 leading-7"><strong>{ui.manager}</strong> · <a class="text-[#9fe1d9]" href={manager.url}>{manager.name[locale]}</a></p>}
-      </section>
-      <section>
+      <section id="visit">
         <h2 class="text-2xl font-black">{ui.facts}</h2>
         <dl class="card mt-4 grid gap-4 rounded-2xl p-5 sm:grid-cols-2">
           <div><dt class="font-bold text-[#9fe1d9]">{ui.district}</dt><dd class="mt-1">{districtLabel(place.district)}</dd></div>
@@ -185,18 +201,18 @@ const jsonLd = place ? [{
       <section>
         <h2 class="text-2xl font-black">{ui.hours}</h2>
         <p class="mt-4 leading-7 text-white/80">{opening}</p>
-        <a class="mt-3 inline-block text-[#9fe1d9]" href={(visit?.url ?? extra?.website) || (extra ? mapUrl : official)}>{extra && !extra.website ? ui.map : ui.verify} ↗</a>
+        <a class="mt-3 inline-block text-[#9fe1d9]" href={(visit?.url ?? extra?.website) || (extra ? mapUrl : official)}>{!visit && extra && !extra.website ? ui.map : ui.verify} ↗</a>
       </section>
       <section>
         <h2 class="text-2xl font-black">{ui.access}</h2>
         <p class="mt-4 leading-7 text-white/80">{transit}</p>
       </section>
-      <section>
+      <section id="route">
         <h2 class="text-2xl font-black">{ui.route}</h2>
         <ol class="mt-4 list-decimal space-y-3 pl-6 leading-7 text-white/80">
-          <li>{arrival?.intro ?? (extra ? ui.addressTip(name) : transit)}</li>
-          <li>{experience}</li><li>{next}</li>
+          {walks[place.slug as keyof typeof walks][locale].map(step=><li>{step}</li>)}
         </ol>
+        <a class="mt-4 inline-block font-bold text-[#9fe1d9]" href={directions}>{ui.directions} ↗</a>
       </section>
       {group && <section class="card rounded-2xl p-6">
         <h2 class="text-2xl font-black">{group.title[locale]}</h2>
@@ -205,7 +221,7 @@ const jsonLd = place ? [{
       </section>}
       <section>
         <h2 class="text-2xl font-black">{ui.photos}</h2>
-        <p class="mt-4 leading-7 text-white/80">{!extra && note ? note.tip[locale] : ui.framing}</p>
+        <p class="mt-4 leading-7 text-white/80">{note ? note.tip[locale] : ui.framing}</p>
       </section>
       <section>
         <h2 class="text-2xl font-black">{ui.stay}</h2>
@@ -232,23 +248,41 @@ const jsonLd = place ? [{
   ) : (
     <section class="mx-auto max-w-5xl space-y-10 px-5 py-12 lg:px-8">
       <div class="space-y-4">
-        <h2 class="text-3xl font-black">{{zh:'高雄怎麼玩？30 個景點與一至三日行程',en:'30 things to do in Kaohsiung in one to three days',ja:'高雄で訪れたい30か所と1〜3日のモデルコース'}[locale]}</h2>
+        <h2 class="text-3xl font-black">{guide.sections[0].title}</h2>
+        <p class="max-w-3xl text-lg leading-9">{guide.sections[0].first}</p>
+        <p class="max-w-3xl text-lg leading-9">{guide.sections[0].last}</p>
+        <h2 class="pt-5 text-3xl font-bold">{label}</h2>
         <p class="leading-8">{{zh:'第一次來，第一天從港灣開始，第二天選左營或鳳山，第三天再往近郊。下方時間為各站停留建議，不含轉乘。',en:'Start at the harbor on day one, choose Zuoying or Fengshan on day two and travel farther on day three. Times exclude transfers.',ja:'初日は港、二日目は左営か鳳山、三日目は郊外へ。各所の滞在目安に移動時間は含みません。'}[locale]}</p>
-        <div class="flex flex-wrap gap-4 text-[#9fe1d9]">{groups.map((g,i)=><a href={'#trip-'+i}>{g.title[locale]}</a>)}<a href="#districts">{ui.directory} ↓</a></div>
+        <div class="flex flex-wrap gap-4 text-[#9fe1d9]">{groups.map((g,i)=><a href={'#trip-'+i}>{g.title[locale]}</a>)}<a href="#itinerary">{planTitle}</a><a href="#faq">{ui.faq}</a><a href="#districts">{ui.directory} ↓</a></div>
       </div>
       {groups.map((g,i)=><section id={'trip-'+i}>
         <h2 class="text-2xl font-black text-[#e4b572]">{g.title[locale]}</h2>
         <p class="my-4 leading-8">{g.text[locale]}</p>
         {g.stops.map(slug=>{
           const a=additions.find(x=>x.slug===slug)!;
-          return <a class="grid gap-5 border-t border-white/15 py-6 sm:grid-cols-[14rem_1fr] hover:bg-white/5" href={attractionPath(locale,slug)}>
-            <img class="aspect-video w-full rounded-xl object-cover" loading="lazy" src={'/images/attractions/'+slug+'.webp'} alt={a.name[locale]} />
-            <div><h3 class="text-xl font-bold">{groups.slice(0,i).flatMap(x=>x.stops).length+g.stops.indexOf(slug)+1}. {a.name[locale]}</h3>
+          const story=stories[slug as keyof typeof stories][locale];
+          return <article class="grid items-start gap-6 border-t border-white/15 py-9 sm:grid-cols-[14rem_1fr]">
+            <a href={attractionPath(locale,slug)}>
+            <img class="aspect-video w-full rounded-xl object-cover" loading="lazy" src={'/images/attractions/'+slug+'.webp'} alt={a.name[locale]} /></a>
+            <div><h3 class="text-2xl font-bold"><a href={attractionPath(locale,slug)}>{groups.slice(0,i).flatMap(x=>x.stops).length+g.stops.indexOf(slug)+1}. {a.name[locale]} · {story.title}</a></h3>
             <p class="my-2 leading-7 text-white/80">{a.highlight[locale]}{locale==='en'?'.':'。'}</p>
-            <span class="text-[#9fe1d9]">{districtLabel(a.district)} · {noteBySlug.get(slug)?.minutes} {minutes} →</span></div>
-          </a>
+            <p class="my-3 leading-8">{story.body}</p>
+            <p class="my-3 leading-8 text-white/85">{a.experience[locale]}{locale==='en'?'.':'。'}</p>
+            <a class="font-bold text-[#9fe1d9]" href={attractionPath(locale,slug)}>{a.name[locale]} · {districtLabel(a.district)} · {noteBySlug.get(slug)?.minutes} {minutes} →</a></div>
+          </article>
         })}
       </section>)}
+      <section id="itinerary" class="max-w-3xl">
+        <h2 class="text-3xl font-black">{planTitle}</h2>
+        {guide.sections.slice(1).map((part,i)=><section class="mt-8">
+          {i<3 ? <h3 class="text-xl font-bold text-[#e4b572]">{part.title}</h3> : <h2 class="text-2xl font-black">{part.title}</h2>}
+          <p class="mt-4 leading-8">{part.first}</p><p class="mt-4 leading-8">{part.last}</p>
+        </section>)}
+      </section>
+      <section id="faq">
+        <h2 class="text-2xl font-black">{ui.faq}</h2>
+        {faq.map(({q,a})=><details class="border-b border-white/15 py-4"><summary class="font-bold">{q}</summary><p class="mt-3 leading-7">{a}</p></details>)}
+      </section>
       <h2 id="districts" class="text-3xl font-black">{ui.directory}</h2>
       {[...byDistrict].map(([district, places]) => <section>
         <h2 class="text-2xl font-black" >{districtLabel(district)}</h2>
@@ -259,3 +293,10 @@ const jsonLd = place ? [{
     </section>
   )}
 </BaseLayout>
+
+<style>
+  #faq summary::after {content:'＋'; float:right; color:var(--sea)}
+  #faq details[open] summary::after {content:'−'}
+  #faq p{max-width:45rem}
+  #route li::marker{color:var(--sand);font-weight:bold}
+</style>
