@@ -1,4 +1,6 @@
 ---
+import legacyFaq from '../data/legacy-faq.json';
+import { checkFaq } from '../data/spot-faq';
 import { harborEntry } from '../data/arrival-guides';
 import { harborAlternate, stops, harborPath } from '../data/harbor';
 import AttractionReviews from './AttractionReviews.astro';
@@ -36,7 +38,10 @@ const breadcrumb = [
   { name: shortTitle(topic), url: canonical },
 ];
 
-const jsonLd = topicJsonLd(topic, canonical, breadcrumb);
+const key = topic.slug.replace(/^nearby\//, '');
+const more = Object.hasOwn(legacyFaq,key) ? legacyFaq[key as keyof typeof legacyFaq].zh : null;
+const faq = more ? checkFaq([...topic.faq, ...more]) : topic.faq;
+const jsonLd = topicJsonLd({...topic,faq}, canonical, breadcrumb);
 const harborStop = stops.find((stop) => stop.legacy && harborPath('zh', stop) === path);
 const hreflangLinks = harborStop ? harborAlternate(site, harborStop) : [
   { hreflang: 'zh-Hant', href: canonical },
@@ -148,7 +153,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
   <section id="faq" class="section-rule mx-auto max-w-5xl px-5 py-14 lg:px-8">
     <h2 class="text-3xl font-black sm:text-4xl">{TOPIC_UI.faqTitle}</h2>
     <div class="mt-8 divide-y divide-white/10 border-y border-white/10">
-      {topic.faq.map((item, i) => (
+      {faq.map((item, i) => (
         <details class="group py-5" open={i === 0}>
           <summary class="flex items-center justify-between gap-6 font-bold"><span>{item.q}</span><span class="text-[#63c6bc] transition group-open:rotate-45">＋</span></summary>
           <p class="mt-4 max-w-3xl leading-7 text-white/80">{item.a}</p>

@@ -1,4 +1,6 @@
 ---
+import { spotFaq } from '../data/spot-faq';
+import { faqJsonLd } from '../lib/schema';
 import { fromTower, additions, costs, groups, noteBySlug } from '../data/outings';
 import { arrivalGuides, arrivalHeading, arrivalSource, harborEntry } from '../data/arrival-guides';
 import { stops, harborPath } from '../data/harbor';
@@ -106,6 +108,8 @@ const transit = extra ? fromTower(extra.station, extra.slug, locale) : place ? u
 const next = nearby[0] ? ui.next(nearby[0].name[locale]) : '';
 const experience = place ? place.experience[locale] + (locale === 'en' ? '.' : '。') : '';
 const answers = place ? [transit, next, ui.framing, opening, place.highlight[locale] + (locale==='en'?'.':'。')] : [];
+const faq = place ? spotFaq(place, locale, districtLabel(place.district),
+  ui.questions.map((q,i) => ({q, a:answers[i]}))) : [];
 const image = place?.photo ? `/images/attractions/${place.slug}.webp` : undefined;
 const jsonLd = place ? [{
   '@context': 'https://schema.org',
@@ -125,7 +129,7 @@ const jsonLd = place ? [{
       ],
     },
   ],
-}] : [];
+}, faqJsonLd(faq, canonical)] : [];
 ---
 
 <BaseLayout placeName={place?.name[locale]} {locale} {title} {description} {path} {hreflangLinks} {langLinksOverride} {jsonLd} showSiteSources={false} mapLink={mapUrl || undefined} socialImage={image}>
@@ -208,10 +212,10 @@ const jsonLd = place ? [{
         <p class="mt-4 leading-7 text-white/80">{ui.sleep}</p>
       </section>
       <AttractionReviews slug={place.slug} {mapUrl} {locale} />
-      <section>
+      <section id="faq">
         <h2 class="text-2xl font-black">{ui.faq}</h2>
         <div class="mt-4 divide-y divide-white/10">
-          {ui.questions.map((question, index) => <details class="py-4"><summary class="font-bold">{question}</summary><p class="mt-3 leading-7 text-white/80">{answers[index]}</p></details>)}
+          {faq.map(({q,a}) => <details class="py-4"><summary class="font-bold">{q}</summary><p class="mt-3 leading-7 text-white/80">{a}</p></details>)}
         </div>
       </section>
       <section>

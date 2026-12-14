@@ -1,4 +1,7 @@
 ---
+import legacyFaq from '../data/legacy-faq.json';
+import { checkFaq } from '../data/spot-faq';
+import { faqJsonLd } from '../lib/schema';
 import { harborEntry } from '../data/arrival-guides';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE_URL } from '../config';
@@ -20,6 +23,7 @@ const photo = topicPhotos[slug];
 const mapLink = mapSearch(harbor.zh.names[index] + ' 高雄市');
 const hreflangLinks = harborAlternate(site, stop);
 const langLinksOverride = locales.map((code) => ({ locale: code, href: harborPath(code, stop), label: localeMeta[code].label }));
+const faq = stop?.legacy && locale !== 'zh' ? checkFaq(legacyFaq[stop.slug][locale]) : [];
 const jsonLd = [{
   '@context': 'https://schema.org', '@type': stop ? 'TouristAttraction' : 'TouristTrip',
   name: title, description, url: new URL(path, site).href, image: new URL(image, site).href,
@@ -27,7 +31,7 @@ const jsonLd = [{
     '@type': 'ListItem', position: i + 1,
     item: { '@type': 'Place', name: copy.names[i], url: new URL(harborPath(locale, entry), site).href },
   })) } }),
-}];
+}, ...(faq.length ? [faqJsonLd(faq,new URL(path,site).href)] : [])];
 ---
 <BaseLayout placeName={stop ? title : undefined} {locale} {title} {description} {path} {jsonLd} {hreflangLinks} {langLinksOverride} {mapLink} socialImage={image} showSiteSources={false}>
   <article class="mx-auto max-w-5xl space-y-9 px-5 py-12 lg:px-8">
@@ -70,5 +74,11 @@ const jsonLd = [{
       <li><a href="https://www.krtc.com.tw/KLRT/station_guide">{copy.sources[0]} ↗</a></li>
       {(!stop || stop.slug === 'pier-2-art-center') && <li><a href="https://pier2.khcc.gov.tw/">{copy.sources[1]} ↗</a></li>}
     </ul>
+    {faq.length > 0 && <section id="faq">
+      <h2 class="text-2xl font-black">{locale === 'ja' ? 'よくある質問' : 'Frequently asked questions'}</h2>
+      <div class="mt-4 divide-y divide-white/10">
+        {faq.map(({q,a}) => <details class="py-4"><summary class="font-bold">{q}</summary><p class="mt-3 leading-7 text-white/80">{a}</p></details>)}
+      </div>
+    </section>}
   </article>
 </BaseLayout>

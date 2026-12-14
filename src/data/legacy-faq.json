@@ -1,0 +1,482 @@
+{
+  "singuang-pier": {
+    "zh": [
+      {
+        "q": "搭輕軌到哪一站？",
+        "a": "在 C8 高雄展覽館站下車，循新光路往港邊走。"
+      },
+      {
+        "q": "散步要多久？",
+        "a": "碼頭本身留20至30分鐘。若想同時拍白天與入夜後的景色，再預留等光的時間。"
+      },
+      {
+        "q": "如何把港灣和大樓拍在同一張？",
+        "a": "沿岸側移到水面、岸線與高樓能前後排列的位置，橫拍保留一段水面。"
+      },
+      {
+        "q": "從三多商圈怎麼走？",
+        "a": "從 R8 往85大樓方向走，沿新光路經圖書館總館前往港邊。"
+      },
+      {
+        "q": "下一站想繼續看海港，去哪裡？",
+        "a": "回到 C8 搭輕軌至 C10 光榮碼頭，換個角度看高流和愛河灣。"
+      },
+      {
+        "q": "帶推車怎麼安排？",
+        "a": "從新光路靠近碼頭的一端短程往返，先找平緩入口，遇階梯回到街側。"
+      },
+      {
+        "q": "遇到大雨可以改去哪裡？",
+        "a": "先查高雄市立圖書館總館當日開館時間，或回三多商圈室內用餐。"
+      },
+      {
+        "q": "能從這裡直接搭船去旗津嗎？",
+        "a": "一般前往旗津的旅客可先搭輕軌到哈瑪星，再走到鼓山輪渡站。"
+      },
+      {
+        "q": "和朋友在哪裡碰面最清楚？",
+        "a": "約在 C8 站外的新光路側，先說好靠近哪一個路口，再一起走向水岸。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Can I see 85 Sky Tower from the pier?",
+        "a": "Yes. Look back toward the city from the public waterfront to compare the tower with the surrounding buildings."
+      },
+      {
+        "q": "What time is best?",
+        "a": "Arrive before sunset for the skyline and stay for reflections as the sky turns blue."
+      },
+      {
+        "q": "Is there an entrance fee?",
+        "a": "The public promenade is free. Events may have their own entry rules."
+      },
+      {
+        "q": "Which light rail stop serves the pier?",
+        "a": "Get off at C8 Kaohsiung Exhibition Center and follow Xinguang Road toward the harbor."
+      },
+      {
+        "q": "How long is the walk?",
+        "a": "Allow 20 to 30 minutes at the pier, plus extra time if waiting for the light to change."
+      },
+      {
+        "q": "How can I fit the harbor and tower into one shot?",
+        "a": "Move along the shore until the water, shoreline and tower line up. Shoot horizontally with water in front."
+      },
+      {
+        "q": "How do I walk from Sanduo Shopping District?",
+        "a": "From R8 head toward the tower and follow Xinguang Road past the main library to the harbor."
+      },
+      {
+        "q": "Where can I continue the waterfront walk?",
+        "a": "Ride from C8 to C10 Glory Pier for another view of the music center and Love River Bay."
+      },
+      {
+        "q": "What works with a stroller?",
+        "a": "Try a short return walk from the harbor end of Xinguang Road. Look for a level entrance and return to the street if you reach steps."
+      },
+      {
+        "q": "What is a rainy-day alternative?",
+        "a": "Check the main public library’s hours or return to Sanduo for an indoor meal."
+      },
+      {
+        "q": "Where should I catch the regular ferry to Cijin?",
+        "a": "Take light rail to Hamasen and walk to Gushan Ferry Pier for the regular crossing."
+      },
+      {
+        "q": "Where should our group meet?",
+        "a": "Agree on a crossing on the Xinguang Road side of C8 before walking to the water together."
+      }
+    ],
+    "ja": [
+      {
+        "q": "85ビルは見えますか？",
+        "a": "はい。開放された水辺から街を振り返ると、周囲の建物と高さを比べられます。"
+      },
+      {
+        "q": "いつがおすすめですか？",
+        "a": "日没前に街並みを見て、薄暮に水面の反射を撮ります。"
+      },
+      {
+        "q": "入場料は必要ですか？",
+        "a": "公共の遊歩道は無料です。イベント区画は個別の案内に従います。"
+      },
+      {
+        "q": "最寄りのライトレール駅は？",
+        "a": "C8高雄展覧館駅から新光路を港へ歩きます。"
+      },
+      {
+        "q": "どのくらい時間が必要ですか？",
+        "a": "埠頭だけなら20〜30分。昼と夜を撮るなら日没を待つ時間も取ります。"
+      },
+      {
+        "q": "港とビルを一緒に撮るには？",
+        "a": "水面、岸、ビルが重なる位置へ移動し、手前に水面を入れて横位置で撮ります。"
+      },
+      {
+        "q": "三多商圏からの歩き方は？",
+        "a": "R8から85ビル方面へ進み、新光路で市立図書館総館の前を通り港へ向かいます。"
+      },
+      {
+        "q": "港の散歩を続けるなら？",
+        "a": "C8からC10光栄碼頭へ移動し、音楽センターと愛河湾を別の角度から眺めます。"
+      },
+      {
+        "q": "ベビーカーで回るには？",
+        "a": "新光路の港側から平らな入口を探し、短く往復します。階段があれば通り側に戻ります。"
+      },
+      {
+        "q": "大雨の時の代案は？",
+        "a": "市立図書館総館の開館を確認するか、三多商圏へ戻って屋内で食事をします。"
+      },
+      {
+        "q": "旗津への定期船はどこから？",
+        "a": "ライトレールで哈瑪星へ行き、鼓山渡船場から定期船に乗ります。"
+      },
+      {
+        "q": "集合場所はどこが便利ですか？",
+        "a": "C8駅の新光路側で交差点を一つ決め、合流して水辺へ向かいます。"
+      }
+    ]
+  },
+  "pier-2-art-center": {
+    "zh": [
+      {
+        "q": "大義區和蓬萊區要在哪裡下車？",
+        "a": "大義倉庫選 C12，蓬萊倉庫選 C13。先看展覽標示的倉庫名稱。"
+      },
+      {
+        "q": "搭橘線怎麼到大勇區？",
+        "a": "從 O2 鹽埕埔站沿大勇路往港邊走，先逛大勇區再向兩側延伸。"
+      },
+      {
+        "q": "第一次來要留多少時間？",
+        "a": "選一區散步留60至90分鐘。若要看特展或搭小火車，另留排隊和體驗時間。"
+      },
+      {
+        "q": "只有半小時怎麼逛？",
+        "a": "從 C12 看大義倉庫外牆與公共藝術，走到大港橋岸邊就折返。"
+      },
+      {
+        "q": "帶小孩喜歡火車，怎麼選？",
+        "a": "先到蓬萊區的哈瑪星台灣鐵道館看模型，再往舊打狗驛看真實鐵軌。"
+      },
+      {
+        "q": "拍倉庫建築站在哪裡？",
+        "a": "從倉庫街一端向前拍，保留連續山牆與行人比例，避開卸貨出入口。"
+      },
+      {
+        "q": "雨天可以只看室內展嗎？",
+        "a": "可以。先挑同一倉庫群內開放的展覽，區與區之間仍有露天路段。"
+      },
+      {
+        "q": "看演出要直接去大勇路嗎？",
+        "a": "先看票面場地。若寫 LIVE WAREHOUSE，請到大義區，從 C12 進入較直接。"
+      },
+      {
+        "q": "逛完想吃晚餐去哪裡？",
+        "a": "從大勇區往鹽埕埔找小吃，或從蓬萊區沿港邊前往棧貳庫。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Can I walk from 85 Sky Tower?",
+        "a": "You can walk in stages. To save energy for exhibitions, ride light rail from C8 to C12."
+      },
+      {
+        "q": "Is there an admission fee?",
+        "a": "The open streets are free to explore. Check each exhibition and activity for ticket prices."
+      },
+      {
+        "q": "Can I combine the tower and Pier-2 in a day?",
+        "a": "Yes. See the tower exterior, ride to Dayi and leave the afternoon for exhibitions."
+      },
+      {
+        "q": "Which stop serves each warehouse area?",
+        "a": "Use C12 for Dayi and C13 for Penglai. Check the warehouse name on your exhibition listing."
+      },
+      {
+        "q": "How do I reach Dayong by MRT?",
+        "a": "From O2 Yanchengpu follow Dayong Road toward the harbor. Start in Dayong before exploring either side."
+      },
+      {
+        "q": "How long should a first visit take?",
+        "a": "Allow 60 to 90 minutes for one area, plus queues and time for special exhibitions or the miniature train."
+      },
+      {
+        "q": "What fits into half an hour?",
+        "a": "Start at C12, see Dayi warehouse walls and public art and turn back at the Great Harbor Bridge waterfront."
+      },
+      {
+        "q": "Where can children see trains?",
+        "a": "Start with models at the Hamasen Museum of Taiwan Railway in Penglai and continue to the tracks at Old Takao Station."
+      },
+      {
+        "q": "Where can I photograph the warehouses?",
+        "a": "Frame the repeated gables from the end of a warehouse lane. Include people for scale and keep loading entrances clear."
+      },
+      {
+        "q": "Can I focus on indoor galleries in rain?",
+        "a": "Yes. Pick open exhibitions in one cluster as paths between clusters are outdoors."
+      },
+      {
+        "q": "Should I go to Dayong Road for a concert?",
+        "a": "Check the venue first. For LIVE WAREHOUSE head to Dayi from C12."
+      },
+      {
+        "q": "Where can I eat afterward?",
+        "a": "Walk from Dayong to Yanchengpu for snacks or continue along the waterfront from Penglai to KW2."
+      }
+    ],
+    "ja": [
+      {
+        "q": "85ビルから歩けますか？",
+        "a": "区間を分けて歩けます。展示に体力を残すならC8からC12まで乗ります。"
+      },
+      {
+        "q": "入場料は必要ですか？",
+        "a": "屋外の通りは自由に歩けます。展示や体験の料金は個別に確認します。"
+      },
+      {
+        "q": "85ビルと一日で回れますか？",
+        "a": "はい。ビルの外観を見て大義へ移動し、午後を展示に使えます。"
+      },
+      {
+        "q": "大義と蓬萊の最寄り駅は？",
+        "a": "大義倉庫はC12、蓬萊倉庫はC13です。展示案内で倉庫名を確認します。"
+      },
+      {
+        "q": "地下鉄から大勇地区へは？",
+        "a": "O2鹽埕埔駅から大勇路を港へ進み、大勇地区から両側へ歩きます。"
+      },
+      {
+        "q": "初回の滞在時間は？",
+        "a": "一地区で60〜90分。特別展やミニ列車の待ち時間と体験時間は別に取ります。"
+      },
+      {
+        "q": "30分だけなら？",
+        "a": "C12から大義倉庫の外壁と屋外作品を見て、大港橋の岸で折り返します。"
+      },
+      {
+        "q": "鉄道好きの子どもには？",
+        "a": "蓬萊の哈瑪星台湾鉄道館で模型を見て、旧打狗駅で実物の線路を見ます。"
+      },
+      {
+        "q": "倉庫の撮影場所は？",
+        "a": "通りの端から連続する妻壁と人を入れます。搬入口は空けます。"
+      },
+      {
+        "q": "雨の日は屋内だけでも楽しめますか？",
+        "a": "はい。地区間は屋外なので同じ倉庫群で開催中の展示を選びます。"
+      },
+      {
+        "q": "公演は大勇路へ行けばよいですか？",
+        "a": "券面を確認します。LIVE WAREHOUSEならC12から大義地区へ進みます。"
+      },
+      {
+        "q": "見学後の夕食は？",
+        "a": "大勇から鹽埕埔へ軽食を探しに行くか、蓬萊から水辺を棧貳庫へ歩きます。"
+      }
+    ]
+  },
+  "kaohsiung-library": {
+    "zh": [
+      {
+        "q": "要導航到哪一間圖書館？",
+        "a": "搜尋高雄市立圖書館總館，確認地址是前鎮區新光路61號，避免走到社區分館。"
+      },
+      {
+        "q": "搭輕軌在哪裡下車？",
+        "a": "從 C8 高雄展覽館站沿新光路往市區方向走，總館就在港邊與三多商圈之間。"
+      },
+      {
+        "q": "只是看建築要留多久？",
+        "a": "外觀和入口廣場留20至30分鐘。若要閱讀或看展，可再留一小時。"
+      },
+      {
+        "q": "哪個角度看得出建築特色？",
+        "a": "從廣場退到能同時看到樹冠、挑高底層和上方方形量體的位置，再走近看支撐結構。"
+      },
+      {
+        "q": "什麼時間比較適合拍外觀？",
+        "a": "傍晚先拍玻璃映出的街景，天色稍暗再從同一位置比較室內光與外牆反射。"
+      },
+      {
+        "q": "帶孩子進館要先看什麼？",
+        "a": "先看樓層索引找兒童閱讀區和洗手間。參加故事活動時另查年齡限制和報名方式。"
+      },
+      {
+        "q": "沒有借書證能怎麼安排？",
+        "a": "以看建築和館內開放閱覽區為主，借書、預約設備或使用特定空間另向服務台詢問。"
+      },
+      {
+        "q": "館內拍照要注意什麼？",
+        "a": "入館先確認各區規則，避開讀者正面與桌面文件。拍建築可優先利用戶外廣場。"
+      },
+      {
+        "q": "看完總館往哪裡走？",
+        "a": "沿新光路往海邊接高雄展覽館和新光碼頭，若下雨則往三多商圈用餐。"
+      }
+    ]
+  },
+  "kaohsiung-exhibition-center": {
+    "zh": [
+      {
+        "q": "展覽館在哪條路？",
+        "a": "目的地設為前鎮區成功二路39號，再依活動平面圖找對應展廳。"
+      },
+      {
+        "q": "看展搭輕軌要在哪站下？",
+        "a": "C8 高雄展覽館站。下車後先看人行穿越道和活動入口指標。"
+      },
+      {
+        "q": "展覽需要事前登錄嗎？",
+        "a": "先看活動是一般開放或專業展。需要預登錄的場次先備妥報名憑證，留意資格與證件要求。"
+      },
+      {
+        "q": "門票在哪裡買？",
+        "a": "從主辦方的活動頁進入售票或登錄頁，核對展名和日期；不同展覽分別辦理。"
+      },
+      {
+        "q": "沒有展覽時值得來嗎？",
+        "a": "看外觀可留15至25分鐘，沿公共步道觀察波浪形屋頂，再往新光碼頭散步。"
+      },
+      {
+        "q": "怎麼拍出屋頂曲線？",
+        "a": "從港側退到能看完整屋脊的位置，橫幅構圖保留水面，再近拍屋簷起伏。"
+      },
+      {
+        "q": "要和同行者約在哪裡？",
+        "a": "有票可約在票面展廳的報到處外，分開搭車則先約 C8 站外同一側出口。"
+      },
+      {
+        "q": "推嬰兒車參展要注意什麼？",
+        "a": "先問主辦方推車入場規定，從展場圖找電梯與休息區，尖峰時避開報到隊伍。"
+      },
+      {
+        "q": "看展前後能排什麼室內行程？",
+        "a": "沿新光路走向市立圖書館總館。若展覽跨午餐時段，可回三多商圈安排用餐。"
+      }
+    ]
+  },
+  "love-river-bay": {
+    "zh": [
+      {
+        "q": "愛河灣跟愛河之心是同一處嗎？",
+        "a": "愛河灣位於河口，愛河之心在博愛路和同盟路一帶。看高流沿岸建築請選河口。"
+      },
+      {
+        "q": "哪一站適合開始散步？",
+        "a": "從85大樓方向來可在 C10 光榮碼頭下車，從駁二方向來則選 C11 真愛碼頭。"
+      },
+      {
+        "q": "第一次來要留多久？",
+        "a": "選單岸拍照留20至30分鐘，想換岸看兩邊建築可留約一小時。"
+      },
+      {
+        "q": "沿岸散步需要買演出票嗎？",
+        "a": "開放的公共步道可單獨散步，遇演出管制或進入場館才需要核對入場資格。"
+      },
+      {
+        "q": "哪裡能把高流和倒影一起拍進去？",
+        "a": "先從光榮碼頭往對岸看，沿岸移動到建築和水面之間遮擋較少的位置，等天空剛轉藍時拍攝。"
+      },
+      {
+        "q": "想走單程可以怎麼排？",
+        "a": "從光榮碼頭沿開放的人行動線走到真愛碼頭，從 C11 搭車離開，不必原路折返。"
+      },
+      {
+        "q": "帶長輩可以少走一點嗎？",
+        "a": "在同一站附近選一處看水面的地方休息。想換岸時搭 C10 到 C11 的輕軌，省去繞行。"
+      },
+      {
+        "q": "活動封路時怎麼調整？",
+        "a": "先查看現場指標，改從另一岸觀景。若兩岸都管制，可改到 C8 新光碼頭一帶。"
+      },
+      {
+        "q": "想接駁二要往哪裡走？",
+        "a": "從真愛碼頭往 C12 駁二大義站方向走或搭一站輕軌，先看大義倉庫。"
+      }
+    ]
+  },
+  "night-views": {
+    "zh": [
+      {
+        "q": "第一次看港灣夜景選哪裡？",
+        "a": "想看85大樓選新光碼頭，想看音樂中心和水面倒影則選光榮碼頭。"
+      },
+      {
+        "q": "幾點抵達比較好？",
+        "a": "日落前約半小時先找構圖，留到天空轉為深藍再拍第二輪。"
+      },
+      {
+        "q": "從三多商圈怎麼安排順序？",
+        "a": "沿新光路經圖書館總館到新光碼頭，再從 C8 搭輕軌到 C10。"
+      },
+      {
+        "q": "只剩半小時還能看嗎？",
+        "a": "選離回程車站最近的一處碼頭，留最後十分鐘走回站口，不跨岸追景。"
+      },
+      {
+        "q": "手機拍大樓容易過亮怎麼辦？",
+        "a": "點選最亮的招牌或窗戶測光，略降曝光，雙手靠穩再拍。"
+      },
+      {
+        "q": "帶孩子晚上怎麼走？",
+        "a": "先吃晚飯，選一個靠近車站的觀景點短程往返，回程前安排洗手間。"
+      },
+      {
+        "q": "下雨還想看城市燈光怎麼辦？",
+        "a": "改到三多商圈的室內用餐區，避開臨水風口，雨停後再決定是否回港邊。"
+      },
+      {
+        "q": "要拍水面倒影選哪一岸？",
+        "a": "先站到想拍的建築對岸，沿岸找較平靜的水面，直幅可保留更多倒影。"
+      },
+      {
+        "q": "如何安排回程？",
+        "a": "出發前先看輕軌和轉乘捷運的末班車，從最後一段回推離開碼頭的時間。"
+      }
+    ]
+  },
+  "shopping/sanduo": {
+    "zh": [
+      {
+        "q": "三多商圈是哪個捷運站？",
+        "a": "搭紅線到 R8 三多商圈站，出站前依目的百貨或街口選出口。"
+      },
+      {
+        "q": "從高鐵左營站需要換線嗎？",
+        "a": "從 R16 左營搭紅線往小港方向到 R8，這一段可直接搭乘。"
+      },
+      {
+        "q": "逛街和吃飯要留多久？",
+        "a": "只逛一間百貨加用餐約留兩小時。碰到假日用餐尖峰，先取號再逛附近樓層。"
+      },
+      {
+        "q": "想順便拍85大樓要往哪走？",
+        "a": "沿新光路往港邊走，先從街口拍高樓與車流，再到總館一帶拉開距離拍全貌。"
+      },
+      {
+        "q": "帶孩子要先找哪些設施？",
+        "a": "先看樓層圖找親子洗手間、電梯和座位區，再決定是否跨館移動。"
+      },
+      {
+        "q": "有行李適合先購物嗎？",
+        "a": "先問住宿處能否寄放，或到站後確認置物櫃尺寸和空位，再安排步行。"
+      },
+      {
+        "q": "多人從不同地方來怎麼集合？",
+        "a": "約在 R8 同一個編號出口，註明地面或地下層，避免隔著大路互相等候。"
+      },
+      {
+        "q": "先逛街還是先看港灣夕陽？",
+        "a": "先按日落時間排好港邊行程，再回商圈購物，省去提著購物袋走水岸。"
+      },
+      {
+        "q": "從商圈可以接哪一段輕軌？",
+        "a": "沿新光路往港邊走到 C8 高雄展覽館站，再往光榮碼頭、真愛碼頭和駁二。"
+      }
+    ]
+  }
+}
