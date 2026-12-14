@@ -1,7 +1,8 @@
 import records from './attraction-records.json';
 import { hreflangCode, locales, type Locale } from '../i18n';
 
-export const attractions = records;
+import more from './more-attractions.json';
+export const attractions = [...records, ...more];
 export type Attraction = (typeof attractions)[number];
 
 export const attractionPath = (locale: Locale, slug?: string) =>
@@ -32,6 +33,12 @@ const culturalInstitution = {
   url: 'https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL001195',
 };
 export const attractionManagers: Record<string, typeof culturalInstitution> = {
+  'hamasen-railway': { name:{zh:'高雄市立歷史博物館',en:'Kaohsiung Museum of History',ja:'高雄市立歴史博物館'}, url:'https://khm.org.tw/' },
+  'music-center': { name:{zh:'高雄流行音樂中心',en:'Kaohsiung Music Center',ja:'高雄流行音楽センター'}, url:'https://kpmc.com.tw/' },
+  'national-stadium': { name:{zh:'高雄市政府運動發展局國家體育場管理處',en:'National Stadium Management Office, Kaohsiung Sports Development Bureau',ja:'高雄市政府運動発展局国家体育場管理処'}, url:'https://www.kcg.gov.tw/' },
+  'chengcing-lake': { name:{zh:'台灣自來水公司第七區管理處',en:'Taiwan Water Corporation, Seventh Branch',ja:'台湾自来水公司第七区管理処'}, url:'https://www.water.gov.tw/' },
+  'meinong-hakka': {name:{zh:'高雄市政府客家事務委員會',en:'Kaohsiung Hakka Affairs Commission',ja:'高雄市政府客家事務委員会'},url:'https://chakcg.kcg.gov.tw/'},
+  'qiaotou-sugar': {name:{zh:'台灣糖業公司',en:'Taiwan Sugar Corporation',ja:'台湾糖業公司'},url:'https://www.taisugar.com.tw/'},
   'museum-of-history': culturalInstitution,
   'film-archive': culturalInstitution,
   'fine-arts-museum': culturalInstitution,

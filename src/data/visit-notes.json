@@ -1,0 +1,530 @@
+{
+  "chen-zhong-he-memorial": {
+    "minutes": 25,
+    "tip": {
+      "zh": "站在門樓斜前方，把拱圈一層層收進畫面。若只看外觀，沿街走到能同時看見屋頂與院牆的位置就能讀出宅院深度。",
+      "en": "Frame successive arches from one side of the gate. Even on an exterior visit, a view that includes both roof and garden wall reveals the depth of the residence.",
+      "ja": "門の斜め前からアーチを重ねて撮ります。外観だけでも屋根と塀が同時に見える位置まで歩くと、屋敷の奥行きが伝わります。"
+    }
+  },
+  "mld-tai-aluminum": {
+    "minutes": 75,
+    "tip": {
+      "zh": "把用餐排在最後。先沿舊廠房長邊走到端點，回頭看屋架跨度，再進店看今天的隔間如何嵌進原來的大空間。",
+      "en": "Save lunch for last. Follow the long side of the former factory, look back at the roof span and then see how shops fit beneath it.",
+      "ja": "食事は最後に。旧工場の長辺を歩き、端から屋根の広がりを振り返ってから、店舗の間仕切りを見比べます。"
+    }
+  },
+  "labor-park": {
+    "minutes": 35,
+    "tip": {
+      "zh": "從捷運出口先沿樹蔭走半圈，再回到開闊草地。帶孩子時，把回程出口旁的樹列當作集合點，比穿越活動人潮容易找。",
+      "en": "Walk half a circuit under the trees before heading to the lawn. With children, agree to meet by the trees near your return exit, away from any event crowd.",
+      "ja": "駅から木陰を半周して芝生へ。子連れなら、催しの人混みを避け、帰りの出口付近の並木を集合場所にします。"
+    }
+  },
+  "glory-pier": {
+    "minutes": 30,
+    "tip": {
+      "zh": "日落前先從陸側看碼頭的寬度，再走到水邊回拍天際線。藍調時刻把天空留少一點，讓水面的燈影拉長。",
+      "en": "Approach from inland before turning back at the water for the skyline. At blue hour tilt down to give the long reflections more room than the sky.",
+      "ja": "日没前に陸側から埠頭の広さを見て、水際から街を振り返ります。薄暮には空を減らし、水面の光を長く入れます。"
+    }
+  },
+  "urban-spotlight": {
+    "minutes": 25,
+    "tip": {
+      "zh": "沿五福路從街角往公園走，先拍車流後方的裝置，再從樹下反拍。傍晚還看得見枝葉輪廓，作品和公園的關係最清楚。",
+      "en": "Walk from Wufu Road into the park. Photograph the installations beyond the traffic, then turn back under the trees at dusk while the branches still show.",
+      "ja": "五福路から園内へ。車の流れの奥に作品を入れ、枝の輪郭が残る夕方に木の下から逆方向も撮ります。"
+    }
+  },
+  "shinkuchan": {
+    "minutes": 60,
+    "tip": {
+      "zh": "先沿主街記下想回訪的店，再挑一條平行巷折返。把招牌密集的街口留到亮燈後拍，停下來看櫥窗時靠店面一側。",
+      "en": "Note shops on the main street and return by a parallel lane. Save the cluster of signs for after dark and stand close to the storefronts when window shopping.",
+      "ja": "大通りで気になる店を覚え、平行する路地から戻ります。看板が集まる角は点灯後に撮り、立ち止まる時は店側へ。"
+    }
+  },
+  "rosary-cathedral": {
+    "minutes": 20,
+    "tip": {
+      "zh": "先從對街看尖塔與兩側量體，再靠近看尖拱的線條。遇到禮拜就把行程改成沿愛河散步，保留安靜的進出動線。",
+      "en": "Start across the street for the spire and side wings, then approach the pointed arches. During services continue along the Love River to keep the entrance quiet.",
+      "ja": "向かい側から尖塔と両翼を見て、近くで尖頭アーチを観察します。礼拝中は入口を空けて愛河沿いへ。"
+    }
+  },
+  "love-pier": {
+    "minutes": 25,
+    "tip": {
+      "zh": "站在河口轉彎處先找河道收窄的方向，再轉向開闊港池。想把兩岸建築拍在一起，沿岸退到能看見橋身全長的位置。",
+      "en": "At the bend compare the narrowing river with the open basin. Move back along the bank until the full bridge fits between the two waterfronts.",
+      "ja": "河口の曲がり角で細くなる川と広い港を見比べます。橋全体が両岸の間に収まるまで岸沿いに下がります。"
+    }
+  },
+  "central-park": {
+    "minutes": 40,
+    "tip": {
+      "zh": "先在捷運站外回望出口的弧形頂棚，再沿水邊找倒影。要逛新堀江就把五福路一側留作終點，省去折返站口。",
+      "en": "Look back at the curved station canopy, then follow the water for reflections. Finish on the Wufu Road side for Shinkuchan without doubling back.",
+      "ja": "駅を出たら曲線の屋根を振り返り、水辺で映り込みを探します。新堀江へは五福路側で散策を終えると便利です。"
+    }
+  },
+  "literature-museum": {
+    "minutes": 45,
+    "tip": {
+      "zh": "挑一篇寫高雄街道的作品，記下文中的地名，再到中央公園對照今天的街景。若時間有限，讀完一篇比匆忙看完全部展板更有收穫。",
+      "en": "Choose a piece about a Kaohsiung street and take its place names out into Central Park. With limited time, finish one text before trying to cover every panel.",
+      "ja": "高雄の街を描いた一篇から地名を控え、中央公園で今の景色と照らします。短時間なら一篇を読み切るのがおすすめです。"
+    }
+  },
+  "film-archive": {
+    "minutes": 45,
+    "tip": {
+      "zh": "先查放映場次再走河岸，開演前留時間取票。從愛河對岸拍館舍與水面，若要看片，另加完整片長。",
+      "en": "Check showtimes before walking the river and allow time to collect tickets. Photograph the building from the opposite bank and add the full running time for a screening.",
+      "ja": "上映時刻を調べ、発券時間を確保してから川沿いへ。対岸から建物と川を撮り、鑑賞する場合は上映時間を別に取ります。"
+    }
+  },
+  "dream-mall": {
+    "minutes": 120,
+    "tip": {
+      "zh": "先決定是否搭摩天輪，再排購物樓層。地面可拍到輪圈與商場的比例，想看港景則把排隊時間算進日落前的行程。",
+      "en": "Decide on the Ferris wheel before planning shopping floors. From ground level frame the wheel against the mall. Allow for the queue before sunset for harbor views.",
+      "ja": "観覧車に乗るか決めてから買い物へ。地上から建物と輪の大きさを比べ、夕景を狙うなら待ち時間も見込みます。"
+    }
+  },
+  "228-peace-park": {
+    "minutes": 25,
+    "tip": {
+      "zh": "先讀紀念碑文字，再從步道另一端回看紀念空間與街區的距離。遇到追思活動請繞行，鏡頭以碑文和樹影為主。",
+      "en": "Read the inscription, then look back from the path to see the memorial in its neighborhood. Give commemorations space and focus on lettering and shadows.",
+      "ja": "碑文を読んでから園路の先で街と記念空間を振り返ります。追悼行事には距離を置き、文字と木陰を中心に撮ります。"
+    }
+  },
+  "nanhua-market": {
+    "minutes": 50,
+    "tip": {
+      "zh": "先沿遮棚下走一趟，比較服飾、布料和小吃攤的位置，再折回購物。從入口順著棚架拍，能把市場的長度帶出來。",
+      "en": "Walk under the canopy once to locate clothes, textiles and snacks before buying. Shoot along the roof supports from the entrance to show the length of the market.",
+      "ja": "アーケードで衣料、生地、屋台の位置を見てから買い物へ。入口から支柱を並べて撮ると市場の長さが伝わります。"
+    }
+  },
+  "museum-of-history": {
+    "minutes": 75,
+    "tip": {
+      "zh": "從舊市役所正面看中軸與塔樓，再進館找愛河舊照片。出館後走到橋邊，把照片中的河岸線與今天的道路對照。",
+      "en": "Study the central tower of the former city hall, find an old river photograph inside and compare its shoreline with today’s roads from the bridge.",
+      "ja": "旧市役所正面の塔を見て、館内で愛河の古写真を探します。橋のそばで当時の岸と今の道路を見比べます。"
+    }
+  },
+  "dome-of-light": {
+    "minutes": 20,
+    "tip": {
+      "zh": "先在圓頂外圍看整片色帶，再走近柱身找人物和水流細節。手機稍微降低曝光可保住亮部，轉乘尖峰避開走道中央。",
+      "en": "Follow the bands of color from the perimeter, then look near the columns for figures and currents. Reduce exposure slightly and keep clear of transfer traffic.",
+      "ja": "外周から色の帯をたどり、柱の近くで人や水の流れを探します。露出を少し下げ、乗り換えの通路は空けます。"
+    }
+  },
+  "music-hall": {
+    "minutes": 30,
+    "tip": {
+      "zh": "有演出時以票面入場時間倒推河岸散步長度。若只看外觀，從河邊斜拍入口，再步行到歷史博物館比較兩座公共建築。",
+      "en": "Work back from admission time to plan the river walk. For an exterior visit, frame the entrance from the bank and compare it with the nearby history museum.",
+      "ja": "入場時刻から逆算して川辺を歩きます。外観だけなら川から入口を斜めに撮り、歴史博物館と見比べます。"
+    }
+  },
+  "cianjhen-star": {
+    "minutes": 30,
+    "tip": {
+      "zh": "先在地面看自行車橋跨越路口的曲線，再沿行人可走的路段上行。拍鋼構時讓一連串框架重疊，停留處避開自行車轉彎線。",
+      "en": "Trace the cycle bridge from street level before using the pedestrian section. Align the steel frames and stop well away from bends in the cycle lane.",
+      "ja": "地上から橋の曲線を眺め、歩行可能な区間へ。鉄骨を重ねて撮り、自転車が曲がる場所では立ち止まりません。"
+    }
+  },
+  "waterworks-park": {
+    "minutes": 30,
+    "tip": {
+      "zh": "沿公園邊緣先看街道與綠地的高低差，再從樹蔭走向供水設施外圍。用枝葉框住設施輪廓，拍攝留在公共步道。",
+      "en": "Compare street and park levels at the edge, then follow the shade toward the waterworks perimeter. Frame the structures with branches from public paths.",
+      "ja": "街路と緑地の高低差を見て、木陰から水道施設の外周へ。園路から枝葉を額縁にして撮ります。"
+    }
+  },
+  "banana-pier": {
+    "minutes": 40,
+    "tip": {
+      "zh": "順著長立面走到倉庫端頭，想像香蕉裝箱後從倉庫到船邊的短距離。廣角照片同時保留屋簷與水面，比只拍招牌更容易看懂碼頭。",
+      "en": "Follow the warehouse to its end and trace the short journey of boxed bananas to ships. Include both eaves and water to explain the pier in one frame.",
+      "ja": "倉庫の端まで歩き、箱詰めのバナナが船まで移動した距離をたどります。軒と水面を一緒に写します。"
+    }
+  },
+  "cultural-center": {
+    "minutes": 60,
+    "tip": {
+      "zh": "從廣場中線看主館，再繞到側廊找展覽入口。若同行者分開逛展，約在廣場正對主館的位置，比約在多個廳門前清楚。",
+      "en": "View the main hall from the center of the plaza and circle to the gallery entrances. Meet opposite the main facade instead of choosing among several hall doors.",
+      "ja": "広場の中央から本館を見て、側廊の展示入口へ。別行動の後は複数あるホール入口より正面広場が目印になります。"
+    }
+  },
+  "xiaoyao-villa": {
+    "minutes": 50,
+    "tip": {
+      "zh": "庭院裡先找日式屋簷與洋式立面相接的位置。沿庭園轉半圈，同一座房子會換出兩種輪廓；室內時段另留候場時間。",
+      "en": "Locate the junction of Japanese eaves and a Western facade. A half circuit of the garden reveals two silhouettes of the same house. Allow extra time for indoor entry.",
+      "ja": "日本式の軒と洋風の壁が接する場所を探します。庭を半周すると同じ建物の輪郭が変わります。入館待ちは別に見込みます。"
+    }
+  },
+  "takao-railway-museum": {
+    "minutes": 45,
+    "tip": {
+      "zh": "從站房看向扇形散開的軌道，再轉身看港口方向。沿開放步道把鐵軌當引導線，能看出貨運站為何需要大片空地。",
+      "en": "Look from the station toward the spreading tracks, then turn toward the port. Use the rails as leading lines from the public path to show the freight yard’s scale.",
+      "ja": "駅舎から広がる線路を見て港を振り返ります。公開通路からレールを画面に入れると貨物ヤードの広さが分かります。"
+    }
+  },
+  "sanfong-temple": {
+    "minutes": 30,
+    "tip": {
+      "zh": "從廟埕看屋脊，再在側邊仰看成排燈籠。把中間通道留給參拜者，想拍對稱構圖可退到廟埕外緣等人潮散開。",
+      "en": "Start with the ridgeline from the forecourt and look up at the lantern rows from one side. For symmetry, wait at the outer edge with the worship aisle clear.",
+      "ja": "廟前から屋根を見て、脇から提灯を見上げます。左右対称に撮るなら参拝路を空けて広場の端で待ちます。"
+    }
+  },
+  "hamasen-trading-building": {
+    "minutes": 20,
+    "tip": {
+      "zh": "在街角比對轉角立面與兩側窗距，再沿街看附近店屋的寬度。從對面人行空間斜拍，能一起交代早期港區商街的尺度。",
+      "en": "Compare the corner facade and window spacing with the width of nearby shops. An oblique street view shows how the building fitted into the port’s trading quarter.",
+      "ja": "角の壁面と窓の間隔を周辺の店幅と比較します。向かいから斜めに撮ると港の商業街の規模が伝わります。"
+    }
+  },
+  "cijin-shell-museum": {
+    "minutes": 50,
+    "tip": {
+      "zh": "帶孩子時挑三種不同殼形，找出螺旋、扇面和突刺，再去海邊看浪線。展櫃反光時稍微側移，別把鏡頭貼上玻璃。",
+      "en": "Have children find spirals, fans and spines before heading to the shore. Step sideways to avoid glare without pressing the lens against display glass.",
+      "ja": "巻き形、扇形、とげのある貝を探してから海辺へ。反射するときはガラスに触れず横に移動します。"
+    }
+  },
+  "cijin-windmill-park": {
+    "minutes": 35,
+    "tip": {
+      "zh": "從步道一端看風車排成一線，再走到海側讓單座風車對著海平線。逆風騎車較費力，回程別把接船時間排得太緊。",
+      "en": "Align the windmills from one end of the path, then isolate one against the horizon. Leave a ferry buffer for a possible headwind on the ride back.",
+      "ja": "園路の端で風車を並べ、海側で一基と水平線を撮ります。帰りの向かい風を考えフェリーまで余裕を取ります。"
+    }
+  },
+  "shoushan-love-lookout": {
+    "minutes": 30,
+    "tip": {
+      "zh": "到觀景台先找港口航道，再順著岸線辨認85大樓。日落前拍城市層次，天色轉暗再拍字樣剪影，兩張照片方向各有重點。",
+      "en": "Find the shipping channel and trace the shore to 85 Sky Tower. Photograph the layers of the city before sunset and silhouette the lettering as the sky darkens.",
+      "ja": "航路から岸をたどって85ビルを探します。日没前は街の重なり、薄暮は文字のシルエットを撮ります。"
+    }
+  },
+  "cijin-tianhou-temple": {
+    "minutes": 25,
+    "tip": {
+      "zh": "先從廟前路看廟門朝向，再走近看石雕與木作。進香隊伍抵達時退到街側，等隊伍通過再從側邊看門神。",
+      "en": "Check how the gate faces Miaoqian Road before looking at stone and wood carving. Let processions pass before studying the door guardians from one side.",
+      "ja": "廟前路から門の向きを確かめ、石彫と木彫へ。参拝の行列が通ってから脇で門神を眺めます。"
+    }
+  },
+  "cijin-old-street": {
+    "minutes": 60,
+    "tip": {
+      "zh": "去程先辨認天后宮和通往海邊的路口，回程才買需要趁熱吃的小點。多人分食時先找用餐位置，別堵在渡輪站出口。",
+      "en": "Mark the temple and beach turn on the way out. Buy hot snacks on the return and find a place to share them away from the ferry exit.",
+      "ja": "往路で天后宮と海への角を覚え、温かい軽食は帰りに買います。フェリー出口を離れて食べる場所を探します。"
+    }
+  },
+  "kaohsiung-lighthouse": {
+    "minutes": 60,
+    "tip": {
+      "zh": "上坡前先補水。從白色塔身旁看船隻進出，再往山下辨認渡輪航線。午後白牆容易過曝，手機對牆面測光再略調亮。",
+      "en": "Carry water uphill. Watch ships pass the white tower and pick out the ferry route below. Meter on the white wall and brighten slightly to retain detail.",
+      "ja": "登る前に水を用意します。白い塔のそばで入港する船と眼下の渡船を探し、白壁で測光して少し明るくします。"
+    }
+  },
+  "cijin-star-tunnel": {
+    "minutes": 30,
+    "tip": {
+      "zh": "進洞前回望入口的岩壁，進洞後讓眼睛適應暗處，再看光點延伸的方向。出口明暗反差大，拍剪影時靠邊站。",
+      "en": "Look back at the rock face, allow your eyes to adjust and follow the lights into the tunnel. Stand aside for silhouettes against the bright exit.",
+      "ja": "入口の岩肌を振り返り、暗さに目を慣らして光の列をたどります。明るい出口でのシルエット撮影は端から。"
+    }
+  },
+  "zhongdu-wetlands": {
+    "minutes": 60,
+    "tip": {
+      "zh": "在橋頭先看水道如何分岔，再沿同一岸走到下一個轉彎。觀鳥時把逆光的一岸留作回程，從樹隙觀察比追著鳥走更安靜。",
+      "en": "Trace the branching channels from a bridge and follow one bank to the bend. Leave the backlit bank for the return and watch birds quietly through foliage.",
+      "ja": "橋から水路の分岐を見て片岸を曲がり角まで歩きます。逆光の岸は帰路に回し、木々の隙間から静かに野鳥を観察します。"
+    }
+  },
+  "weiwuying": {
+    "minutes": 75,
+    "tip": {
+      "zh": "從草地看屋頂起伏，再走進榕樹廣場聽腳步聲的變化。若有演出票，先找對廳別再去戶外拍照，繞建築一圈需要時間。",
+      "en": "Read the roofline from the lawn and listen to footsteps change in Banyan Plaza. Locate your performance hall before walking the long exterior circuit.",
+      "ja": "芝生から屋根のうねりを見て、ガジュマル広場で足音の変化を聞きます。観劇時は外周を歩く前にホールを確認します。"
+    }
+  },
+  "weiwuying-mural-village": {
+    "minutes": 50,
+    "tip": {
+      "zh": "先選一面跨樓層的大畫，再走進巷子找電箱或牆角的小作品。退到路口取全景前確認車流，不站在住戶門口排隊。",
+      "en": "Pair a multistory mural with a tiny work on a utility box or corner. Check traffic before stepping back and keep residential doorways clear.",
+      "ja": "大きな壁画を一つ選び、路地の配電箱や角に小さな作品を探します。引いて撮る際は車に注意し、玄関を空けます。"
+    }
+  },
+  "fine-arts-museum": {
+    "minutes": 120,
+    "tip": {
+      "zh": "先選一個展廳細看，出館後沿湖找一件戶外雕塑。繞著作品走四分之一圈，觀察背景從樹林換成水面時輪廓如何改變。",
+      "en": "Choose one gallery to explore slowly and one sculpture near the lake. Move a quarter turn around it to see the outline against trees and then water.",
+      "ja": "展示室を一つじっくり見てから湖畔の彫刻へ。作品の周りを四分の一周して、背景が木々から水面に変わる時の輪郭を比べます。"
+    }
+  },
+  "great-harbor-bridge": {
+    "minutes": 25,
+    "tip": {
+      "zh": "橋旋轉時會暫停通行。趕車就先過橋再看，拍縮時請站在岸上。",
+      "en": "Cross before watching a scheduled rotation if you have a train to catch. The deck closes during turns, so film from shore.",
+      "ja": "旋回中は通行が止まります。乗車予定があれば先に渡り、撮影は岸からどうぞ。"
+    }
+  },
+  "kw2": {
+    "minutes": 60,
+    "tip": {
+      "zh": "傍晚先在外面拍鋼架與港池，再進去用餐。窗邊隔玻璃拍照容易映出室內燈。",
+      "en": "Photograph the frame and basin outdoors before dinner. After dusk the windows reflect the dining room lights.",
+      "ja": "夕食前に屋外から骨組みと港を撮ります。暗くなると窓に室内灯が映り込みます。"
+    }
+  },
+  "port-history": {
+    "minutes": 25,
+    "tip": {
+      "zh": "行程以街上看外觀為主。樹蔭遮住正面時，從斜角拍窗框與磚牆的明暗。",
+      "en": "Plan for an exterior stop. When trees obscure the facade, use an angled view to catch shadows on windows and brick.",
+      "ja": "外観中心の立ち寄りです。木で正面が隠れる時は斜めから窓枠とれんがの陰影を撮ります。"
+    }
+  },
+  "hamasen-railway": {
+    "minutes": 90,
+    "tip": {
+      "zh": "親子同行可輪流找隧道出口。小火車體驗與室內展覽分開排，購票先看包含哪些項目。",
+      "en": "Take turns spotting tunnel exits with children. Check which activities a ticket covers before scheduling the miniature ride separately.",
+      "ja": "親子で交代しながらトンネル出口を探します。ミニ列車と館内展示は別に時間を取り、券の対象を確認します。"
+    }
+  },
+  "music-center": {
+    "minutes": 50,
+    "tip": {
+      "zh": "票面若寫 LIVE WAREHOUSE，要前往駁二大義區。別在海音館門口才核對場地。",
+      "en": "A LIVE WAREHOUSE ticket takes you to Pier-2’s Dayi area. Check the venue before heading to the main hall.",
+      "ja": "LIVE WAREHOUSE の会場は駁二大義区です。海音館へ向かう前に券面の会場名を確認します。"
+    }
+  },
+  "british-consulate": {
+    "minutes": 90,
+    "tip": {
+      "zh": "把人物放在拱廊陰影邊緣，海面就不容易過亮。推車同行先分開查山上、山下入口。",
+      "en": "Place a subject near the edge of the shade to balance the bright sea. With a stroller check separate access to each level.",
+      "ja": "人物は日陰の縁に立つと海との明暗差が和らぎます。ベビーカー利用時は上下の入口を別々に確認します。"
+    }
+  },
+  "sizihwan": {
+    "minutes": 60,
+    "tip": {
+      "zh": "從岸上拍船穿過夕照，無需走上消波塊。海水浴場和校園各有出入規定。",
+      "en": "Stay on the promenade for ships crossing the sunset. Avoid wave breakers. Beach and campus access have separate rules.",
+      "ja": "夕日を横切る船は遊歩道から撮り、消波ブロックには上がりません。海水浴場と大学は入場規則が異なります。"
+    }
+  },
+  "shoushan-zoo": {
+    "minutes": 150,
+    "tip": {
+      "zh": "早上先走露天區，午間留給休息。拍攝隔著玻璃時關閉閃光燈，別敲窗吸引動物。",
+      "en": "Do open areas early and rest at midday. Turn off flash at windows and never tap the glass for attention.",
+      "ja": "午前は屋外、昼は休憩に。ガラス越しではフラッシュを切り、窓をたたかずに観察します。"
+    }
+  },
+  "cihou-fort": {
+    "minutes": 50,
+    "tip": {
+      "zh": "和燈塔同遊要替兩段坡道留時間。下午從側面拍門洞較有層次，別攀爬古牆。",
+      "en": "Allow for both climbs if adding the lighthouse. Afternoon side light brings out the arch. Keep off the historic walls.",
+      "ja": "灯台も巡るなら両方の坂に時間を取ります。午後の斜光で門を撮り、古い壁には登りません。"
+    }
+  },
+  "liuhe-night-market": {
+    "minutes": 70,
+    "tip": {
+      "zh": "點海鮮先問每份或秤重、料理費與總價。拍夜市全景可從街口沿招牌取景。",
+      "en": "Ask whether seafood is sold by weight or portion and confirm cooking charges and the total. Frame the signs from the entrance.",
+      "ja": "海鮮は量り売りか一皿単位か、調理代込みの総額を確認します。入口から看板を連ねて撮ります。"
+    }
+  },
+  "science-museum": {
+    "minutes": 180,
+    "tip": {
+      "zh": "讓孩子先猜結果再操作。電影與特展另看票種，散場前留一段時間拍入口的大型幾何量體。",
+      "en": "Ask children to predict each result. Check film and special exhibition tickets separately and leave time for the geometric entrance facade.",
+      "ja": "子どもと結果を予想してから操作します。映画と特別展の券を確認し、帰りに入口の幾何学的な外観を撮ります。"
+    }
+  },
+  "heart-of-love-river": {
+    "minutes": 45,
+    "tip": {
+      "zh": "日落後天空還有藍色時拍倒影。這裡離愛河灣有段距離，別導航到河口。",
+      "en": "Photograph reflections while the sky is still blue. Choose this upstream pin carefully as Love River Bay is at the distant river mouth.",
+      "ja": "空に青さが残るうちに反射を撮ります。河口の愛河湾とは離れているので目的地に注意します。"
+    }
+  },
+  "hakka-museum": {
+    "minutes": 60,
+    "tip": {
+      "zh": "以屋簷作畫框拍對面紅瓦。若想再看農村產業，可另排一天到美濃。",
+      "en": "Frame the opposite tiles beneath the eaves. For rural crafts and industries set aside another day for Meinong.",
+      "ja": "軒を額縁にして向かいの赤瓦を撮ります。農村産業に関心があれば別日に美濃へ。"
+    }
+  },
+  "aozihdi-forest-park": {
+    "minutes": 50,
+    "tip": {
+      "zh": "要接瑞豐夜市可沿南屏路往北。清晨在無風的池角拍高樓倒影最平穩。",
+      "en": "Continue north on Nanping Road for Ruifeng. For still reflections of the towers try a sheltered corner early in the morning.",
+      "ja": "瑞豊夜市へは南屏路を北へ。朝の風が弱い池の隅でビルの反射を撮ります。"
+    }
+  },
+  "ruifeng-night-market": {
+    "minutes": 90,
+    "tip": {
+      "zh": "通常週一、三休市，遇假日先查公告。拍招牌時記下入口排數，方便回來取餐。",
+      "en": "Usually closed Mondays and Wednesdays. Check holiday changes and photograph the row sign to find your food order again.",
+      "ja": "通常は月・水曜が休みです。祝日の変更を調べ、料理を取りに戻れるよう列の表示を撮ります。"
+    }
+  },
+  "lotus-pond": {
+    "minutes": 100,
+    "tip": {
+      "zh": "只留一小時就走西岸一段。清晨拍向西岸的塔群，可從對岸留大片水面。",
+      "en": "With an hour focus on the west bank. For morning views of the towers shoot from across the lake with water in the foreground.",
+      "ja": "一時間なら西岸に絞ります。朝は対岸から水面を広く入れて西岸の塔を撮ります。"
+    }
+  },
+  "dragon-tiger-pagodas": {
+    "minutes": 40,
+    "tip": {
+      "zh": "從橋的第一個轉角拍龍虎並列。階梯窄時讓下樓者先行，在岸上也能拍全景。",
+      "en": "Frame both animals at the first bend. Let descending visitors pass on narrow stairs. The shore gives a full view without climbing.",
+      "ja": "橋の最初の角で龍と虎を並べます。狭い階段は下りる人に譲り、登らずに岸からも全景を撮れます。"
+    }
+  },
+  "zuoying-old-city": {
+    "minutes": 60,
+    "tip": {
+      "zh": "照片中的東門名為鳳儀門，各城門散在不同街口。想逐門拍攝需分段導航。",
+      "en": "The photo shows Fengyi Gate, the east entrance. Route each gate separately as they stand on different streets.",
+      "ja": "写真は東門の鳳儀門です。門は別々の街角にあるため、一つずつ目的地を設定します。"
+    }
+  },
+  "national-stadium": {
+    "minutes": 45,
+    "tip": {
+      "zh": "演唱會日先核對分區入口與散場方向。若只拍建築，選無活動的傍晚從外圍取景。",
+      "en": "On concert days locate your assigned gate and exit route. For architecture alone choose a quiet evening without an event.",
+      "ja": "公演日は指定ゲートと帰路を確認します。建物の撮影には催しのない夕方が向きます。"
+    }
+  },
+  "fengyi-academy": {
+    "minutes": 70,
+    "tip": {
+      "zh": "蹲低從門檻外拍連續院門。帶孩子可找出先生授課與學生自修的空間差別。",
+      "en": "Frame successive gateways from a low angle outside the threshold. Ask children how a teaching hall differs from a private study.",
+      "ja": "敷居の外から低い目線で門を重ねます。子どもと講義の場と自習の場の違いを探します。"
+    }
+  },
+  "dadong-arts": {
+    "minutes": 45,
+    "tip": {
+      "zh": "下雨時從廊下拍地面反光，別停在開口下方。演出散場可先讓人潮通過再取景。",
+      "en": "Photograph rain reflections under cover, clear of the openings. Let the audience disperse before framing the empty plaza.",
+      "ja": "雨の日は開口部を避けて軒下から反射を撮ります。終演後は人が通り過ぎてから広場を撮ります。"
+    }
+  },
+  "weiwuying-park": {
+    "minutes": 90,
+    "tip": {
+      "zh": "拍白色屋頂時用榕樹作前景。若晚上看戲，把野餐位置選在靠近場館的一側。",
+      "en": "Use banyans in front of the white roof. For a pre-show picnic stay on the side nearest your hall.",
+      "ja": "白い屋根の手前にガジュマルを入れます。観劇前のピクニックはホールに近い側が便利です。"
+    }
+  },
+  "fengshan-longshan": {
+    "minutes": 30,
+    "tip": {
+      "zh": "側光能照出石雕深淺。想拍細節先看廟方規定，避開香客正面。",
+      "en": "Side light reveals the depth of stone carving. Check photography rules and keep worshippers out of close-ups.",
+      "ja": "斜光で石彫の深さが分かります。撮影規則を確認し、参拝者の顔を避けます。"
+    }
+  },
+  "shuangci-temple": {
+    "minutes": 30,
+    "tip": {
+      "zh": "從街對面拍屋頂如何嵌在商家之間。接鳳儀書院可步行，午餐留在老街區。",
+      "en": "Photograph the roof between shopfronts from across the street. Walk on to Fengyi Academy and stay in the old quarter for lunch.",
+      "ja": "向かい側から店の間の屋根を撮り、徒歩で鳳儀書院へ。昼食は旧市街で取れます。"
+    }
+  },
+  "chengcing-lake": {
+    "minutes": 150,
+    "tip": {
+      "zh": "從岸邊斜拍橋的折線比站在橋中央清楚。半天行程不必繞湖，回程先找對向站牌。",
+      "en": "The shore reveals the turns better than mid-bridge. Skip the full circuit on a half day and locate the return bus stop first.",
+      "ja": "橋の折れ方は中央より岸から斜めに撮ると明瞭です。半日なら一周せず帰りのバス停を先に確認します。"
+    }
+  },
+  "hongmaogang": {
+    "minutes": 120,
+    "tip": {
+      "zh": "用窗框圈住經過的船。港區進出道路繞行，先約回程車，別只看地圖直線距離。",
+      "en": "Frame a passing ship through a window. Port roads take long detours, so arrange the return ride before arrival.",
+      "ja": "窓枠に通過する船を収めます。港の道路は遠回りになるので帰りの車も決めておきます。"
+    }
+  },
+  "qiaotou-sugar": {
+    "minutes": 120,
+    "tip": {
+      "zh": "低角度讓鐵軌指向煙囪。想搭五分車先查營運日，吃冰可留在回車站前。",
+      "en": "Align the tracks with the chimney from a low viewpoint. Check narrow-gauge train days and save ice cream for the walk back.",
+      "ja": "低い位置から線路と煙突を重ねます。五分車の運行日を確認し、駅に戻る前にアイスを楽しみます。"
+    }
+  },
+  "buddha-museum": {
+    "minutes": 180,
+    "tip": {
+      "zh": "早上從中軸拍對稱塔列，中午移入展廳。回程站名要看清楚，山上寺院另留時間。",
+      "en": "Photograph the symmetry early and move indoors at noon. Check the return stop and budget separate time for the hillside monastery.",
+      "ja": "朝は中央から塔を左右対称に撮り、昼は展示室へ。帰りの停留所を確認し、山上の寺院は別に時間を取ります。"
+    }
+  },
+  "qishan-old-street": {
+    "minutes": 120,
+    "tip": {
+      "zh": "拱廊盡頭朝回拍能看出石拱一層疊一層。香蕉蛋糕回程再買，騰出雙手看老街。",
+      "en": "Look back from the end of the arcade for layers of arches. Buy banana cake on the return to keep your hands free.",
+      "ja": "回廊の端から振り返ると石のアーチが重なります。バナナケーキは帰りに買うと身軽です。"
+    }
+  },
+  "meinong-hakka": {
+    "minutes": 90,
+    "tip": {
+      "zh": "從庭院斜角拍屋頂高低差。做紙傘或其他體驗要先約場次，另留往返市區的車程。",
+      "en": "Use a courtyard corner to frame the different roof heights. Reserve umbrella workshops separately and allow for the trip back to town.",
+      "ja": "庭の角から屋根の高低差を撮ります。紙傘づくりなどは事前に予約し、街まで戻る時間を見込みます。"
+    }
+  }
+}

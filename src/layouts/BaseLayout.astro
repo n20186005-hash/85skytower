@@ -16,10 +16,11 @@ export interface Props {
   langLinksOverride?: { locale: Locale; href: string; label: string }[];
   showSiteSources?: boolean;
   mapLink?: string;
+  placeName?: string;
   socialImage?: string;
 }
 
-const { locale, title, description, page, path, jsonLd, hreflangLinks, langLinksOverride, showSiteSources = true, mapLink, socialImage } = Astro.props;
+const { placeName, locale, title, description, page, path, jsonLd, hreflangLinks, langLinksOverride, showSiteSources = true, mapLink, socialImage } = Astro.props;
 
 const pageKey: PageKey = page ?? 'home';
 const canonicalPath = path ?? pagePaths[pageKey][locale];
@@ -99,9 +100,9 @@ const navItems =
   <body>
     <header class="relative z-50 border-b border-white/10 bg-[#07171c]/86 backdrop-blur-xl">
       <div class="mx-auto flex max-w-7xl items-center justify-between flex-wrap gap-3 px-5 py-3 lg:px-8">
-        <a href={pagePaths.home[locale]} class="flex items-center gap-3" aria-label={t(locale, 'nav.home')}>
+        {placeName ? <a class="text-xl font-black leading-tight text-[#9fe1d9] max-w-full" href="#place">{placeName}</a> : <a href={pagePaths.home[locale]} class="flex items-center gap-3" aria-label={t(locale, 'nav.home')}>
           <img src="/icons/logo.svg" alt={t(locale, 'logo.alt')} class="h-10 w-auto" />
-        </a>
+        </a>}
         <nav aria-label={locale === 'zh' ? '主要導覽' : locale === 'en' ? 'Main navigation' : 'メインナビゲーション'} class="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/80 lg:order-none lg:w-auto">
           {navItems.map((item) => <a class="hover:text-white" href={item.href}>{item.label}</a>)}
         </nav>

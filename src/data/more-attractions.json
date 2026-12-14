@@ -1,0 +1,932 @@
+[
+  {
+    "slug": "great-harbor-bridge",
+    "id": "https://zh.wikipedia.org/wiki/大港橋",
+    "station": "C12",
+    "name": {
+      "zh": "大港橋",
+      "en": "Great Harbor Bridge",
+      "ja": "大港橋"
+    },
+    "highlight": {
+      "zh": "這座旋轉橋把駁二倉庫和蓬萊商港區連起來。從側面看，白色橋身像一條貼著水面的弧線",
+      "en": "The swing bridge connects Pier-2’s warehouses to the Penglai waterfront. In profile its white deck draws a low arc over the basin",
+      "ja": "駁二の倉庫街と蓬萊埠頭を結ぶ旋回橋です。横から見ると白い橋桁が水面すれすれに弧を描きます"
+    },
+    "district": "鹽埕區",
+    "address": "駁二大義區水岸",
+    "lat": 22.6177,
+    "lon": 120.2838,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:2020._09.06_%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A8%AA%E3%80%8C%E5%A4%A7%E6%B8%AF%E6%A9%8B%E3%80%8D_%2850311069692%29.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "先從大義岸沿水邊拍完整橋身，過橋時看桅杆與纜索，抵達蓬萊端再回頭找倉庫屋脊",
+      "en": "Frame the whole span from Dayi, look up at mast and cables on the crossing, then turn toward the warehouse roofs from Penglai",
+      "ja": "大義側から全景を撮り、橋上で支柱とケーブルを見上げ、蓬萊側で倉庫の屋根を振り返ります"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "kw2",
+    "id": "https://zh.wikipedia.org/wiki/棧貳庫",
+    "station": "C13",
+    "name": {
+      "zh": "棧貳庫 KW2",
+      "en": "KW2 Warehouse",
+      "ja": "棧貳庫 KW2"
+    },
+    "highlight": {
+      "zh": "早年存放砂糖的港邊倉庫如今有餐飲與設計商店，屋架仍能看出大宗貨物需要的空間",
+      "en": "Once used to store sugar, this waterfront warehouse now houses cafés and design shops beneath trusses built for bulk storage",
+      "ja": "砂糖を保管した倉庫に飲食店や雑貨店が入り、大量の荷物を収めた空間を屋根の骨組みが伝えます"
+    },
+    "district": "鼓山區",
+    "address": "蓬萊路17號",
+    "lat": 22.618658,
+    "lon": 120.277797,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%A3%A7%E4%BA%8C%E5%BA%AB.jpg",
+      "width": 960,
+      "height": 544
+    },
+    "experience": {
+      "zh": "沿臨水面走到山牆，進館後順著屋架走回另一端，再挑面海座位休息",
+      "en": "Follow the waterfront to the gable, walk back inside beneath the trusses and finish at a harbor-facing seat",
+      "ja": "水辺を妻壁まで進み、屋内で梁をたどって戻り、港向きの席で休みます"
+    },
+    "kind": "shop",
+    "website": "https://www.kw2.com.tw/"
+  },
+  {
+    "slug": "port-history",
+    "id": "https://zh.wikipedia.org/wiki/高雄港港史館",
+    "station": "C13",
+    "name": {
+      "zh": "高雄港港史館",
+      "en": "Kaohsiung Harbor Museum",
+      "ja": "高雄港港史館"
+    },
+    "highlight": {
+      "zh": "這棟紅磚建築曾供稅關與港務機關辦公。原設計只完成一部分，立面也留下港口擴建的歷史",
+      "en": "This red-brick building once housed customs and port offices. Only part of the original plan was built during the harbor expansion",
+      "ja": "税関や港務の事務所だった赤れんがの建物です。港の拡張期に当初の計画の一部だけが完成しました"
+    },
+    "district": "鼓山區",
+    "address": "蓬萊路3號",
+    "lat": 22.618282,
+    "lon": 120.279443,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:IGP0840_%E9%AB%98%E9%9B%84%E6%B8%AF%E6%B8%AF%E5%8F%B2%E9%A4%A8.jpg",
+      "width": 960,
+      "height": 636
+    },
+    "experience": {
+      "zh": "沿蓬萊路看窗列如何分段，再往碼頭方向走，把辦公樓與長條倉庫並排比較",
+      "en": "Trace the window bays along Penglai Road, then continue toward the pier to compare the offices with long storage sheds",
+      "ja": "蓬萊路から窓の区切りを追い、埠頭へ進んで事務所と細長い倉庫を比べます"
+    },
+    "kind": "outside",
+    "website": ""
+  },
+  {
+    "slug": "hamasen-railway",
+    "id": "https://zh.wikipedia.org/wiki/哈瑪星台灣鐵道館",
+    "station": "C14",
+    "name": {
+      "zh": "哈瑪星台灣鐵道館",
+      "en": "Hamasen Museum of Taiwan Railway",
+      "ja": "哈瑪星台湾鉄道館"
+    },
+    "highlight": {
+      "zh": "駁二蓬萊倉庫裡的鐵道模型把車站、山線和城鎮縮在一起，適合看鐵路如何連接港市",
+      "en": "Railway models in a Penglai warehouse bring stations, mountain lines and towns together to show how rail connected port cities",
+      "ja": "蓬萊倉庫の鉄道模型には駅や山間の路線、町並みが集まり、鉄道と港町のつながりが分かります"
+    },
+    "district": "鼓山區",
+    "address": "蓬萊路99號",
+    "lat": 22.6207525,
+    "lon": 120.27838,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Hamasen_Museum_of_Taiwan_Railway_front_view_20190819.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "選一列模型車跟到下一座站，找出月台和轉轍處，再到戶外對照舊打狗驛的真實軌道",
+      "en": "Follow one model train to its next stop, spot platforms and points, then compare them with the full-size tracks at Old Takao Station",
+      "ja": "模型列車を次の駅まで追い、ホームと分岐を探してから旧打狗駅の実物の線路と比べます"
+    },
+    "kind": "museum",
+    "website": ""
+  },
+  {
+    "slug": "music-center",
+    "id": "https://zh.wikipedia.org/wiki/高雄流行音樂中心",
+    "station": "C11",
+    "name": {
+      "zh": "高雄流行音樂中心",
+      "en": "Kaohsiung Music Center",
+      "ja": "高雄流行音楽センター"
+    },
+    "highlight": {
+      "zh": "高流橫跨愛河出海口兩岸，從大型海音館到鯨魚堤岸的小型空間，建築尺度跟著演出形式改變",
+      "en": "The complex spans both banks of the Love River mouth, from a major concert hall to intimate spaces along Whale Promenade",
+      "ja": "愛河河口の両岸に広がり、大きな海音館から鯨魚堤岸の小規模な会場まで建物の大きさが変わります"
+    },
+    "district": "鹽埕區",
+    "address": "真愛路1號",
+    "lat": 22.6178,
+    "lon": 120.2889,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg",
+      "width": 960,
+      "height": 630
+    },
+    "experience": {
+      "zh": "從真愛碼頭看音浪塔，沿人行橋換岸，再從光榮碼頭把建築與倒影收在一起",
+      "en": "Find the Wave Towers from Love Pier, cross by footbridge and photograph the reflections from Glory Pier",
+      "ja": "真愛碼頭から音浪塔を見て歩道橋を渡り、光栄碼頭から水面の反射を撮ります"
+    },
+    "kind": "show",
+    "website": "https://kpmc.com.tw/"
+  },
+  {
+    "slug": "british-consulate",
+    "id": "https://zh.wikipedia.org/wiki/打狗英國領事館",
+    "station": "O1",
+    "name": {
+      "zh": "打狗英國領事館文化園區",
+      "en": "Former British Consulate at Takow",
+      "ja": "旧打狗英国領事館文化園区"
+    },
+    "highlight": {
+      "zh": "山下領事館和山上官邸由古道相連，一處靠近船舶往來，一處從高處俯瞰港口",
+      "en": "A historic path links the lower consulate near shipping traffic with the official residence overlooking the harbor",
+      "ja": "船の往来に近い山下の領事館と港を見下ろす山上の官邸を古道が結びます"
+    },
+    "district": "鼓山區",
+    "address": "蓮海路20號",
+    "lat": 22.6188486,
+    "lon": 120.2669477,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "哈瑪星站轉車到哨船頭，先看山下辦公空間，再沿石階上行，從紅磚拱廊望向旗津",
+      "en": "Transfer at Hamasen for Shaochuantou. Start with the lower offices, climb the stone steps and look toward Cijin through brick arches",
+      "ja": "哈瑪星駅から哨船頭へ乗り継ぎ、下の事務所から石段を上り、赤れんがのアーチ越しに旗津を望みます"
+    },
+    "kind": "museum",
+    "website": "https://britishconsulate.kcg.gov.tw/"
+  },
+  {
+    "slug": "sizihwan",
+    "id": "https://zh.wikipedia.org/wiki/西子灣",
+    "station": "O1",
+    "name": {
+      "zh": "西子灣",
+      "en": "Sizihwan Bay",
+      "ja": "西子湾"
+    },
+    "highlight": {
+      "zh": "壽山山腳向海伸出，港口防波堤和外海在視野裡交會。夕陽落下前，進港船的輪廓尤其清楚",
+      "en": "At the foot of Shoushan, breakwaters meet open sea. Incoming ships stand out in silhouette before sunset",
+      "ja": "寿山の麓で防波堤と外海が交わり、日没前には入港する船の輪郭が際立ちます"
+    },
+    "district": "鼓山區",
+    "address": "蓮海路海岸",
+    "lat": 22.628285,
+    "lon": 120.264473,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Port_of_Kaohsiung_20141010-1.jpg",
+      "width": 960,
+      "height": 643
+    },
+    "experience": {
+      "zh": "哈瑪星站轉往中山大學方向，沿開放海岸先看港口，再朝外海找夕陽方向",
+      "en": "Continue from Hamasen toward Sun Yat-sen University. Follow public seafront paths from a harbor view toward the open horizon",
+      "ja": "哈瑪星駅から中山大学方面へ。一般開放の海沿いで港を眺めてから外海へ視線を移します"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "shoushan-zoo",
+    "id": "https://zh.wikipedia.org/wiki/壽山動物園",
+    "station": "O2",
+    "name": {
+      "zh": "壽山動物園",
+      "en": "Shoushan Zoo",
+      "ja": "寿山動物園"
+    },
+    "highlight": {
+      "zh": "動物園從早年的西子灣遷至壽山東南麓，架高步道讓人從不同高度觀察動物活動",
+      "en": "Relocated from Sizihwan to Shoushan’s southeastern slope, the zoo uses elevated paths to offer different viewing heights",
+      "ja": "西子湾から寿山南東麓へ移った動物園では、高架歩道から高さを変えて動物を観察できます"
+    },
+    "district": "鼓山區",
+    "address": "萬壽路350號",
+    "lat": 22.6353,
+    "lon": 120.2756,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Shoushan_Zoo_Entrance_2023.jpg",
+      "width": 960,
+      "height": 723
+    },
+    "experience": {
+      "zh": "鹽埕埔站轉動物園方向公車，入園先看坡度和洗手間，再挑地面與高架各一段",
+      "en": "Transfer at Yanchengpu for a zoo bus. Locate slopes and restrooms on the map before pairing a ground path with an elevated section",
+      "ja": "鹽埕埔駅で動物園方面のバスに乗り換え、園内図で坂とトイレを確認して地上と高架を一区間ずつ歩きます"
+    },
+    "kind": "museum",
+    "website": "https://zoo.kcg.gov.tw/"
+  },
+  {
+    "slug": "cihou-fort",
+    "id": "https://zh.wikipedia.org/wiki/旗後砲臺",
+    "station": "ferry",
+    "name": {
+      "zh": "旗後砲臺",
+      "en": "Cihou Fort",
+      "ja": "旗後砲台"
+    },
+    "highlight": {
+      "zh": "旗後山上的清代古蹟保留紅磚門洞與厚實牆面，山頂能同時看見旗津聚落與海岸",
+      "en": "This Qing-era hilltop landmark retains a brick gateway and thick walls above Cijin’s settlement and shoreline",
+      "ja": "旗後山の清代の史跡には赤れんがの門と厚い壁が残り、山上から旗津の町と海岸を望めます"
+    },
+    "district": "旗津區",
+    "address": "旗後山山頂",
+    "lat": 22.61319,
+    "lon": 120.26436,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%BE%8C%E7%A4%AE%E8%87%BA%EF%BC%88%E5%85%A5%E5%8F%A3%EF%BC%89.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "experience": {
+      "zh": "從渡輪站往旗後山步道，循砲臺指標上坡，先看門額與磚紋，再到開放平台看海",
+      "en": "Walk from the ferry to the hill trail and follow signs uphill. Examine the gate inscription and brickwork before taking in the sea from the public terrace",
+      "ja": "渡船場から旗後山の案内に従って上り、門の額とれんがを見てから公開テラスで海を眺めます"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "liuhe-night-market",
+    "id": "https://zh.wikipedia.org/wiki/六合夜市",
+    "station": "R10",
+    "name": {
+      "zh": "六合觀光夜市",
+      "en": "Liuhe Night Market",
+      "ja": "六合観光夜市"
+    },
+    "highlight": {
+      "zh": "入夜後六合二路由車道變成攤街，海鮮攤的大盤和果汁攤的水果堆是兩種醒目的街景",
+      "en": "After dark a stretch of Liuhe Second Road becomes a food street lined with seafood platters and stacks of fruit at juice stalls",
+      "ja": "夜の六合二路は車道から屋台街へ変わり、海鮮の大皿とジュース屋の果物が並びます"
+    },
+    "district": "新興區",
+    "address": "六合二路與中山一路口",
+    "lat": 22.633,
+    "lon": 120.302194,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Liouho-Night-Market-Kaohsiung.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從美麗島站往中山一路端進場，先比較一輪海鮮份量，回程再買木瓜牛奶",
+      "en": "Enter from Zhongshan First Road by Formosa Boulevard Station. Compare seafood portions on the way out and try papaya milk on the return",
+      "ja": "美麗島駅から中山一路側へ。往路で海鮮の量を比べ、帰りにパパイヤミルクを試します"
+    },
+    "kind": "market",
+    "website": ""
+  },
+  {
+    "slug": "science-museum",
+    "id": "https://zh.wikipedia.org/wiki/國立科學工藝博物館",
+    "station": "TRA",
+    "name": {
+      "zh": "國立科學工藝博物館",
+      "en": "National Science and Technology Museum",
+      "ja": "国立科学工芸博物館"
+    },
+    "highlight": {
+      "zh": "科工館把生活中的交通、能源與工業技術帶進展廳，最值得留時間的是能親手改變條件的展示",
+      "en": "Transport, energy and industry come indoors here. Save time for exhibits that let you change one condition and observe the result",
+      "ja": "交通やエネルギー、産業技術を扱う館です。条件を変えて結果を見る体験展示に時間を取ります"
+    },
+    "district": "三民區",
+    "address": "九如一路720號",
+    "lat": 22.6400756,
+    "lon": 120.3224266,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_National_Science_and_Technology_Museum_01.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "搭臺鐵到科工館站，循大順路往九如一路。先看場次表，再選兩個相鄰展廳",
+      "en": "Take a local train to Science and Technology Museum Station and follow Dashun Road toward Jiuru First Road. Check session times and pick two adjacent galleries",
+      "ja": "台湾鉄道の科工館駅から大順路を九如一路へ。体験時刻を確認して隣り合う展示室を二つ選びます"
+    },
+    "kind": "museum",
+    "website": ""
+  },
+  {
+    "slug": "heart-of-love-river",
+    "id": "https://zh.wikipedia.org/wiki/愛河之心",
+    "station": "R12",
+    "name": {
+      "zh": "愛河之心",
+      "en": "Heart of Love River",
+      "ja": "愛河之心"
+    },
+    "highlight": {
+      "zh": "東西兩座湖兼有滯洪作用，弧形橋把愛河上游的水岸串成一段城市散步路",
+      "en": "Two lakes provide flood storage. A curved bridge links their banks on this upstream stretch of the Love River",
+      "ja": "雨水を一時的にためる東西の池を曲線の橋が結び、愛河上流の散歩道をつくっています"
+    },
+    "district": "三民區",
+    "address": "博愛一路與同盟一路口",
+    "lat": 22.652683,
+    "lon": 120.30316,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%84%9B%E6%B2%B3%E4%B9%8B%E5%BF%83%E5%85%A8%E6%99%AF.jpg",
+      "width": 960,
+      "height": 539
+    },
+    "experience": {
+      "zh": "後驛站向北走到博愛橋，先在岸邊看橋身弧度，再過橋換到另一岸看車流",
+      "en": "Walk north from Houyi to Boai Bridge. Study the curve from water level before crossing to watch traffic from the opposite side",
+      "ja": "後驛駅から北の博愛橋へ。水辺で橋の曲線を眺め、対岸から車の流れを見ます"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "hakka-museum",
+    "id": "https://zh.wikipedia.org/wiki/高雄市客家文物館",
+    "station": "C22",
+    "name": {
+      "zh": "高雄市客家文物館",
+      "en": "Kaohsiung Hakka Cultural Museum",
+      "ja": "高雄市客家文物館"
+    },
+    "highlight": {
+      "zh": "新客家文化園區裡的紅瓦三合院以正廳和兩翼圍出庭院，讓日常器物回到家屋的尺度",
+      "en": "Red tiles cover three wings around a courtyard in the Hakka park, giving everyday objects a domestic setting",
+      "ja": "新客家文化園区の赤瓦の三合院では正庁と両翼が中庭を囲み、暮らしの道具を家の規模で見られます"
+    },
+    "district": "三民區",
+    "address": "同盟二路215號",
+    "lat": 22.650598,
+    "lon": 120.295775,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Hakka_Cultural_Museum.JPG",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "從聯合醫院站往同盟二路，先在庭院找中軸，再沿廊下看兩翼與正廳的連接",
+      "en": "From Kaohsiung Municipal United Hospital stop head toward Tongmeng Second Road. Find the courtyard axis and follow the corridors to the central hall",
+      "ja": "聯合医院駅から同盟二路へ。庭で中心軸を探し、回廊で両翼と正庁のつながりを見ます"
+    },
+    "kind": "museum",
+    "website": "https://chakcg.kcg.gov.tw/"
+  },
+  {
+    "slug": "aozihdi-forest-park",
+    "id": "https://zh.wikipedia.org/wiki/凹子底森林公園",
+    "station": "R13",
+    "name": {
+      "zh": "凹子底森林公園",
+      "en": "Aozihdi Forest Park",
+      "ja": "凹子底森林公園"
+    },
+    "highlight": {
+      "zh": "農十六街區的樹林、草坡和水池緊鄰高樓，繞水走一圈就能看到住宅區與綠地的交界",
+      "en": "Trees, grassy banks and water meet high-rises in the Nong 16 district. The pond circuit shows how homes border the park",
+      "ja": "農十六地区の林や芝生、水辺が高層住宅に接し、池を巡ると街と公園の境目が見えます"
+    },
+    "district": "鼓山區",
+    "address": "至聖路與南屏路口",
+    "lat": 22.6596835,
+    "lon": 120.298393,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Lap-a-te_Forest_Park.jpg",
+      "width": 960,
+      "height": 638
+    },
+    "experience": {
+      "zh": "從凹子底站沿至聖路往西，先走林蔭側再到池岸，傍晚從南屏路一側離開",
+      "en": "Go west along Zhisheng Road from Aozihdi. Take the shaded paths to the pond and finish on Nanping Road toward evening",
+      "ja": "凹子底駅から至聖路を西へ進み、木陰から池を巡って夕方は南屏路側へ抜けます"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "ruifeng-night-market",
+    "id": "https://zh.wikipedia.org/wiki/瑞豐夜市",
+    "station": "R14",
+    "name": {
+      "zh": "瑞豐夜市",
+      "en": "Ruifeng Night Market",
+      "ja": "瑞豊夜市"
+    },
+    "highlight": {
+      "zh": "瑞豐把餐食、飲料與遊戲攤排成多列短巷，和六合沿一條街展開的走法很不同",
+      "en": "Food, drinks and games fill parallel aisles here, a different layout from Liuhe’s single long street",
+      "ja": "食事や飲み物、ゲームの屋台が何列にも並び、一本道の六合とは歩き方が変わります"
+    },
+    "district": "左營區",
+    "address": "裕誠路與南屏路口",
+    "lat": 22.665947,
+    "lon": 120.29982,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E5%B8%82%E7%91%9E%E8%B1%90%E5%A4%9C%E5%B8%82%E8%88%87%E8%A3%95%E8%AA%A0%E8%B7%AF.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "巨蛋站沿裕誠路往西，先選街口集合點，進場後一列去、相鄰一列回",
+      "en": "Walk west along Yucheng Road from Kaohsiung Arena. Agree on a corner to meet and walk out and back along adjacent rows",
+      "ja": "巨蛋駅から裕誠路を西へ。角で集合場所を決め、隣り合う二列を往復します"
+    },
+    "kind": "market",
+    "website": ""
+  },
+  {
+    "slug": "lotus-pond",
+    "id": "https://zh.wikipedia.org/wiki/蓮池潭",
+    "station": "TRA",
+    "name": {
+      "zh": "蓮池潭",
+      "en": "Lotus Pond",
+      "ja": "蓮池潭"
+    },
+    "highlight": {
+      "zh": "舊稱蓮潭埤的湖泊沿岸分布廟宇、曲橋和樓閣，從南端往北走，水面上的建築逐漸換景",
+      "en": "Temples, winding bridges and pavilions line this historic lake. Its skyline shifts as you walk north from the southern shore",
+      "ja": "古くは蓮潭埤と呼ばれた湖です。南から北へ歩くにつれ、廟や曲がり橋、楼閣が水上で入れ替わります"
+    },
+    "district": "左營區",
+    "address": "蓮潭路湖畔",
+    "lat": 22.684583,
+    "lon": 120.29694,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Pond%2C_Kaohsiung.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "臺鐵左營舊城站往龍虎塔，沿西岸走到春秋閣。腳力足再往北接孔廟",
+      "en": "Start at TRA Zuoying (Old City), walk to the pagodas and follow the western shore to the Spring and Autumn Pavilions. Continue north to the Confucius Temple if time allows",
+      "ja": "台湾鉄道左營旧城駅から龍虎塔へ。西岸を春秋閣まで歩き、余裕があれば北の孔子廟へ進みます"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "dragon-tiger-pagodas",
+    "id": "https://zh.wikipedia.org/wiki/龍虎塔",
+    "station": "TRA",
+    "name": {
+      "zh": "龍虎塔",
+      "en": "Dragon and Tiger Pagodas",
+      "ja": "龍虎塔"
+    },
+    "highlight": {
+      "zh": "左營慈濟宮於1976年興建雙塔，龍虎造型的入口和折線橋讓參觀從湖岸就開始",
+      "en": "Built by Ciji Temple in 1976, the twin towers begin their visitor circuit on a zigzag bridge leading to a dragon and tiger",
+      "ja": "左營慈済宮が1976年に建てた双塔です。折れ曲がる橋の先に龍と虎の入口があります"
+    },
+    "district": "左營區",
+    "address": "蓮潭路龍虎塔",
+    "lat": 22.68056,
+    "lon": 120.2925,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:VR%E5%BD%B1%E7%89%87%E6%94%9D%E8%A3%BD%E6%A1%88%E7%85%A7%E7%89%87%E3%80%8A%E5%8D%B0%E8%B1%A1%E3%80%8B%E9%AB%98%E9%9B%84_%E9%BE%8D%E8%99%8E%E5%A1%94.jpg",
+      "width": 960,
+      "height": 540
+    },
+    "experience": {
+      "zh": "從左營舊城站走到慈濟宮前，先看雙塔對稱構圖，開放時依龍口進、虎口出的順序走",
+      "en": "Walk from TRA Zuoying (Old City) toward Ciji Temple. View both towers together and when open enter through the dragon and exit through the tiger",
+      "ja": "台湾鉄道左營旧城駅から慈済宮前へ。双塔を眺め、開放時は龍の口から入り虎の口から出ます"
+    },
+    "kind": "temple",
+    "website": ""
+  },
+  {
+    "slug": "zuoying-old-city",
+    "id": "https://zh.wikipedia.org/wiki/鳳山縣舊城",
+    "station": "TRA",
+    "name": {
+      "zh": "鳳山縣舊城（左營舊城）",
+      "en": "Old City of Zuoying",
+      "ja": "鳳山県旧城（左營旧城）"
+    },
+    "highlight": {
+      "zh": "清代鳳山縣治早年設在左營。北門、東門和殘存城牆留下舊城與今日街道交錯的痕跡",
+      "en": "The Qing county seat of Fengshan once stood in Zuoying. Surviving gates and walls trace its outline across modern streets",
+      "ja": "清代の鳳山県の中心は左營にありました。北門や東門、残った城壁に現在の道と旧城の重なりが見えます"
+    },
+    "district": "左營區",
+    "address": "義民巷北門一帶",
+    "lat": 22.68021,
+    "lon": 120.290118,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E9%B3%B3%E5%B1%B1%E7%B8%A3%E8%88%8A%E5%9F%8E%E9%B3%B3%E5%84%80%E9%96%80.jpg",
+      "width": 960,
+      "height": 639
+    },
+    "experience": {
+      "zh": "從臺鐵左營舊城站往北門，先辨認門洞石材與上方磚牆，再沿公開路段向蓮池潭散步",
+      "en": "Head to the North Gate from TRA Zuoying (Old City). Compare stone at the arch with brick above before walking toward Lotus Pond on public paths",
+      "ja": "台湾鉄道左營旧城駅から北門へ。門の石と上のれんがを見比べ、一般道で蓮池潭へ向かいます"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "national-stadium",
+    "id": "https://zh.wikipedia.org/wiki/高雄國家體育場",
+    "station": "R17",
+    "name": {
+      "zh": "高雄國家體育場",
+      "en": "Kaohsiung National Stadium",
+      "ja": "高雄国家体育場"
+    },
+    "highlight": {
+      "zh": "2009年世界運動會主場館的屋頂順著看台盤繞，太陽能板把曲面分成細密格紋",
+      "en": "Built for the 2009 World Games, the stadium has a roof curling around the stands in a fine grid of solar panels",
+      "ja": "2009年ワールドゲームズの主会場です。客席を巻く屋根を太陽光パネルが細かく区切ります"
+    },
+    "district": "左營區",
+    "address": "世運大道100號",
+    "lat": 22.7023314,
+    "lon": 120.2946956,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:World_Games_Stadium_and_National_Sports_Training_Center_2022_02.jpg",
+      "width": 960,
+      "height": 539
+    },
+    "experience": {
+      "zh": "世運站出站循世運大道前進，先在遠處看屋頂開口，再靠近看支柱角度",
+      "en": "Follow Shiyun Boulevard from World Games Station. See the opening in the roof from afar before approaching the angled supports",
+      "ja": "世運駅から世運大道を進み、遠くから屋根の切れ目を見て、近くで支柱の傾きを観察します"
+    },
+    "kind": "show",
+    "website": ""
+  },
+  {
+    "slug": "fengyi-academy",
+    "id": "https://zh.wikipedia.org/wiki/鳳儀書院",
+    "station": "O12",
+    "name": {
+      "zh": "鳳儀書院",
+      "en": "Fengyi Academy",
+      "ja": "鳳儀書院"
+    },
+    "highlight": {
+      "zh": "清代書院就在城隍廟旁，講堂、齋舍與院落把讀書、起居和祭祀分在不同空間",
+      "en": "Beside the City God Temple, this Qing academy arranged lessons, daily life and rituals around distinct halls and courtyards",
+      "ja": "城隍廟の隣にある清代の書院です。講堂や寄宿舎、中庭が学びと生活、祭祀の場を分けています"
+    },
+    "district": "鳳山區",
+    "address": "鳳明街62號",
+    "lat": 22.627645,
+    "lon": 120.359307,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E5%84%80%E6%9B%B8%E9%99%A2-1.jpg",
+      "width": 960,
+      "height": 641
+    },
+    "experience": {
+      "zh": "鳳山站沿光遠路轉鳳明街，從門廳沿中軸進講堂，再繞側邊看學生住處",
+      "en": "From Fengshan follow Guangyuan Road to Fengming Street. Take the central axis to the lecture hall and circle back by the students’ quarters",
+      "ja": "鳳山駅から光遠路を経て鳳明街へ。正面から講堂へ進み、脇の寄宿舎を見て戻ります"
+    },
+    "kind": "museum",
+    "website": ""
+  },
+  {
+    "slug": "dadong-arts",
+    "id": "https://zh.wikipedia.org/wiki/大東文化藝術中心",
+    "station": "O13",
+    "name": {
+      "zh": "大東文化藝術中心",
+      "en": "Dadong Arts Center",
+      "ja": "大東文化芸術センター"
+    },
+    "highlight": {
+      "zh": "半戶外廣場上方一座座漏斗形薄膜把光引到人行空間，晴天和亮燈後能看見兩種層次",
+      "en": "Funnel-shaped membranes filter light into a semi-open plaza. Daylight and evening illumination reveal different layers",
+      "ja": "半屋外広場に漏斗形の膜が光を通し、昼と点灯後で奥行きの見え方が変わります"
+    },
+    "district": "鳳山區",
+    "address": "光遠路161號",
+    "lat": 22.62506,
+    "lon": 120.36342,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Dadong_Art_Center_Large_Performance_Hall.JPG",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "大東站出站先沿廣場邊緣走，看膜頂如何落地，再站到兩座開口之間仰望",
+      "en": "From Dadong Station walk the edge of the plaza to see where the canopy meets the ground, then look up between two openings",
+      "ja": "大東駅から広場の縁を歩いて膜が地面につながる所を見て、二つの開口の間で見上げます"
+    },
+    "kind": "show",
+    "website": "https://dadongcenter.kcg.gov.tw/"
+  },
+  {
+    "slug": "weiwuying-park",
+    "id": "https://zh.wikipedia.org/wiki/衛武營都會公園",
+    "station": "O10",
+    "name": {
+      "zh": "衛武營都會公園",
+      "en": "Weiwuying Metropolitan Park",
+      "ja": "衛武営都会公園"
+    },
+    "highlight": {
+      "zh": "昔日營區轉為大片公共綠地，老樹、水岸和草坪圍繞著表演藝術中心南側",
+      "en": "Former military grounds now form a public landscape of mature trees, ponds and lawns south of the performing arts center",
+      "ja": "かつての営区が公園となり、芸術センターの南に大木や池、芝生が広がります"
+    },
+    "district": "鳳山區",
+    "address": "輜汽路281號",
+    "lat": 22.6198306,
+    "lon": 120.339575,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Weiwuyin_Metropolitan_Park1.jpg",
+      "width": 960,
+      "height": 638
+    },
+    "experience": {
+      "zh": "衛武營站往藝術中心方向，從建築南側進草地，沿樹蔭到池邊再折返",
+      "en": "Walk from Weiwuying Station toward the arts center. Enter the lawn on its south side and follow the shade to the pond and back",
+      "ja": "衛武営駅から芸術センターへ向かい、南側の芝生から木陰を通って池で折り返します"
+    },
+    "kind": "walk",
+    "website": ""
+  },
+  {
+    "slug": "fengshan-longshan",
+    "id": "https://zh.wikipedia.org/wiki/鳳山龍山寺",
+    "station": "O13",
+    "name": {
+      "zh": "鳳山龍山寺",
+      "en": "Fengshan Longshan Temple",
+      "ja": "鳳山龍山寺"
+    },
+    "highlight": {
+      "zh": "清代泉州移民的信仰中心主祀觀世音菩薩，石柱、木雕與屋脊把不同工藝集中在小小廟埕前",
+      "en": "Dedicated to Guanyin, this Qing-era center for Quanzhou settlers brings carved stone, timber and ornate rooflines together around a small forecourt",
+      "ja": "泉州からの移住者が信仰した清代の観音寺です。小さな境内に石柱と木彫、屋根飾りが集まります"
+    },
+    "district": "鳳山區",
+    "address": "中山路7號",
+    "lat": 22.620697,
+    "lon": 120.362011,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E5%B1%B1%E9%BE%8D%E5%B1%B1%E5%AF%BA2022%E5%B9%B4.jpg",
+      "width": 960,
+      "height": 721
+    },
+    "experience": {
+      "zh": "從大東站往中山路，先在廟埕看屋脊起伏，再沿側面找石柱上的雕紋",
+      "en": "Walk from Dadong toward Zhongshan Road. Trace the roof from the forecourt and look for carving along the side columns",
+      "ja": "大東駅から中山路へ。廟前で屋根の起伏を見て、脇の石柱に彫刻を探します"
+    },
+    "kind": "temple",
+    "website": "https://www.longshansi.org.tw/"
+  },
+  {
+    "slug": "shuangci-temple",
+    "id": "https://zh.wikipedia.org/wiki/鳳山雙慈殿",
+    "station": "O12",
+    "name": {
+      "zh": "鳳邑雙慈殿",
+      "en": "Fengyi Shuangci Temple",
+      "ja": "鳳邑双慈殿"
+    },
+    "highlight": {
+      "zh": "在地也稱鳳山媽祖廟，天上聖母與觀音佛祖同受奉祀，香火與三民路日常街景緊密相連",
+      "en": "Known locally as Fengshan’s Mazu Temple, this shrine honors both Mazu and Guanyin amid everyday life on Sanmin Road",
+      "ja": "地元で鳳山媽祖廟と呼ばれ、三民路の暮らしの中で媽祖と観音をともに祀っています"
+    },
+    "district": "鳳山區",
+    "address": "三民路285之1號",
+    "lat": 22.625228,
+    "lon": 120.357842,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%B3%B3%E5%B1%B1%E9%9B%99%E6%85%88%E4%BA%AD.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "從鳳山站往三民路，入口先讀廟名，再依現場順序看兩位主神的殿宇",
+      "en": "Head from Fengshan Station to Sanmin Road. Read the entrance plaque and follow the posted sequence through the two shrines",
+      "ja": "鳳山駅から三民路へ。入口の扁額を読み、参拝順路に沿って二つの祭祀空間を巡ります"
+    },
+    "kind": "temple",
+    "website": ""
+  },
+  {
+    "slug": "chengcing-lake",
+    "id": "https://zh.wikipedia.org/wiki/澄清湖",
+    "station": "bus",
+    "name": {
+      "zh": "澄清湖風景區",
+      "en": "Chengcing Lake",
+      "ja": "澄清湖風景区"
+    },
+    "highlight": {
+      "zh": "澄清湖兼有供水與遊憩功能，九曲橋把行人帶到水面上，岸邊樹叢則把湖景切成一幅幅小景",
+      "en": "A water supply reservoir and recreation area, the lake has a zigzag bridge over the water and glimpses of open lake between trees",
+      "ja": "水源でもある湖で、九曲橋から水上へ出たり木々の間から湖を眺めたりできます"
+    },
+    "district": "鳥松區",
+    "address": "大埤路32號",
+    "lat": 22.667,
+    "lon": 120.367,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Chengcing_Lake_Scenic_Area-13.2023-10-31.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "從高雄車站轉往澄清湖的公車，正門入園先往九曲橋，再選一段林蔭岸線原路回來",
+      "en": "Transfer at Kaohsiung Station to a lake bus. From the main gate visit Jiuqu Bridge before an out-and-back walk along the shaded bank",
+      "ja": "高雄駅で澄清湖方面のバスへ。正門から九曲橋に向かい、木陰の岸を一区間往復します"
+    },
+    "kind": "lake",
+    "website": "https://www.water.gov.tw/"
+  },
+  {
+    "slug": "hongmaogang",
+    "id": "https://zh.wikipedia.org/wiki/紅毛港文化園區",
+    "station": "bus",
+    "name": {
+      "zh": "紅毛港文化園區",
+      "en": "Hongmaogang Cultural Park",
+      "ja": "紅毛港文化園区"
+    },
+    "highlight": {
+      "zh": "遷村後留下的聚落記憶透過老房構件與街巷重現，旁邊就是大型船舶往來的高雄港第二港口",
+      "en": "Reassembled house elements and lanes recall a relocated fishing community beside the second entrance to Kaohsiung Harbor",
+      "ja": "移転した漁村の記憶を古い家の部材と路地で伝え、隣には大型船が行き交う高雄港第二港口があります"
+    },
+    "district": "小港區",
+    "address": "南星路2808號",
+    "lat": 22.549861,
+    "lon": 120.317694,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E6%B8%AF%E8%88%8A%E5%BC%8F%E5%BB%BA%E7%AF%89.jpg",
+      "width": 960,
+      "height": 638
+    },
+    "experience": {
+      "zh": "從小港站轉計程車或查園區接駁，入園先讀舊村地圖，再走到戶外看屋牆與航道",
+      "en": "From Siaogang Station take a taxi or check park transfers. Read the old village map before walking out to the walls and shipping channel",
+      "ja": "小港駅からタクシーか園区の送迎を調べます。集落図を読んでから屋外で家の壁と航路を見ます"
+    },
+    "kind": "museum",
+    "website": ""
+  },
+  {
+    "slug": "qiaotou-sugar",
+    "id": "https://zh.wikipedia.org/wiki/橋頭糖廠",
+    "station": "R22A",
+    "name": {
+      "zh": "橋頭糖廠",
+      "en": "Qiaotou Sugar Factory",
+      "ja": "橋頭製糖工場"
+    },
+    "highlight": {
+      "zh": "1902年開始製糖的近代工廠留下煙囪、運蔗鐵道與宿舍，從原料運輸一路看到員工生活",
+      "en": "Chimneys, cane railways and housing at this factory that began production in 1902 tell the story from harvest transport to workers’ lives",
+      "ja": "1902年に製糖を始めた工場に煙突やサトウキビ運搬鉄道、宿舎が残り、輸送と暮らしをたどれます"
+    },
+    "district": "橋頭區",
+    "address": "糖廠路24號",
+    "lat": 22.75778,
+    "lon": 120.31417,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Ciaotou_Sugar_Factory_20150130-1.jpg",
+      "width": 669,
+      "height": 1000
+    },
+    "experience": {
+      "zh": "橋頭糖廠站出站先找鐵軌，沿開放道路走到廠房外，再轉到樹蔭下的宿舍區",
+      "en": "Find the tracks outside Ciaotou Sugar Refinery Station. Follow public paths to the mill exterior and turn toward the shaded housing area",
+      "ja": "橋頭糖廠駅前で線路を探し、公開通路から工場の外観を見て木陰の宿舎地区へ進みます"
+    },
+    "kind": "factory",
+    "website": "https://www.taisugar.com.tw/"
+  },
+  {
+    "slug": "buddha-museum",
+    "id": "https://zh.wikipedia.org/wiki/佛光山佛陀紀念館",
+    "station": "bus",
+    "name": {
+      "zh": "佛光山佛陀紀念館",
+      "en": "Fo Guang Shan Buddha Museum",
+      "ja": "仏光山仏陀紀念館"
+    },
+    "highlight": {
+      "zh": "2011年落成的紀念館沿中軸排列八座塔，走向本館時，大佛與塔列的比例一路改變",
+      "en": "Eight pagodas line the axis of this museum completed in 2011. Their scale against the Buddha changes throughout the approach",
+      "ja": "2011年完成の記念館で八つの塔が参道に並び、本館へ進むほど大仏と塔の比率が変わります"
+    },
+    "district": "大樹區",
+    "address": "統嶺路1號",
+    "lat": 22.75708,
+    "lon": 120.44135,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg",
+      "width": 960,
+      "height": 640
+    },
+    "experience": {
+      "zh": "從高鐵左營站搭往佛陀紀念館的巴士，禮敬大廳後走側廊，到本館挑一個常設展",
+      "en": "Take a bus to the museum from HSR Zuoying. Beyond the Front Hall use the side arcade and choose one permanent gallery in the Main Hall",
+      "ja": "高鉄左營駅から紀念館行きバスへ。礼敬大庁を抜けて回廊を歩き、本館で常設展を一つ選びます"
+    },
+    "kind": "buddha",
+    "website": "https://www.fgsbmc.org.tw/"
+  },
+  {
+    "slug": "qishan-old-street",
+    "id": "https://zh.wikipedia.org/wiki/旗山老街",
+    "station": "bus",
+    "name": {
+      "zh": "旗山老街",
+      "en": "Qishan Old Street",
+      "ja": "旗山老街"
+    },
+    "highlight": {
+      "zh": "香蕉貿易帶來的繁華留在街屋立面，石拱亭仔腳則讓行人在南台灣的日照下有遮蔭的路可走",
+      "en": "Ornate facades recall the banana trade. Stone arcades still shelter walkers from the southern sun",
+      "ja": "バナナ交易の繁栄を伝える店屋が並び、石造りのアーケードが南部の強い日差しを遮ります"
+    },
+    "district": "旗山區",
+    "address": "中山路老街",
+    "lat": 22.8854479,
+    "lon": 120.4819467,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%B1%B1%E4%BA%AD%E4%BB%94%E8%85%B3%EF%BC%88%E7%9F%B3%E6%8B%B1%E5%9C%88%EF%BC%89%EF%BC%9C1%EF%BC%9E.jpg",
+      "width": 761,
+      "height": 1000
+    },
+    "experience": {
+      "zh": "從高鐵左營站搭旗山方向客運，到旗山轉運站後往舊火車站，沿中山路邊走邊看屋頂",
+      "en": "Take a Qishan bus from HSR Zuoying. Walk from the bus terminal to the old railway station and follow Zhongshan Road looking up at the parapets",
+      "ja": "高鉄左營駅から旗山行きバスに乗り、バスターミナルから旧駅舎へ。中山路で屋根飾りを見上げます"
+    },
+    "kind": "shop",
+    "website": ""
+  },
+  {
+    "slug": "meinong-hakka",
+    "id": "https://zh.wikipedia.org/wiki/美濃客家文物館",
+    "station": "bus",
+    "name": {
+      "zh": "美濃客家文物館",
+      "en": "Meinong Hakka Culture Museum",
+      "ja": "美濃客家文物館"
+    },
+    "highlight": {
+      "zh": "館舍借用菸樓與傳統家屋的輪廓，把美濃農村生產、家庭生活與客家手藝放在同一條故事線上",
+      "en": "Inspired by tobacco barns and traditional homes, the museum connects farm work with domestic life and Hakka crafts",
+      "ja": "たばこ乾燥小屋と伝統家屋を取り入れた建物で、美濃の農作業と生活、客家の手仕事をたどれます"
+    },
+    "district": "美濃區",
+    "address": "民族路49之3號",
+    "lat": 22.91111,
+    "lon": 120.5575,
+    "photo": {
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E5%B8%82%E7%BE%8E%E6%BF%83%E5%8D%80_%E7%BE%8E%E6%BF%83%E5%AE%A2%E5%AE%B6%E6%96%87%E7%89%A9%E9%A4%A8_-_panoramio_%284%29.jpg",
+      "width": 960,
+      "height": 720
+    },
+    "experience": {
+      "zh": "搭客運到美濃後轉計程車到民族路。先看屋頂通風構造，再進館找農具，最後走向美濃湖",
+      "en": "Take a regional bus to Meinong and a taxi to Minzu Road. Examine the roof vents, look for farm implements inside and finish toward Meinong Lake",
+      "ja": "美濃までバスで行き民族路へはタクシーで。屋根の換気部分を見て館内で農具を探し、美濃湖へ向かいます"
+    },
+    "kind": "museum",
+    "website": "https://meeinonghakka.kcg.gov.tw/"
+  }
+]

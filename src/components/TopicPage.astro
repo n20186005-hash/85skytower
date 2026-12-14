@@ -60,7 +60,7 @@ const photo = topicPhotos[attractionSlug];
 const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
 ---
 
-<BaseLayout
+<BaseLayout placeName={visit?.place}
   locale={locale}
   title={topic.title}
   description={topic.description}
@@ -81,7 +81,7 @@ const image = photo ? `/images/attractions/${attractionSlug}.webp` : undefined;
       <span class="text-white/70">{shortTitle(topic)}</span>
     </nav>
     <p class="kicker mt-8">{groupLabel} · {topic.keyword}</p>
-    <h1 class="mt-4 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{topic.h1}</h1>
+    <h1 id="place" class="mt-4 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{visit?.place ?? topic.h1}</h1>
     <p class="mt-6 max-w-3xl text-lg leading-8 text-white/80">{topic.lead}</p>
     {(harborStop || topic.slug === 'itineraries/half-day') && <a href={harborPath(locale)} class="mt-4 inline-block font-bold text-[#9fe1d9]">{harborEntry[locale]} →</a>}
 

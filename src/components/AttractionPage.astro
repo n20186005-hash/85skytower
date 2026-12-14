@@ -1,4 +1,5 @@
 ---
+import { fromTower, additions, costs, groups, noteBySlug } from '../data/outings';
 import { arrivalGuides, arrivalHeading, arrivalSource, harborEntry } from '../data/arrival-guides';
 import { stops, harborPath } from '../data/harbor';
 import AttractionReviews from './AttractionReviews.astro';
@@ -80,6 +81,8 @@ const langLinksOverride = locales.map((code) => ({
 const langHome = locale === 'zh' ? '/' : `/${locale}/`;
 const byDistrict = Map.groupBy(attractions, (entry) => entry.district);
 const districts: Record<string, [string, string]> = {
+  '左營區':['Zuoying','左営区'],'鳥松區':['Niaosong','鳥松区'],'小港區':['Siaogang','小港区'],
+  '橋頭區':['Qiaotou','橋頭区'],'大樹區':['Dashu','大樹区'],'旗山區':['Qishan','旗山区'],'美濃區':['Meinong','美濃区'],
   '苓雅區': ['Lingya', '苓雅区'], '前鎮區': ['Cianjhen', '前鎮区'], '鼓山區': ['Gushan', '鼓山区'],
   '新興區': ['Sinsing', '新興区'], '前金區': ['Cianjin', '前金区'], '鹽埕區': ['Yancheng', '鹽埕区'],
   '旗津區': ['Cijin', '旗津区'], '三民區': ['Sanmin', '三民区'], '鳳山區': ['Fengshan', '鳳山区'],
@@ -88,16 +91,21 @@ const districtLabel = (district: string) => locale === 'zh' ? district : distric
 const nearby = place ? nearbyAttractions(place) : [];
 const review = place ? attractionReviews[place.slug] : undefined;
 const mapUrl = review ? reviewMap(review.cid) : place ? mapSearch(`${place.name.zh} 高雄市${place.district}`) : '';
+const extra = additions.find(a => a.slug === place?.slug);
+const note = place && noteBySlug.get(place.slug);
+const minutes = {zh:'分鐘', en:'min', ja:'分'}[locale];
+const group = groups.find(g => place && g.stops.includes(place.slug));
+const sourceLabel = {zh:'景點背景資料',en:'Historical background',ja:'スポットの背景'}[locale];
 const directions = place ? 'https://www.google.com/maps/dir/?api=1&origin=22.611047,120.30037&destination=' +
-  encodeURIComponent(`${place.lat},${place.lon}`) : undefined;
+  encodeURIComponent(extra ? `${place.name.zh} 高雄市${place.district}` : `${place.lat},${place.lon}`) : undefined;
 const manager = place ? attractionManagers[place.slug] : undefined;
-const official = place ? 'https://media.taiwan.net.tw/zh-tw/portal/travel/details/' + place.id.toLowerCase() : '';
+const official = extra?.id ?? (place ? 'https://media.taiwan.net.tw/zh-tw/portal/travel/details/' + place.id.toLowerCase() : '');
 const visit = place ? attractionVisitInfo[place.slug] : undefined;
-const opening = visit?.summary[locale] ?? ui.condition;
-const transit = place ? ui.transit(place.station) : '';
+const opening = visit?.summary[locale] ?? (extra ? costs[extra.kind][locale] : ui.condition);
+const transit = extra ? fromTower(extra.station, extra.slug, locale) : place ? ui.transit(place.station) : '';
 const next = nearby[0] ? ui.next(nearby[0].name[locale]) : '';
 const experience = place ? place.experience[locale] + (locale === 'en' ? '.' : '。') : '';
-const answers = place ? [transit, next, ui.framing, opening, experience] : [];
+const answers = place ? [transit, next, ui.framing, opening, place.highlight[locale] + (locale==='en'?'.':'。')] : [];
 const image = place?.photo ? `/images/attractions/${place.slug}.webp` : undefined;
 const jsonLd = place ? [{
   '@context': 'https://schema.org',
@@ -120,19 +128,20 @@ const jsonLd = place ? [{
 }] : [];
 ---
 
-<BaseLayout {locale} {title} {description} {path} {hreflangLinks} {langLinksOverride} {jsonLd} showSiteSources={false} mapLink={mapUrl || undefined} socialImage={image}>
+<BaseLayout placeName={place?.name[locale]} {locale} {title} {description} {path} {hreflangLinks} {langLinksOverride} {jsonLd} showSiteSources={false} mapLink={mapUrl || undefined} socialImage={image}>
   <section class="section-rule mx-auto max-w-5xl px-5 pb-10 pt-12 lg:px-8">
     <nav class="text-sm text-white/80">
       <a href={langHome}>{ui.home}</a>
       {place && <><span class="px-2">/</span><a href={attractionPath(locale)}>{ui.directory}</a></>}
     </nav>
-    <h1 class="mt-8 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{name}</h1>
+    <h1 id="place" class="mt-8 text-4xl font-black leading-tight tracking-tight sm:text-5xl">{name}</h1>
     <p class="mt-5 max-w-3xl text-lg leading-8 text-white/80">{place && arrival ? place.highlight[locale] + (locale === 'en' ? '.' : '。') : description}</p>
+    {note && <p class="mt-4 font-bold text-[#e4b572]">{districtLabel(place.district)} · {{zh:'建議停留',en:'Allow',ja:'滞在目安'}[locale]} {note.minutes} {minutes}</p>}
     {onHarborWalk && <a href={harborPath(locale)} class="mt-4 inline-block font-bold text-[#9fe1d9]">{harborEntry[locale]} →</a>}
     {place && (
       <>
         <div class="mt-6 flex flex-wrap items-center gap-5">
-          <a class="rounded-full bg-[#e4b572] px-6 py-3 font-bold text-[#07171c]" href={mapUrl}>{ui.map}</a>
+          <a class="rounded-full bg-[#e4b572] px-6 py-3 font-bold text-[#07171c]!" href={mapUrl}>{ui.map}</a>
           <a class="font-bold text-[#9fe1d9]" href={directions}>{ui.directions} ↗</a>
           <a class="font-bold text-[#9fe1d9]" href="#reviews">{review ? `${review.score} / 5 · ` : ''}{ui.rating}</a>
         </div>
@@ -158,7 +167,8 @@ const jsonLd = place ? [{
       </section>}
       <section>
         <h2 class="text-2xl font-black">{ui.about}</h2>
-        <p class="mt-4 leading-7 text-white/80">{experience}</p>
+        <p class="mt-4 leading-7 text-white/80">{extra && note ? note.tip[locale] : experience}</p>
+
         {manager && <p class="mt-4 leading-7"><strong>{ui.manager}</strong> · <a class="text-[#9fe1d9]" href={manager.url}>{manager.name[locale]}</a></p>}
       </section>
       <section>
@@ -171,7 +181,7 @@ const jsonLd = place ? [{
       <section>
         <h2 class="text-2xl font-black">{ui.hours}</h2>
         <p class="mt-4 leading-7 text-white/80">{opening}</p>
-        <a class="mt-3 inline-block text-[#9fe1d9]" href={visit?.url ?? official}>{ui.verify} ↗</a>
+        <a class="mt-3 inline-block text-[#9fe1d9]" href={(visit?.url ?? extra?.website) || (extra ? mapUrl : official)}>{extra && !extra.website ? ui.map : ui.verify} ↗</a>
       </section>
       <section>
         <h2 class="text-2xl font-black">{ui.access}</h2>
@@ -180,12 +190,18 @@ const jsonLd = place ? [{
       <section>
         <h2 class="text-2xl font-black">{ui.route}</h2>
         <ol class="mt-4 list-decimal space-y-3 pl-6 leading-7 text-white/80">
-          <li>{ui.addressTip(name)}</li><li>{place.highlight[locale]}</li><li>{next}</li>
+          <li>{arrival?.intro ?? (extra ? ui.addressTip(name) : transit)}</li>
+          <li>{experience}</li><li>{next}</li>
         </ol>
       </section>
+      {group && <section class="card rounded-2xl p-6">
+        <h2 class="text-2xl font-black">{group.title[locale]}</h2>
+        <p class="mt-3 leading-8">{group.text[locale]}</p>
+        <div class="mt-4 flex flex-wrap gap-4">{additions.filter(a => a.slug !== place.slug && group.stops.includes(a.slug)).map(a => <a class="text-[#9fe1d9]" href={attractionPath(locale,a.slug)}>{a.name[locale]} →</a>)}</div>
+      </section>}
       <section>
         <h2 class="text-2xl font-black">{ui.photos}</h2>
-        <p class="mt-4 leading-7 text-white/80">{ui.framing}</p>
+        <p class="mt-4 leading-7 text-white/80">{!extra && note ? note.tip[locale] : ui.framing}</p>
       </section>
       <section>
         <h2 class="text-2xl font-black">{ui.stay}</h2>
@@ -206,11 +222,30 @@ const jsonLd = place ? [{
       </section>
       <section>
         <h2 class="text-2xl font-black">{ui.sources}</h2>
-        <a class="mt-4 inline-block text-[#9fe1d9]" href={official}>{ui.official} ↗</a>
+        <a class="mt-4 inline-block text-[#9fe1d9]" href={official}>{extra ? sourceLabel : ui.official} ↗</a>
       </section>
     </div>
   ) : (
     <section class="mx-auto max-w-5xl space-y-10 px-5 py-12 lg:px-8">
+      <div class="space-y-4">
+        <h2 class="text-3xl font-black">{{zh:'高雄怎麼玩？30 個景點與一至三日行程',en:'30 things to do in Kaohsiung in one to three days',ja:'高雄で訪れたい30か所と1〜3日のモデルコース'}[locale]}</h2>
+        <p class="leading-8">{{zh:'第一次來，第一天從港灣開始，第二天選左營或鳳山，第三天再往近郊。下方時間為各站停留建議，不含轉乘。',en:'Start at the harbor on day one, choose Zuoying or Fengshan on day two and travel farther on day three. Times exclude transfers.',ja:'初日は港、二日目は左営か鳳山、三日目は郊外へ。各所の滞在目安に移動時間は含みません。'}[locale]}</p>
+        <div class="flex flex-wrap gap-4 text-[#9fe1d9]">{groups.map((g,i)=><a href={'#trip-'+i}>{g.title[locale]}</a>)}<a href="#districts">{ui.directory} ↓</a></div>
+      </div>
+      {groups.map((g,i)=><section id={'trip-'+i}>
+        <h2 class="text-2xl font-black text-[#e4b572]">{g.title[locale]}</h2>
+        <p class="my-4 leading-8">{g.text[locale]}</p>
+        {g.stops.map(slug=>{
+          const a=additions.find(x=>x.slug===slug)!;
+          return <a class="grid gap-5 border-t border-white/15 py-6 sm:grid-cols-[14rem_1fr] hover:bg-white/5" href={attractionPath(locale,slug)}>
+            <img class="aspect-video w-full rounded-xl object-cover" loading="lazy" src={'/images/attractions/'+slug+'.webp'} alt={a.name[locale]} />
+            <div><h3 class="text-xl font-bold">{groups.slice(0,i).flatMap(x=>x.stops).length+g.stops.indexOf(slug)+1}. {a.name[locale]}</h3>
+            <p class="my-2 leading-7 text-white/80">{a.highlight[locale]}{locale==='en'?'.':'。'}</p>
+            <span class="text-[#9fe1d9]">{districtLabel(a.district)} · {noteBySlug.get(slug)?.minutes} {minutes} →</span></div>
+          </a>
+        })}
+      </section>)}
+      <h2 id="districts" class="text-3xl font-black">{ui.directory}</h2>
       {[...byDistrict].map(([district, places]) => <section>
         <h2 class="text-2xl font-black" >{districtLabel(district)}</h2>
         <ul class="mt-4 grid gap-3 sm:grid-cols-2">
